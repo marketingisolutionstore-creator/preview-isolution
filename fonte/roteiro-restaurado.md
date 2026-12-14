@@ -196,10 +196,10 @@ Versão para iPhone 17 Pro. Apoio traseiro retrátil.
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Rosa em degradê. A traseira translúcida deixa aparecer o acabamento do iPhone. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Leve no dia a dia. Apoio traseiro giratório de 360°, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Carga para levar. Power bank magnético com capacidade nominal de 10.000 mAh. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · USB-C ou indução. Até 20 W por USB-C e até 15 W sem fio em aparelhos compatíveis. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Rosa em degradê. A traseira translúcida deixa aparecer o acabamento do iPhone.
+- 11:15 · Produto · WhatsApp · Leve no dia a dia. Apoio traseiro giratório de 360°, conforme a embalagem. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Carga para levar. Power bank magnético com capacidade nominal de 10.000 mAh.
+- 15:15 · Produto · WhatsApp · USB-C ou indução. Até 20 W por USB-C e até 15 W sem fio em aparelhos compatíveis. Toque no link e fale com a gente no WhatsApp.
 - 17:30 · Promoção de Natal · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 - 19:00 · Produto · Apresentação · Post do dia · Apoio na mesa. Abra a haste traseira para usar o iPhone 17 Pro na horizontal.
 - 19:15 · Produto · WhatsApp · Post do dia · Fechou, guardou. Recolha o apoio para guardar o iPhone na bolsa. Toque no link e fale com a gente no WhatsApp.
@@ -217,10 +217,10 @@ Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Traseira à vista. Capa translúcida para iPhone 17 Pro com aro articulado. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · O detalhe do aro. A versão cinza-clara combina o aro metálico com a moldura em tom frio. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Dark Cherry de perto. Traseira translúcida, bordas Dark Cherry e aro integrado. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Apoio giratório. O aro gira 360° para ajustar o apoio do aparelho, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Traseira à vista. Capa translúcida com bordas cinza-claras e aro articulado.
+- 11:15 · Produto · WhatsApp · O detalhe do aro. Abra o aro metálico para usar a capa como apoio para o iPhone. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Dark Cherry de perto. Traseira translúcida, bordas Dark Cherry e aro integrado.
+- 15:15 · Produto · WhatsApp · Apoio giratório. O aro gira 360° para ajustar o apoio, conforme indicado na embalagem. Toque no link e fale com a gente no WhatsApp.
 - 19:00 · Promoção de Natal · Post do dia · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
 - 19:15 · Promoção de Natal · Post do dia · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 

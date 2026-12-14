@@ -1,0 +1,60 @@
+[
+  {
+    "product": "P34",
+    "label": "WIWU AeroShield Aurora",
+    "stories": [
+      {
+        "title": "Rosa em degradê.",
+        "note": "A traseira translúcida deixa aparecer\no acabamento do iPhone.",
+        "photo": "midia/produtos/aurora-14dez-traseira.png",
+        "art": "artes/2026-12-14-Aurora-01.png"
+      },
+      {
+        "title": "Leve no dia a dia.",
+        "note": "Apoio traseiro giratório de 360°,\nconforme a embalagem.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "theme": "dark",
+        "photo": "midia/produtos/aurora-14dez-apoio.png",
+        "art": "artes/2026-12-14-Aurora-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P21",
+    "label": "Fancy Suprema Neo Slim · FP09",
+    "stories": [
+      {
+        "title": "Carga para levar.",
+        "note": "Power bank magnético com capacidade\nnominal de 10.000 mAh.",
+        "photo": "midia/produtos/fancy-fp09-14dez-notebook.png",
+        "art": "artes/2026-12-14-Fancy-FP09-01.png"
+      },
+      {
+        "title": "USB-C ou indução.",
+        "note": "Até 20 W por USB-C e até 15 W\nsem fio em aparelhos compatíveis.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/fancy-fp09-14dez-usbc.png",
+        "art": "artes/2026-12-14-Fancy-FP09-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P31",
+    "label": "Classic · iPhone 17 Pro",
+    "stories": [
+      {
+        "title": "Apoio na mesa.",
+        "note": "Abra a haste traseira para usar\no iPhone 17 Pro na horizontal.",
+        "photo": "midia/P31-classic-story-1.png",
+        "art": "artes/2026-12-14-Classic-01.png"
+      },
+      {
+        "title": "Fechou, guardou.",
+        "note": "Recolha o apoio para guardar\no iPhone na bolsa.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/P31-classic-story-2.png",
+        "art": "artes/2026-12-14-Classic-02.png"
+      }
+    ]
+  }
+]

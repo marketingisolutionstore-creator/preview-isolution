@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P02",
+    "label": "Aro de apoio · iPhone 17 Pro",
+    "stories": [
+      {
+        "title": "Traseira à vista.",
+        "note": "Capa translúcida com bordas cinza-claras\ne aro articulado.",
+        "photo": "midia/produtos/p02-cinza-traseira-story-15dez.png",
+        "art": "artes/2026-12-15-Aro-Cinza-01.png"
+      },
+      {
+        "title": "O detalhe do aro.",
+        "note": "Abra o aro metálico para usar a capa\ncomo apoio para o iPhone.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/p02-cinza-aro-story-15dez.png",
+        "art": "artes/2026-12-15-Aro-Cinza-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P37",
+    "label": "WIWU AeroGuard Ultra",
+    "stories": [
+      {
+        "title": "Dark Cherry de perto.",
+        "note": "Traseira translúcida, bordas Dark Cherry\ne aro integrado.",
+        "photo": "midia/produtos/wiwu-aeroguard-traseira-story-15dez.png",
+        "art": "artes/2026-12-15-WIWU-AeroGuard-01.png"
+      },
+      {
+        "title": "Apoio giratório.",
+        "note": "O aro gira 360° para ajustar o apoio,\nconforme indicado na embalagem.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/wiwu-aeroguard-aro-story-15dez.png",
+        "art": "artes/2026-12-15-WIWU-AeroGuard-02.png"
+      }
+    ]
+  }
+]
