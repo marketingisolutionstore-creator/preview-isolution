@@ -1,0 +1,23 @@
+[
+  {
+    "product": "P29",
+    "label": "iWill Hub USB-C Stand · 10 em 1",
+    "stories": [
+      {
+        "title": "Conexões à mão.",
+        "note": "3 portas USB-A 3.0 e HDMI 4K UHD.\nLeitores SD e microSD. Saída de áudio P2.",
+        "photo": "midia/P29-iwill-editorial-story-1.png",
+        "art": "artes/2026-12-10-iWill-Hub-01.png",
+        "final": true
+      },
+      {
+        "title": "Rede e energia.",
+        "note": "Ethernet RJ45 até 100 Mb/s.\nUSB-C e entrada USB-C PD até 87 W.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/P29-iwill-editorial-story-2.png",
+        "art": "artes/2026-12-10-iWill-Hub-02.png",
+        "final": true
+      }
+    ]
+  }
+]

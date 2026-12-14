@@ -1,0 +1,8 @@
+{
+  "2026-12-26": { "feed": "P36", "stories": ["P36"], "complementares": ["P30", "P33"] },
+  "2026-12-27": { "stories": ["P21"] },
+  "2026-12-28": { "feed": "P35", "stories": ["P35"], "complementares": ["P02", "P37"] },
+  "2026-12-29": { "stories": ["P19"] },
+  "2026-12-30": { "feed": "P37", "stories": ["P37"], "complementares": ["P29", "P34"] },
+  "2026-12-31": { "stories": ["P02", "P23"] }
+}

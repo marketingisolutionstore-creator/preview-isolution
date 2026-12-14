@@ -1,0 +1,340 @@
+[
+  {
+    "id": "P29",
+    "title": "iWill Hub USB-C Stand 10 em 1",
+    "label": "iWill Hub USB-C Stand",
+    "feed": "midia/P29-iwill-editorial-feed.png",
+    "frames": [
+      {
+        "source": "midia/P29-iwill-editorial-story-1.png",
+        "title": "Conexões à mão.",
+        "note": "3 portas USB-A 3.0 e HDMI 4K UHD.\nLeitores SD e microSD. Saída de áudio P2.",
+        "final": true
+      },
+      {
+        "source": "midia/P29-iwill-editorial-story-2.png",
+        "title": "Rede e energia.",
+        "note": "Ethernet RJ45 até 100 Mb/s.\nUSB-C e entrada USB-C PD até 87 W.",
+        "final": true,
+        "cta": "Toque no link e fale com a gente\nno WhatsApp."
+      }
+    ],
+    "specs": [
+      "3 portas USB-A 3.0 e saída HDMI 4K UHD.",
+      "Leitores de cartão SD e microSD (TF) e saída de áudio P2 (AUX).",
+      "Porta RJ45 Ethernet de até 100 Mb/s.",
+      "1 porta USB-C e 1 entrada USB-C Power Delivery de até 87 W.",
+      "Cabo USB-C integrado para conectar ao notebook."
+    ],
+    "caption": "iWill Hub USB-C Stand 10 em 1.\n\nEleve o notebook e conecte seus acessórios pelo cabo USB-C integrado ao suporte.\n\n• 3 portas USB-A 3.0 e saída HDMI 4K UHD\n• Leitores de cartão SD e microSD (TF) e saída de áudio P2 (AUX)\n• Porta RJ45 Ethernet de até 100 Mb/s\n• 1 porta USB-C e 1 entrada USB-C Power Delivery de até 87 W\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB",
+    "specSource": "Ficha e galeria oficiais da iWill Brasil, código 2095"
+  },
+  {
+    "id": "P30",
+    "title": "Carregador sem fio WIWU WI-W038 3 em 1",
+    "label": "WIWU WI-W038",
+    "feed": "midia/P30-wiwu-carregador-feed.png",
+    "frames": [
+      {
+        "source": "midia/P30-wiwu-carregador-story-1.png",
+        "title": "Tudo no mesmo lugar.",
+        "note": "Base 3 em 1 para celular, relógio e fones compatíveis.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+        "title": "De perto, a base.",
+        "note": "Liga de alumínio. Saídas indicadas\nna caixa de 15 W, 3 W e 2,5 W.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Carregador sem fio 3 em 1 em liga de alumínio.",
+      "A embalagem indica saídas de 15 W, 3 W e 2,5 W."
+    ],
+    "caption": "Carregador sem fio WIWU WI-W038 3 em 1.\n\nCarregador sem fio 3 em 1 em liga de alumínio. A embalagem indica saídas de 15 W, 3 W e 2,5 W.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P31",
+    "title": "Capinha Classic com apoio",
+    "label": "Classic · iPhone 17 Pro",
+    "feed": "midia/P31-classic-feed.png",
+    "frames": [
+      {
+        "source": "midia/P31-classic-story-1.png",
+        "title": "Apoio na mesa.",
+        "note": "Abra a haste traseira para usar o iPhone 17 Pro na horizontal.",
+        "final": false
+      },
+      {
+        "source": "midia/P31-classic-story-2.png",
+        "title": "Fechou, guardou.",
+        "note": "Recolha o apoio para guardar o iPhone na bolsa.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Versão para iPhone 17 Pro.",
+      "Apoio traseiro retrátil."
+    ],
+    "caption": "Capinha Classic com apoio.\n\nVersão para iPhone 17 Pro. Apoio traseiro retrátil.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P32",
+    "title": "AMET Ultra Crystal MagSafe para iPhone Duo",
+    "label": "AMET Ultra Crystal · iPhone Duo",
+    "feed": "midia/produtos/duo-aberto-referencia-apple.png",
+    "frames": [
+      {
+        "source": "midia/produtos/duo-aberto-referencia-apple.png",
+        "title": "Duas partes. Um Duo.",
+        "note": "Capa frontal e traseira transparentes para o iPhone Duo dobrável.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/duo-fechado-referencia-apple.png",
+        "title": "Na mão, na bolsa.",
+        "note": "Anel MagSafe branco na traseira. Confira o encaixe com a @isolution.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Capa transparente de duas peças para iPhone Duo dobrável.",
+      "Anel MagSafe branco e borda elevada em torno do recorte da câmera."
+    ],
+    "caption": "AMET Ultra Crystal MagSafe para iPhone Duo.\n\nCapa transparente de duas peças para iPhone Duo dobrável. Anel MagSafe branco e borda elevada em torno do recorte da câmera.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P33",
+    "title": "Capinha AKTIV Woven Tech II",
+    "label": "AKTIV Woven Tech II",
+    "feed": "midia/P33-aktiv-woven-18-pro-max.png",
+    "frames": [
+      {
+        "source": "midia/P33-aktiv-woven-18-pro-max.png",
+        "title": "Textura de perto.",
+        "note": "Acabamento tramado em Cherry Red, com perfil fino.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/woven_bag.png",
+        "title": "Pronta para sair.",
+        "note": "Veja o acabamento na mão e confirme a versão com a @isolution.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Acabamento tramado e perfil fino.",
+      "A embalagem identifica a versão IP 18 Pro Max."
+    ],
+    "caption": "Capinha AKTIV Woven Tech II.\n\nAcabamento tramado e perfil fino. A embalagem identifica a versão IP 18 Pro Max.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P34",
+    "title": "Capinha WIWU AeroShield Aurora",
+    "label": "WIWU AeroShield Aurora",
+    "feed": "midia/P34-wiwu-aeroshield-feed.png",
+    "frames": [
+      {
+        "source": "midia/P34-wiwu-aeroshield-feed.png",
+        "title": "Rosa em degradê.",
+        "note": "A traseira translúcida deixa aparecer o acabamento do iPhone.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/aurora_bag.png",
+        "title": "Leve no dia a dia.",
+        "note": "Apoio traseiro giratório de 360°, conforme a embalagem.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Traseira translúcida com moldura rosa em degradê.",
+      "Suporte traseiro giratório de 360°, indicado na embalagem."
+    ],
+    "caption": "Capinha WIWU AeroShield Aurora.\n\nTraseira translúcida com moldura rosa em degradê. Suporte traseiro giratório de 360°, indicado na embalagem.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P02",
+    "title": "Capinha transparente com aro para iPhone 17 Pro",
+    "label": "Aro de apoio · iPhone 17 Pro",
+    "feed": "midia/produtos/p02.png",
+    "frames": [
+      {
+        "source": "midia/produtos/p02.png",
+        "title": "Traseira à vista.",
+        "note": "Capa translúcida para iPhone 17 Pro com aro articulado.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/p02.png",
+        "title": "O detalhe do aro.",
+        "note": "A versão cinza-clara combina o aro metálico com a moldura em tom frio.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "As fotos identificam versões com bordas cinza-clara e escura.",
+      "Aro traseiro articulado."
+    ],
+    "caption": "Capinha transparente com aro para iPhone 17 Pro.\n\nAs fotos identificam versões com bordas cinza-clara e escura. Aro traseiro articulado.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P19",
+    "title": "Capinha Creative com imagem personalizável",
+    "label": "Creative · Foto personalizável",
+    "feed": "midia/produtos/diy.png",
+    "frames": [
+      {
+        "source": "midia/produtos/diy.png",
+        "title": "Sua foto na capa.",
+        "note": "Escolha a imagem que aparece no painel traseiro.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/diy.png",
+        "title": "Mude quando quiser.",
+        "note": "O panda é um exemplo. Peça uma demonstração à @isolution.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Painel traseiro retangular para personalizar a imagem.",
+      "Há versões diferentes nas fotos. Confirme a versão pelo modelo do aparelho."
+    ],
+    "caption": "Capinha Creative com imagem personalizável.\n\nPainel traseiro retangular para personalizar a imagem. Há versões diferentes nas fotos. Confirme a versão pelo modelo do aparelho.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P21",
+    "title": "Power bank magnético Fancy FP09",
+    "label": "Fancy Suprema Neo Slim · FP09",
+    "feed": "midia/produtos/fancy-fp09-proporcao.png",
+    "frames": [
+      {
+        "source": "midia/produtos/fancy-fp09-proporcao.png",
+        "title": "Carga para levar.",
+        "note": "Power bank magnético com capacidade nominal de 10.000 mAh.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/referencia-23.jpeg",
+        "title": "USB-C ou indução.",
+        "note": "Até 20 W por USB-C e até 15 W sem fio em aparelhos compatíveis.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Capacidade nominal de 10.000 mAh.",
+      "Até 20 W por USB-C e até 15 W sem fio, conforme a embalagem."
+    ],
+    "caption": "Power bank magnético Fancy FP09.\n\nCapacidade nominal de 10.000 mAh. Até 20 W por USB-C e até 15 W sem fio, conforme a embalagem.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P23",
+    "title": "Headphone AUKEY EP-B52 vermelho",
+    "label": "AUKEY EP-B52",
+    "feed": "Netlify-publicado-2026-11-24/feed/P23.png",
+    "frames": [
+      {
+        "source": "Netlify-publicado-2026-11-24/stories/2026-11-23-caixas-revisadas/2026-11-23-S1-aukey.png",
+        "title": "Dobrável, fácil de levar.",
+        "note": "Headphone sem fio com drivers de 40 mm.",
+        "final": true
+      },
+      {
+        "source": "Netlify-publicado-2026-11-24/stories/2026-11-23-caixas-revisadas/2026-11-23-S2-aukey.png",
+        "title": "Música e chamadas.",
+        "note": "Bluetooth 4.1, conexão a dois dispositivos e opção de áudio por cabo P2.",
+        "final": true
+      }
+    ],
+    "specs": [
+      "Drivers de 40 mm e estrutura dobrável.",
+      "Até 18 horas de reprodução, conforme uso.",
+      "Bluetooth 4.1 e entrada P2."
+    ],
+    "caption": "Headphone AUKEY EP-B52 vermelho.\n\nDrivers de 40 mm e estrutura dobrável. Até 18 horas de reprodução, conforme uso. Bluetooth 4.1 e entrada P2.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P35",
+    "title": "Headphone Havit Life 02H (H612BT) grafite",
+    "specSource": "Embalagem do Havit Life 02H (H612BT) enviada pela iSolution",
+    "packaging": [
+      "midia/produtos/havit-life-02h-h612bt-caixa.png"
+    ],
+    "label": "Havit Life 02H · H612BT",
+    "feed": "midia/produtos/havit-suporte-grafite.png",
+    "frames": [
+      {
+        "source": "midia/produtos/havit-suporte-grafite.png",
+        "title": "Até 50 h de uso.",
+        "note": "Com volume a 60%.\nConexão sem fio v5.4 e bateria de 400 mAh.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/referencia-27 (3).jpeg",
+        "title": "Sem fio ou com cabo.",
+        "note": "Drivers de 40 mm e modo jogo de baixa latência.\nToque no link e fale com a gente no WhatsApp.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Conexão sem fio v5.4 e entrada AUX para uso com cabo.",
+      "Bateria de 400 mAh e até 50 horas de reprodução a 60% do volume. A autonomia varia conforme o aparelho, o conteúdo e o uso.",
+      "Tempo de recarga indicado na embalagem: 2,5 horas.",
+      "Dois drivers de 40 mm e almofadas extra macias.",
+      "Modo jogo de baixa latência e personalização no app HAVIT LIFE."
+    ],
+    "caption": "Havit Life 02H (H612BT) grafite. 🎧\n\nAlmofadas extra macias e dois drivers de 40 mm. Ouça sem fio com a conexão v5.4 ou use a entrada AUX com cabo. Para jogar, conte com o modo de baixa latência e personalize os ajustes pelo app HAVIT LIFE.\n\nA bateria de 400 mAh oferece até 50 horas de reprodução a 60% do volume, segundo a embalagem. A autonomia varia conforme o aparelho, o conteúdo e o uso. O tempo de recarga indicado é de 2,5 horas.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P36",
+    "title": "Capinha transparente com aro rosa para iPhone 17 Pro Max",
+    "label": "Aro rosa · iPhone 17 Pro Max",
+    "feed": "midia/produtos/rose.png",
+    "frames": [
+      {
+        "source": "midia/produtos/rose.png",
+        "title": "Aro rosa em destaque.",
+        "note": "Traseira transparente e recortes separados para câmera e sensores.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/rose.png",
+        "title": "Abra o aro.",
+        "note": "O aro articulado funciona como apoio. Veja o encaixe na @isolution.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Versão identificada nas fotos para iPhone 17 Pro Max.",
+      "Traseira transparente e aro articulado rosa."
+    ],
+    "caption": "Capinha transparente com aro rosa para iPhone 17 Pro Max.\n\nVersão identificada nas fotos para iPhone 17 Pro Max. Traseira transparente e aro articulado rosa.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  },
+  {
+    "id": "P37",
+    "title": "Capinha WIWU AeroGuard Ultra Dark Cherry",
+    "label": "WIWU AeroGuard Ultra",
+    "feed": "midia/produtos/aeroguard.png",
+    "frames": [
+      {
+        "source": "midia/produtos/aeroguard.png",
+        "title": "Dark Cherry de perto.",
+        "note": "Traseira translúcida, bordas Dark Cherry e aro integrado.",
+        "final": false
+      },
+      {
+        "source": "midia/produtos/aeroguard.png",
+        "title": "Apoio giratório.",
+        "note": "O aro gira 360° para ajustar o apoio do aparelho, conforme a embalagem.",
+        "final": false
+      }
+    ],
+    "specs": [
+      "Variante Dark Cherry.",
+      "Apoio giratório de 360° indicado na embalagem."
+    ],
+    "caption": "Capinha WIWU AeroGuard Ultra Dark Cherry.\n\nVariante Dark Cherry. Apoio giratório de 360° indicado na embalagem.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+  }
+]

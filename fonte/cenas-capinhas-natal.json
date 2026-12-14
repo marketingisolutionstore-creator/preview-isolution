@@ -1,0 +1,184 @@
+{
+  "cenas": {
+    "marinho-azul": {
+      "arquivo": "marinho-azul.png",
+      "descricao": "Azul-marinho de aro prata e azul-clara em pé.",
+      "referencias": [
+        "IMG_1634.HEIC",
+        "IMG_1638.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": 470,
+        "story": 190
+      },
+      "prompts": [
+        "Photorealistic luxury Brazilian Christmas accessory campaign background, continuous edge-to-edge photo in 9:16 vertical portrait, dark deep burgundy wall and velvet, small warm golden rim lights. No text, letters, labels, seasonal sale signs, percentages, packaging, transparent display holders, device installed in case, hands, picture frames or cards. Show only the exact empty TechMoove cases supplied as product references. Preserve camera openings and their geometry, bumper color, materials, edge, MagSafe ring color and short alignment bars precisely for each case; do not invent lenses or controls. Only the first image is a scene/composition reference. Fully replace EVERY old case shown in the first image with the new products in the subsequent photos. Later source photos are for product fidelity only; discard their environments and all signage, including signs visible through a camera opening. Never fuse features across cases. The camera cutouts of empty cases reveal the new scene behind them. Keep the same proportions and product window as first image: all silhouettes LARGE and entirely between 46 and 73 percent down the canvas, within x=12 to 88 percent. The top 45% is continuous, mostly dark, clear burgundy for headline; the bottom 24% dark burgundy studio floor for a card added later. Naturally grounded cases and rich velvet, warm highlights, no strong lights over copy-space. No lettering anywhere. Two upright cases on a thin burgundy pedestal, angled slightly toward each other but separated. Left is the smokey dark navy case from ref 1634 with open large camera cutout framed in metallic silver, lavender front-facing ring and short bar. Right is the frosted light blue case from ref 1638 with blue ring and dark open single square camera border. Match real differences and keep fully visible."
+      ]
+    },
+    "azuis-veludo": {
+      "arquivo": "azuis-veludo.png",
+      "descricao": "Azul-clara e azul-marinho de aro prata sobre veludo.",
+      "referencias": [
+        "IMG_1638.HEIC",
+        "IMG_1634.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": null,
+        "story": 219
+      },
+      "prompts": [
+        "Photorealistic luxury Brazilian Christmas accessory campaign background, continuous edge-to-edge photo in 9:16 vertical portrait, dark deep burgundy wall and velvet, small warm golden rim lights. No text, letters, labels, seasonal sale signs, percentages, packaging, transparent display holders, device installed in case, hands, picture frames or cards. Show only the exact empty TechMoove cases supplied as product references. Preserve camera openings and their geometry, bumper color, materials, edge, MagSafe ring color and short alignment bars precisely for each case; do not invent lenses or controls. Only the first image is a scene/composition reference. Fully replace EVERY old case shown in the first image with the new products in the subsequent photos. Later source photos are for product fidelity only; discard their environments and all signage, including signs visible through a camera opening. Never fuse features across cases. The camera cutouts of empty cases reveal the new scene behind them. Keep the same proportions and product window as first image: all silhouettes LARGE and entirely between 46 and 73 percent down the canvas, within x=12 to 88 percent. The top 45% is continuous, mostly dark, clear burgundy for headline; the bottom 24% dark burgundy studio floor for a card added later. Naturally grounded cases and rich velvet, warm highlights, no strong lights over copy-space. No lettering anywhere. Two empty cases resting diagonally on differently elevated folds of red velvet. Left/light blue, exactly as ref 1638; right/dark navy smoky with soft lavender ring and silver open camera border, exactly as ref 1634. Keep the large square camera windows open and practically verifiable. Use the generous spacing and angle in the scene reference."
+      ]
+    },
+    "cristal-pessego": {
+      "arquivo": "cristal-pessego.png",
+      "contorno_suave": true,
+      "topo_produto": 639,
+      "descricao": "Cristal e pêssego com aberturas individuais para as lentes.",
+      "referencias": [
+        "IMG_1642.HEIC",
+        "IMG_1646.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": null,
+        "story": 201
+      },
+      "prompts": [
+        "Edit only the merchandise of image 1 to make an edge-to-edge, photorealistic vertical 9:16 burgundy velvet Christmas accessory background, with the clean dark wine tones, perspective and gold rim light of image 1. Replace ALL old products with the exact two TechMoove EMPTY protective cases from product reference photos 2 and 3. Keep the actual geometry, one versus multiple openings, bumper profile, colors, transparency and ring or no ring, ring color and matching short bar underneath, proportions, and camera frame of EACH supplied case. Do not interchange properties. Camera apertures show the new background, not phones or lenses and never any of the background of the store photos. All case silhouettes must fit between 46–73% of total height, x=12–88%, on a unified surface with believable contact. Keep the top 44% a quiet dark wine photo for headline and the bottom 25% quiet floor for text added later. All original store signs, packaging, acrylic stands and hands must disappear. No poster typography, rectangles around products, watermark, additions or numbers anywhere. Arrange two cases on red velvet side by side but at a moderate diagonal like the reference studio scene. Left case is crystal-clear with white magnet ring and two large empty diagonal circular camera apertures plus the two smaller openings exactly like photo 2. Right has light peach-orange translucent bumper, softly frosted back, ivory ring and metal champagne plate with two big diagonal circular apertures and two much smaller holes as in photo 3. Use the photo shape, keep the original number and sizes of apertures; empty protective cases."
+      ]
+    },
+    "marfim-grafite": {
+      "arquivo": "marfim-grafite.png",
+      "descricao": "Marfim fosca e grafite de aro escuro sobre base vinho.",
+      "referencias": [
+        "IMG_1662.HEIC",
+        "IMG_1666.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": 503,
+        "story": 213
+      },
+      "prompts": [
+        "Edit only the merchandise of image 1 to make an edge-to-edge, photorealistic vertical 9:16 burgundy velvet Christmas accessory background, with the clean dark wine tones, perspective and gold rim light of image 1. Replace ALL old products with the exact two TechMoove EMPTY protective cases from product reference photos 2 and 3. Keep the actual geometry, one versus multiple openings, bumper profile, colors, transparency and ring or no ring, ring color and matching short bar underneath, proportions, and camera frame of EACH supplied case. Do not interchange properties. Camera apertures show the new background, not phones or lenses and never any of the background of the store photos. All case silhouettes must fit between 46–73% of total height, x=12–88%, on a unified surface with believable contact. Keep the top 44% a quiet dark wine photo for headline and the bottom 25% quiet floor for text added later. All original store signs, packaging, acrylic stands and hands must disappear. No poster typography, rectangles around products, watermark, additions or numbers anywhere. Two cases stand angled toward one another, evenly spaced on low burgundy supports. Photo 2 is frosted light gray with subtly translucent pale ivory bumper, white ring and short bar and textured dark camera frame with large open square window. Photo 3 is frosted charcoal gray with very dark bumper, a black ring and short bar and thick simple graphite open frame. Keep both cases empty, exact, and naturally contrasted."
+      ]
+    },
+    "marinho-rosada": {
+      "arquivo": "marinho-rosada.png",
+      "descricao": "Azul-marinho de proteção articulada e rosa-clara lisa.",
+      "referencias": [
+        "IMG_1650.HEIC",
+        "IMG_1654.HEIC",
+        "IMG_1670.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": 505,
+        "story": 213
+      },
+      "prompts": [
+        "Edit only the merchandise of image 1 to make an edge-to-edge, photorealistic vertical 9:16 burgundy velvet Christmas accessory background, with the clean dark wine tones, perspective and gold rim light of image 1. Replace ALL old products with the exact two TechMoove EMPTY protective cases from product reference photos 2 and 3. Keep the actual geometry, one versus multiple openings, bumper profile, colors, transparency and ring or no ring, ring color and matching short bar underneath, proportions, and camera frame of EACH supplied case. Do not interchange properties. Camera apertures show the new background, not phones or lenses and never any of the background of the store photos. All case silhouettes must fit between 46–73% of total height, x=12–88%, on a unified surface with believable contact. Keep the top 44% a quiet dark wine photo for headline and the bottom 25% quiet floor for text added later. All original store signs, packaging, acrylic stands and hands must disappear. No poster typography, rectangles around products, watermark, additions or numbers anywhere. Two upright cases, behind a low dark wine platform edge. Left is midnight navy-blue with a dark navy magnetic circle and bar and the chunky square hinged camera ring folded flat as pictured in photo 2, without inventing a camera module. Right is matte pale blush/cream with warm pale rose-gold trim around the large open square cutout; smooth plain back with no ring, from photo 3. Well spaced and clearly distinguishable.",
+        "Local photo retouch on the main image, referencing the closeup photos of that same real TechMoove navy case. Correct ONLY the dark navy blue case's square CAMERA LENS COVER at the upper-left corner. Its camera cover is a hinged flip-open flap shown CLOSED in the product photo. It is flat over the camera hole and contains a REAL, FULL-COVERAGE shiny clear panel in the dark blue frame, like a reflective little window. Fill the squared empty hole now seen in the studio art with the photo's lightly gray-toned transparent glass-like protective panel with a subtle cool reflection, and retain the distinctive wider right-hand base and visible hinge line. This is an empty shell, so there are no camera lenses, sensors, camera modules, or hardware drawn in the window. Match the rounded square proportions, purple navy, ring and rear shell exactly. Leave every other object, lighting, colors, folds, camera openings in the OTHER cases, the crop and all positions and heights identical to first image. Keep seamless burgundy Christmas photo full bleed in vertical 9:16, no text, no signs. The navy case is on the LEFT; right cream case should remain identical and keep its real empty camera window."
+      ]
+    },
+    "fume-marinho-rosada": {
+      "arquivo": "fume-marinho-rosada.png",
+      "descricao": "Fumê de aro prata, azul-marinho de proteção articulada e rosa-clara lisa.",
+      "referencias": [
+        "IMG_1657.HEIC",
+        "IMG_1650.HEIC",
+        "IMG_1654.HEIC",
+        "IMG_1670.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": 495,
+        "story": 217
+      },
+      "prompts": [
+        "Edit only the merchandise of image 1 to make an edge-to-edge, photorealistic vertical 9:16 burgundy velvet Christmas accessory background, with the clean dark wine tones, perspective and gold rim light of image 1. Replace ALL old products with the exact two TechMoove EMPTY protective cases from product reference photos 2 and 3. Keep the actual geometry, one versus multiple openings, bumper profile, colors, transparency and ring or no ring, ring color and matching short bar underneath, proportions, and camera frame of EACH supplied case. Do not interchange properties. Camera apertures show the new background, not phones or lenses and never any of the background of the store photos. All case silhouettes must fit between 46–73% of total height, x=12–88%, on a unified surface with believable contact. Keep the top 44% a quiet dark wine photo for headline and the bottom 25% quiet floor for text added later. All original store signs, packaging, acrylic stands and hands must disappear. No poster typography, rectangles around products, watermark, additions or numbers anywhere. Three standing cases for the Christmas closing post, evenly spaced in order: left gray smoke case with black ring and the distinctive silver rim around its open camera window on photo 2, middle actual navy blue case with dark ring and thick folded camera support as pictured in photo 3, right clean pastel ivory blush cover, no ring, open camera window with rose trim from photo 4. All actual three cases visible and separated, merchandise at the height of reference image 1, very dark clean background above and below.",
+        "Local photo retouch on the main image, referencing the closeup photos of that same real TechMoove navy case. Correct ONLY the dark navy blue case's square CAMERA LENS COVER at the upper-left corner. Its camera cover is a hinged flip-open flap shown CLOSED in the product photo. It is flat over the camera hole and contains a REAL, FULL-COVERAGE shiny clear panel in the dark blue frame, like a reflective little window. Fill the squared empty hole now seen in the studio art with the photo's lightly gray-toned transparent glass-like protective panel with a subtle cool reflection, and retain the distinctive wider right-hand base and visible hinge line. This is an empty shell, so there are no camera lenses, sensors, camera modules, or hardware drawn in the window. Match the rounded square proportions, purple navy, ring and rear shell exactly. Leave every other object, lighting, colors, folds, camera openings in the OTHER cases, the crop and all positions and heights identical to first image. Keep seamless burgundy Christmas photo full bleed in vertical 9:16, no text, no signs. The navy case is in the MIDDLE. Left smoke case and pale pink case on the right remain identical with their original fully open camera cutouts. Preserve the same three cases and the same positions."
+      ]
+    },
+    "azuis-veludo-botoes-11dez": {
+      "arquivo": "azuis-veludo-botoes-11dez.png",
+      "descricao": "Azul-clara e azul-marinho de aro prata sobre veludo.",
+      "referencias": [
+        "IMG_1638.HEIC",
+        "IMG_1634.HEIC",
+        "IMG_1636.HEIC"
+      ],
+      "compatibilidade": "iPhone 14 ou 15, conforme as etiquetas das respectivas embalagens.",
+      "deslocamento": {
+        "feed": null,
+        "story": 219
+      },
+      "prompts": [
+        "Photorealistic luxury Brazilian Christmas accessory campaign background, continuous edge-to-edge photo in 9:16 vertical portrait, dark deep burgundy wall and velvet, small warm golden rim lights. No text, letters, labels, seasonal sale signs, percentages, packaging, transparent display holders, device installed in case, hands, picture frames or cards. Show only the exact empty TechMoove cases supplied as product references. Preserve camera openings and their geometry, bumper color, materials, edge, MagSafe ring color and short alignment bars precisely for each case; do not invent lenses or controls. Only the first image is a scene/composition reference. Fully replace EVERY old case shown in the first image with the new products in the subsequent photos. Later source photos are for product fidelity only; discard their environments and all signage, including signs visible through a camera opening. Never fuse features across cases. The camera cutouts of empty cases reveal the new scene behind them. Keep the same proportions and product window as first image: all silhouettes LARGE and entirely between 46 and 73 percent down the canvas, within x=12 to 88 percent. The top 45% is continuous, mostly dark, clear burgundy for headline; the bottom 24% dark burgundy studio floor for a card added later. Naturally grounded cases and rich velvet, warm highlights, no strong lights over copy-space. No lettering anywhere. Two empty cases resting diagonally on differently elevated folds of red velvet. Left/light blue, exactly as ref 1638; right/dark navy smoky with soft lavender ring and silver open camera border, exactly as ref 1634. Keep the large square camera windows open and practically verifiable. Use the generous spacing and angle in the scene reference.",
+        "Precise local product-photo retouch. IMAGE 1 is the exact 9:16 burgundy velvet background and must keep the exact size, crop, scene, folds, perspective, colors and both case positions. IMAGE 2 is the close-up of the actual same navy TechMoove case, and is reference for lateral controls only. Edit ONLY the slim outer RIGHT-hand long rail of the DARK NAVY case on the right of IMAGE 1, the case with the silver camera rim and lavender ring. This rail currently has an incorrect chain of many shiny silver slivers. Rebuild it with EXACTLY THREE distinct slim flush dark-metal buttons with restrained silver bevels grouped near the TOP third of the long edge, in this order from top to bottom: one noticeably SHORT capsule, then two equal-length LONG capsules for volume, with visible dark gaps. Match the positions and ratios of IMAGE 2. Starting just below the top corner, re-create the cluster approximately along y=50–55% of the full image; the rest of the rail toward the bottom must be clean, continuous matte dark navy, with zero extra silver buttons, marks, cutouts, or detached white glints. Do not edit the opposite side with the single dark button, the left light blue case, camera rings or apertures, MagSafe markings, speakers or port, colors, scale, shadows, fabric, case outlines or scene. No hands, typography or graphics. This is an isolated local repair of only the line of side buttons in the original scene, keep every other pixel as close as possible.",
+        "Localized photo cleanup ONLY. Remove all shiny white metallic glints and all raised controls from the outermost long right edge of the navy case on the right. The ENTIRE long right edge should read as one uninterrupted smooth matte navy rubber line with soft continuous satin highlight, no buttons or white streaks anywhere along it. Preserve the original line and exact location of this silhouette and all background velvet, layout, crop, camera rim, lavender MagSafe ring, other visible long edge, other blue case unchanged. This is a clean retouch plate for later compositing. No text."
+      ]
+    }
+  },
+  "datas": {
+    "2026-12-10": [
+      "cristal-pessego"
+    ],
+    "2026-12-11": [
+      "marfim-grafite",
+      "azuis-veludo-botoes-11dez"
+    ],
+    "2026-12-12": [
+      "fume-marinho-rosada"
+    ],
+    "2026-12-13": [
+      "marinho-azul",
+      "cristal-pessego"
+    ],
+    "2026-12-14": [
+      "marinho-rosada"
+    ],
+    "2026-12-15": [
+      "fume-marinho-rosada",
+      "marfim-grafite"
+    ],
+    "2026-12-16": [
+      "azuis-veludo"
+    ],
+    "2026-12-17": [
+      "marinho-rosada",
+      "cristal-pessego"
+    ],
+    "2026-12-18": [
+      "marfim-grafite"
+    ],
+    "2026-12-19": [
+      "marinho-azul",
+      "fume-marinho-rosada"
+    ],
+    "2026-12-20": [
+      "cristal-pessego"
+    ],
+    "2026-12-21": [
+      "marfim-grafite",
+      "marinho-rosada"
+    ],
+    "2026-12-22": [
+      "azuis-veludo"
+    ],
+    "2026-12-23": [
+      "marinho-rosada",
+      "cristal-pessego"
+    ],
+    "2026-12-24": [
+      "marinho-azul"
+    ],
+    "2026-12-25": [
+      "fume-marinho-rosada",
+      "marfim-grafite"
+    ]
+  }
+}

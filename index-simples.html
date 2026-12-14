@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preview de Natal · iSolution</title>
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="dados.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="brand">@isolution</p>
+      <h1>Preview de Natal</h1>
+      <p>7 a 25 de dezembro de 2026</p>
+    </div>
+  </header>
+  <main>
+    <p class="recovery-note">No feed, promoção e produto em dias alternados. Nos Stories, uma oferta por arte. São dois Stories de Natal quando a promoção sai no feed e um nos dias de produto.</p>
+    <noscript>Ative o JavaScript no navegador para consultar a agenda por dia.</noscript>
+    <section class="date-bar" aria-label="Data do preview">
+      <button id="previous" type="button" aria-label="Dia anterior">←</button>
+      <label>Data da publicação <input id="date" type="date" value="2026-12-09"></label>
+      <button id="next" type="button" aria-label="Dia seguinte">→</button>
+    </section>
+    <section aria-labelledby="stories-title">
+      <div class="section-head">
+        <div><h2 id="stories-title">Stories</h2><p id="story-note"></p></div>
+      </div>
+      <div id="stories" class="art-grid"></div>
+    </section>
+    <section aria-labelledby="feed-title">
+      <div class="section-head">
+        <div><h2 id="feed-title">Feed</h2><p id="feed-note"></p></div>
+      </div>
+      <div id="feed" class="art-grid"></div>
+    </section>
+    <section id="product-media" aria-labelledby="product-media-title" hidden>
+      <div class="section-head"><h2 id="product-media-title">Stories de produto recuperados</h2></div>
+      <div id="product-stories" class="art-grid"></div>
+    </section>
+    <section aria-labelledby="calendar-title">
+      <div class="section-head"><div><h2 id="calendar-title">Calendário</h2><p>Oferta e produto em dias alternados.</p></div></div>
+      <div id="calendar" class="calendar"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Referências da campanha TechMoove de 7 de dezembro</p>
+    <ul>
+      <li><a href="midia/referencias-techmoove/01-r70-compras-r300.jpeg">R$ 70 de desconto em compras de R$ 300</a></li>
+      <li><a href="midia/referencias-techmoove/02-r100-compras-r600.jpeg">R$ 100 de desconto em compras de R$ 600</a></li>
+      <li><a href="midia/referencias-techmoove/03-50-por-cento-pelicula-zeus.jpeg">50% de desconto na compra da película Zeus</a></li>
+    </ul>
+    <p><a href="Netlify-publicado-2026-11-09/preview/index.html">Netlify de 9 de novembro · Cópia local</a></p>
+    <p><a href="Netlify-publicado-2026-11-24/preview/index.html">Netlify de 24 de novembro · Cópia local</a></p>
+  </footer>
+</body>
+</html>

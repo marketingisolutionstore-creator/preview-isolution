@@ -1,0 +1,66 @@
+[
+  {
+    "product": "P32",
+    "label": "AMET Ultra Crystal · iPhone Duo",
+    "stories": [
+      {
+        "time": "17:00",
+        "title": "Duas peças.\nUm iPhone Duo.",
+        "note": "Capa transparente para o iPhone\nDuo dobrável, com anel MagSafe.",
+        "photo": "midia/produtos/duo-aberto-referencia-apple.png",
+        "art": "artes/2026-12-09-AMET-Duo-01.png"
+      },
+      {
+        "time": "17:15",
+        "title": "Quer ver\no encaixe?",
+        "note": "Confira o modelo e a disponibilidade.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/duo-fechado-story-09dez.png",
+        "art": "artes/2026-12-09-AMET-Duo-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P30",
+    "label": "Carregador WIWU 3 em 1",
+    "stories": [
+      {
+        "time": "17:40",
+        "title": "Uma base.\nTrês aparelhos.",
+        "note": "Carregamento sem fio para celular,\nrelógio e fones compatíveis.",
+        "photo": "midia/P30-wiwu-carregador-story-1.png",
+        "art": "artes/2026-12-09-WIWU-01.png"
+      },
+      {
+        "time": "17:55",
+        "title": "Serve no seu kit?",
+        "note": "Confirme a compatibilidade\ndos seus aparelhos.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+        "art": "artes/2026-12-09-WIWU-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P35",
+    "label": "Havit Life 02H · H612BT",
+    "stories": [
+      {
+        "time": "18:20",
+        "title": "Até 50 h de uso.",
+        "note": "Com volume a 60%.\nConexão sem fio v5.4 e bateria de 400 mAh.",
+        "photo": "midia/produtos/havit-suporte-grafite.png",
+        "art": "artes/2026-12-09-Havit-01.png"
+      },
+      {
+        "time": "18:35",
+        "title": "Sem fio ou com cabo.",
+        "note": "Drivers de 40 mm e modo jogo\nde baixa latência.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "theme": "dark",
+        "photo": "midia/produtos/havit-na-mao-09dez.png",
+        "art": "artes/2026-12-09-Havit-02.png"
+      }
+    ]
+  }
+]

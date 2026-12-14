@@ -1,0 +1,4145 @@
+{
+  "origem": "https://preview-feed-story.netlify.app/preview/index.html",
+  "revisao_editorial_do_html_publicado": "2026-11-24",
+  "revisao_editorial_do_json_publicado": "2026-11-24",
+  "dados_incorporados_no_html_equivalentes_ao_json": true,
+  "contagem": {
+    "recuperado": 311,
+    "indisponivel": 25
+  },
+  "recuperados_por_pasta": {
+    "black-friday": 1,
+    "feed": 39,
+    "preview": 11,
+    "referencias-produtos": 81,
+    "stories": 158,
+    "textos": 3,
+    "videos": 18
+  },
+  "bytes_recuperados_da_origem": 533486904,
+  "arquivos_vinculados_por_sha256_a_09_11": 138,
+  "bytes_economizados_com_vinculos": 203195270,
+  "itens": [
+    {
+      "caminho": "black-friday/data.js",
+      "url": "https://preview-feed-story.netlify.app/black-friday/data.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 64975,
+      "sha256": "4e3fc75880812ae9ea13f43fcfe7ff4c15c0aef0758591e8d29e09f4b8fcde15",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "feed/P01-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P01-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P01-02.png",
+      "status": "recuperado",
+      "bytes": 2360703,
+      "sha256": "ac652183bfab6b5813ee6a7a684e19f9a9e3b9098116ec0fb3ef00fc307f3f99",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P01.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P01.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P01.png",
+      "status": "recuperado",
+      "bytes": 2514137,
+      "sha256": "ba7303a9c4803bc1e0b5cbf9032f1fc2949be35c4ea46b0dd13fbf33d5d67c59",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P02-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P02-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P02-02.png",
+      "status": "recuperado",
+      "bytes": 2237283,
+      "sha256": "18336dc87e72f5815e06a2b5e7274070f677f0b77c51b1f5ad6e2c68b5df2986",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P02.png",
+      "status": "recuperado",
+      "bytes": 2167850,
+      "sha256": "3ea7100b1fcf4e37c896d039cfd8fdafe5b8a63f3df3c546a898638eacdcd822",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P03-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P03-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P03-02.png",
+      "status": "recuperado",
+      "bytes": 1702675,
+      "sha256": "056dba540877e1c6a031e1975ac3c85e54f489f0c2227142db9fb9eb8bb4344c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P03.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P03.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P03.png",
+      "status": "recuperado",
+      "bytes": 1971920,
+      "sha256": "2de3006a9090194cecf721b67a25dfaaf224ad857249fa5acf8c0ba577f60edd",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P04-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P04-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P04-02.png",
+      "status": "recuperado",
+      "bytes": 2486056,
+      "sha256": "7875e10f29ec0a7267577f72a650f1bd6d04266687ead14abd537e7b94d9c545",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P04.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P04.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P04.png",
+      "status": "recuperado",
+      "bytes": 2623648,
+      "sha256": "981d36de092e6005c8b33f3cd48ea6ca848f4b5fd239e6eb54178ec1272dbed4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P05-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P05-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P05-02.png",
+      "status": "recuperado",
+      "bytes": 2010620,
+      "sha256": "02854c6d30bc2ed90888c44609a8333730fb2d6bcf0d048c350b0cd8d474ab6c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P05.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P05.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2134403,
+      "sha256": "de75fb888234affec9c749afd78fd0ce8d87b1fc35a9421befda49c0d3b5a741",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P06-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P06-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P06-02.png",
+      "status": "recuperado",
+      "bytes": 1816616,
+      "sha256": "b432f8046f940fc10b994011eaf94a4f11085fcef4c4b621af8d28c3d9bf8a4e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P06.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P06.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P06.png",
+      "status": "recuperado",
+      "bytes": 2109846,
+      "sha256": "63e202e98f4d3952b3b59da41e2fb9a99a6ba902f2ae9c2d4bf5bb7e79271a77",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P07-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P07-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P07-02.png",
+      "status": "recuperado",
+      "bytes": 2830330,
+      "sha256": "d4226554268a6f788099872b3c251dee3d887eaab8759d81dbab008834389a10",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P07.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P07.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P07.png",
+      "status": "recuperado",
+      "bytes": 2644695,
+      "sha256": "2fcf4c1029efce35d73d8dcf1b9e01664f15906988a7690e5b03e1399badd6e4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P08-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P08-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P08-02.png",
+      "status": "recuperado",
+      "bytes": 1715267,
+      "sha256": "b72bb07a356f8ed5992f5a75075df0be5fea9aaf2a3c9e623669ab0b83c669e2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P08.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P08.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P08.png",
+      "status": "recuperado",
+      "bytes": 2106379,
+      "sha256": "0662c65da743417a7394543d43f2b6f610eef410e565e36cdb1415eac6411e4c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P09.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P09.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P09.png",
+      "status": "recuperado",
+      "bytes": 1740391,
+      "sha256": "d7631b2b63c33b819ee00bbab24d5df14ce0e3fbf205c0bdbbba505c0bb2fe41",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P10-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P10-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P10-02.png",
+      "status": "recuperado",
+      "bytes": 2492810,
+      "sha256": "9bb9bbfe666903a674aa926dfed31db153c624fad165d2d72ea4d6472660e7bf",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P10-03.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P10-03.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P10-03.png",
+      "status": "recuperado",
+      "bytes": 3632214,
+      "sha256": "e6720c62561af615fc99d0883d85ead7865fb012d8a2113a7087977c18275b41",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P10-04.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P10-04.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P10-04.png",
+      "status": "recuperado",
+      "bytes": 2911815,
+      "sha256": "329212b0ea82a95b27082449e1299ffdfbee35ec1061bd8a3f0b7db94616b9f9",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P10-05.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P10-05.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P10-05.png",
+      "status": "recuperado",
+      "bytes": 2860429,
+      "sha256": "2418756478d9509310a53fcd13838d0aa8e6c26731a37915ba89d6b4cd2f9496",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P10.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P10.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P10.png",
+      "status": "recuperado",
+      "bytes": 3885432,
+      "sha256": "eca0e17c0b3c0c7cdcc2cb14129f085c3b165e4c7bab223725d2efe2b6cacb1e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P11-02.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P11-02.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P11-02.png",
+      "status": "recuperado",
+      "bytes": 3142785,
+      "sha256": "97ba8a95b97fad56558ba86a6fd10bb98bd8646d8058bb5465820057dcaacc03",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P11.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P11.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P11.png",
+      "status": "recuperado",
+      "bytes": 2775124,
+      "sha256": "4e8c827a0f22015123995a16ad83b14d7b969c6ae4ee5dda5a9181f7cefa5bbf",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P12.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P12.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P12.png",
+      "status": "recuperado",
+      "bytes": 1797013,
+      "sha256": "c21ce631343d11f3ac2c897a2017538d7200c82ddc56085834e916c604266bae",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P13.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P13.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P13.png",
+      "status": "recuperado",
+      "bytes": 549304,
+      "sha256": "e1e7fe91ea00e94c8830b2afd1f222e38df99169a94a5ca48b64bd8b912143fc",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P14.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P14.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P14.png",
+      "status": "recuperado",
+      "bytes": 678202,
+      "sha256": "4eab195234a1fcbb30e15928f18a926755a4fb34b2e195ff2a4de0e0dd7dde0e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P15.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P15.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P15.png",
+      "status": "recuperado",
+      "bytes": 2794578,
+      "sha256": "cdf467216c956bdbd88197382961cbc5f7852de0667aea756471b8159d3d63f7",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P16.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P16.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P16.png",
+      "status": "recuperado",
+      "bytes": 2519846,
+      "sha256": "8253dcf41c75913aa338ab4e27fda87618a04412f2187ccac40868122d9dbb5e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P17.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P17.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P17.png",
+      "status": "recuperado",
+      "bytes": 2316346,
+      "sha256": "215f36fd3459f213de8e170d6a68e950131f97bcb910732ea01f452b3179f400",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P18.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P18.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P18.png",
+      "status": "recuperado",
+      "bytes": 2295595,
+      "sha256": "8458a4661938c4504d26ca7148865e3c2f989c56c21adc8dea9fb022877be929",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P19-capinha-foto-fiel-referencia-real.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P19-capinha-foto-fiel-referencia-real.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3541967,
+      "sha256": "7268bd122293e0fadabc02e59478c025be87075411267f2038bd45af4bea59ba",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P19.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P19.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P19.png",
+      "status": "recuperado",
+      "bytes": 2650558,
+      "sha256": "9ecdc2027aac56a50e5cf8c1a9ea9121e26edf2ba65082555cd70f4e4ece6b08",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P20.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P20.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P20.png",
+      "status": "recuperado",
+      "bytes": 2516345,
+      "sha256": "9c84315cd6747fab795633c47c0476b73ab8807adb5b6e850525dd001fb3b4f5",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P21.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P21.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P21.png",
+      "status": "recuperado",
+      "bytes": 2591119,
+      "sha256": "077bb6913b1d941e2d7947442870c3e9c11c2018e9966f776e201725bfb867ae",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P22.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P22.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P22.png",
+      "status": "recuperado",
+      "bytes": 2814911,
+      "sha256": "317cc18bc744aeb26adc2d47edc811a95e4ebae325a7aff83945a54e77a55458",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P23.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P23.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P23.png",
+      "status": "recuperado",
+      "bytes": 2491173,
+      "sha256": "99747a478a9902a14161d6a0df407c7f61ff0fcc9617c28d7b59fbea0bd94f43",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P24.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P24.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P24.png",
+      "status": "recuperado",
+      "bytes": 3082863,
+      "sha256": "f1987ad4264dbbf409335caf85e6e11f9c30e600f7d0a310d710fed8ba8fdb3b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "feed/P25.png",
+      "url": "https://preview-feed-story.netlify.app/feed/P25.png",
+      "http": "200",
+      "vinculo_identico_09_11": "feed/P25.png",
+      "status": "recuperado",
+      "bytes": 2270978,
+      "sha256": "a53da000cc6d358302e6f6ac51d98686aa40ce731fa961a18e006ee3aa5a93e3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "preview/black-friday-ui.js",
+      "url": "https://preview-feed-story.netlify.app/preview/black-friday-ui.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 15847,
+      "sha256": "8303a1437b0494b823e67ba7513e263243a35d5331a545608899d59041bdbc9e",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/black-friday.css",
+      "url": "https://preview-feed-story.netlify.app/preview/black-friday.css",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 8757,
+      "sha256": "b28574eb8c3043ef5b22e4e13e0059f41022446ed54fea49035da0011175617b",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/index.html",
+      "url": "https://preview-feed-story.netlify.app/preview/index.html",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1139955,
+      "sha256": "8f2ebfade5819622e6952bb57d635cbd6689e600011be0a821d76f7e3225725c",
+      "referencias": [
+        "ponto de entrada"
+      ]
+    },
+    {
+      "caminho": "preview/local-backup.css",
+      "url": "https://preview-feed-story.netlify.app/preview/local-backup.css",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 861,
+      "sha256": "054852d4c25f50540672cd944a3921d61b2885cb94debc0922c6c60aa29fc0a2",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/local-backup.js",
+      "url": "https://preview-feed-story.netlify.app/preview/local-backup.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 4485,
+      "sha256": "f3d9f9a1e7e1535193cae2ecbfe2cfc49f38dec39c20ba5b37913de800a3ff7a",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/ofertas-horizontais.css",
+      "url": "https://preview-feed-story.netlify.app/preview/ofertas-horizontais.css",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1119,
+      "sha256": "3caca7a92f0449bce7b531f1050f7d589e09b540252c8d0f21a67d7e13540632",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/ofertas-horizontais.js",
+      "url": "https://preview-feed-story.netlify.app/preview/ofertas-horizontais.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1783,
+      "sha256": "7c799aae28f9741d4666f550d8f6a8bab7f23e51a0c3b0a45e4254065b00a5a6",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/planejamento.css",
+      "url": "https://preview-feed-story.netlify.app/preview/planejamento.css",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 15533,
+      "sha256": "b1846ac1d6ceaef57b27e0c4dd154c199e6c131de5b3ced6951453975529fddd",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/planejamento.js",
+      "url": "https://preview-feed-story.netlify.app/preview/planejamento.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 47382,
+      "sha256": "8f7e181ce2d783f994c2388fbcb6f070e309aad80a2222a1b16e0cfe7dc24a31",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/preview-downloads.css",
+      "url": "https://preview-feed-story.netlify.app/preview/preview-downloads.css",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 773,
+      "sha256": "8d11bc5693cfb5fcbc170b9c5ece3be91a5b4b761ef2c54e9741b7f2814afb32",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "preview/preview-downloads.js",
+      "url": "https://preview-feed-story.netlify.app/preview/preview-downloads.js",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 10246,
+      "sha256": "185650f440706cc1175fcc7e3504f628b28a847dd6597cef49d17bf4f9aa376b",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/Esquenta-Black/2026-11-09-planilha/1349500000.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/Esquenta-Black/2026-11-09-planilha/1349500000.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/Esquenta-Black/2026-11-09-planilha/1412500000.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/Esquenta-Black/2026-11-09-planilha/1412500000.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/Esquenta-Black/2026-11-09-planilha/1415100002.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/Esquenta-Black/2026-11-09-planilha/1415100002.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/Esquenta-Black/2026-11-09-planilha/1518400004.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/Esquenta-Black/2026-11-09-planilha/1518400004.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "status": "recuperado",
+      "bytes": 60497,
+      "sha256": "1a9f18b9161402b8ba94155b1f850ebfde7c739528532a1e9b1f493181ab6db8",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "status": "recuperado",
+      "bytes": 50351,
+      "sha256": "b657811aeb3822ee51bf845085ff02e5ed80dce907e42f49baf60de09b0f8f53",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "status": "recuperado",
+      "bytes": 69602,
+      "sha256": "acdb68c4fbfc6e0be03e4cc62f271f3dbced8fa5f25226cb048ce09763b29896",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P01/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "status": "recuperado",
+      "bytes": 48823,
+      "sha256": "1d606add5798d04d2f292c6f3e8010712c3b2d3aa714841203784d6232475353",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-01.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 95596,
+      "sha256": "cbbcb8072293621291f14dc88e6d884b9837c4aa7a7a4ebb5601489cfcdcd386",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-02.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 85590,
+      "sha256": "da3e3a3f73b75691ecbb99c194320d7a4e8bb7a8c8a31ec8679d0598f68a2ab4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-03.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 96136,
+      "sha256": "f2e0cc927a53aa3f3cf58565a62d3bfb35e1dbc2bd6ea3233b097bbb42a59e4c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-04.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 90477,
+      "sha256": "4e23d5eda793a15516c38594cbff104688c3f57e90a412e27baf17af0ec86311",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-05.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 104439,
+      "sha256": "2c037920ba2cf2418a70f2c549274384c3f7a6a5b8e98fe91f573080a955954d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-06.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-06.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 97497,
+      "sha256": "b3194a0314c9c3045c586d765ea69f8d987a9bd045e1072f4fdd0167de938d97",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P02/2026-11-25-fotos-reais/foto-07.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P02/2026-11-25-fotos-reais/foto-07.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 103669,
+      "sha256": "3123cd8ecc3c6bc90516f9f1c5a9b7106c8dfea75eafe98732670e4c6f21a209",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P03/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P03/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P03/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 112933,
+      "sha256": "287d77a43ad4aadab5f1f6fcf5d194ae4f50dacefc82f6c0fe9a38418a8798d1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P03/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P03/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P03/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 90199,
+      "sha256": "b12a7aaf02d7835279d81f03dcfd701d1cdc41589fe3ae5915ff5a1e80133756",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P03/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P03/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P03/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 126508,
+      "sha256": "8d80b1c2e23864e669d517464678f1243ba88c75cc3e013ea9682736adfc251b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P03/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P03/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P03/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 52765,
+      "sha256": "10dca2a1a1c9dd396bbed29af83db6cb9dd750bad6229d3c278a001c03651011",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-23/caixa-01.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-23/caixa-01.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 939610,
+      "sha256": "9135c26fa246750ff1694916483ab8d5b956cd2a5272aa26d5ca47990d839c67",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-23/caixa-02.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-23/caixa-02.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 999456,
+      "sha256": "88ac1f9ac792cdf85b99dfe87a96ac8d3ae9fa96cdeeaf07b24f4de4151b4892",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-23/caixa-03.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-23/caixa-03.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 948406,
+      "sha256": "ec007ed3410256cc13b92e300d649c681e61307562cb82481016a4a44c0cf52a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-25-fotos-reais/foto-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-25-fotos-reais/foto-01.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 98372,
+      "sha256": "3dd63a6f5ea809919a282db9ca7215e8a07434a633d00056d4b1e7cc4a76e56b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-25-fotos-reais/foto-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-25-fotos-reais/foto-02.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 95593,
+      "sha256": "21113eb75c60c83f524bdb070ed81a6371c9705150ddb0005a5b963fa9c8dfb9",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-25-fotos-reais/foto-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-25-fotos-reais/foto-03.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 119124,
+      "sha256": "b083432fbb5dab2390d407d8b345c237560ca9481c7d864c2c77b11bb8796eeb",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-25-fotos-reais/foto-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-25-fotos-reais/foto-04.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 95985,
+      "sha256": "1d3b7651f139f1e1765c42fbe7e066be24f809a7367e3beea43e2d64e12d6c2a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P05/2026-11-25-fotos-reais/foto-05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P05/2026-11-25-fotos-reais/foto-05.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 108008,
+      "sha256": "3d18b32a47ea250c00a072329ad1ff7bcf6f48439044142fda5bed9ee775967d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P07/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P07/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P07/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 104564,
+      "sha256": "dedcff000dca3c38045ab9690192d360222836a1efc081bcd396c7b74f6860ba",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P07/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P07/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P07/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 92460,
+      "sha256": "ddf85f66cf46a0f32f2e209a622cc097a9a7418a66e297ea5883d57bcee2cb8c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P07/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P07/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P07/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 93092,
+      "sha256": "093af111dea4a2b37b4ce554f8e9cfd892d1bea3001907cf8c462a53f0c959a7",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P07/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P07/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P07/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 76635,
+      "sha256": "fba054aa1180c18b78b89b98e88020d49cf0c0b9e705db01fe11ccb8763a4e8e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P07/2026-11-06/caixa-05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P07/2026-11-06/caixa-05.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P07/2026-11-06/caixa-05.jpeg",
+      "status": "recuperado",
+      "bytes": 135311,
+      "sha256": "98e87533444807942cbe7d64b9f76686dd583d92f21ed424c11d1e585b3e3d9e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P09/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P09/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P09/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 101575,
+      "sha256": "dd93cbe8ba3bcede87c440c0faff16f60a68449d71869896f6024c6985ea8ab9",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P09/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P09/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P09/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 98482,
+      "sha256": "1242e433b77079e11f8e558e0d8cc7050301d1e43e54269c7d6e1bbe73f9b18d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P09/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P09/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P09/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 120531,
+      "sha256": "37c169c6937b7b52a3b2ae3fd6c4eb4f20b3a9066e1836f4533a8d8ac407acc0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P09/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P09/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P09/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 128403,
+      "sha256": "b8d0560f4a75658f85ca0b4981125608bec14868df9fd8137213099bf225c324",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P09/2026-11-06/caixa-05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P09/2026-11-06/caixa-05.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P09/2026-11-06/caixa-05.jpeg",
+      "status": "recuperado",
+      "bytes": 89198,
+      "sha256": "485b4244c1c623dd83de22193428ef8917c8361265c63b5f739319fb81ff01a7",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 91413,
+      "sha256": "d5e7c5bbdd576674a2e3341cb17dd8a69dd5581879d507ac702c07c07cc0f4af",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 58430,
+      "sha256": "6c3171bcaf8764b96e5a28e8c9dc81b7ea891ef080f6d72ab052a1411c486e76",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 63858,
+      "sha256": "66998ae16366a013a9c75a57153ea7d0d250feab81141738aeee0e7d06e2e890",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 54077,
+      "sha256": "eea42e42974a107cb1fb9c0f34d82a571ff4ad8b2dab28f8f547ad416a627170",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "status": "recuperado",
+      "bytes": 78921,
+      "sha256": "424735694d6d46917730ee88a34ab53b3d1a9579e1c0bfbbe4c8ec1e793305a6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "status": "recuperado",
+      "bytes": 46606,
+      "sha256": "4b0578bd0e5001728fb86f4d9b869f21d3045b7cde1bd08fd924ba38c7c985df",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "status": "recuperado",
+      "bytes": 85641,
+      "sha256": "0bf8f313d6703248fc1ac8dae8c87285a64e67787b4c8ab38d15d7579a4cd676",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P10/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "status": "recuperado",
+      "bytes": 83416,
+      "sha256": "f357bb16f0790944371eeb30c3d80d0eb35396eef5cc9dde01cea43ba542ba9c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P12/wiwu-t23-caixa-frente.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P12/wiwu-t23-caixa-frente.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P12/wiwu-t23-caixa-frente.jpeg",
+      "status": "recuperado",
+      "bytes": 77203,
+      "sha256": "51f049bfee96a5123b5f76037524e568a9af32ef444bb0fd61b78ee724281a58",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-01.jpeg",
+      "status": "recuperado",
+      "bytes": 52496,
+      "sha256": "7d6ebb32c8f68ada1d803f56e19c545829963c9a8c65d9dfe52669fdbbb1ac0d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-02.jpeg",
+      "status": "recuperado",
+      "bytes": 44990,
+      "sha256": "7f05de5b44b0f5cebf4d84cab7457475a32bea6144065822f29e702956ce190e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-03.jpeg",
+      "status": "recuperado",
+      "bytes": 107433,
+      "sha256": "26edc4ded8d921b05ad6196df7ce7cf761221e6a8cece6f007b7cfb9b7049fab",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P13/2026-11-09-amanha/caixaouproduto-04.jpeg",
+      "status": "recuperado",
+      "bytes": 44873,
+      "sha256": "ff545ba247e33d4318a9e61bbceb00cb37967e767eaa678681098720a1cbd9b6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P14/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P14/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P14/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 58941,
+      "sha256": "42cf268a33257f4987fa449716870c1b48b83dfb05989a66cf47ab9f53b3684a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P14/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P14/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P14/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 54151,
+      "sha256": "04a04d7af9d060ac9bf49941745b5630f1e713ab41a5e13fc097e42c27f1f145",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P14/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P14/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P14/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 107771,
+      "sha256": "40b4f169280573b0e9714a20a900f7e891b035d4fd8839d346f801fcc3ea6308",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-01.jpg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-01.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-01.jpg",
+      "status": "recuperado",
+      "bytes": 360599,
+      "sha256": "47a28595fed2e4652b8788d727fac8ac8f92a197969bae97a2f12b0cb5a0a9ff",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-02.jpg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-02.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-02.jpg",
+      "status": "recuperado",
+      "bytes": 124391,
+      "sha256": "99b3794584bcba88d297c184641a65861bc7e38d52bbed5d13bb7476f4940326",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-03.jpg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-03.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P15/2026-11-09/catalogo-iphone17-deepnavy-03.jpg",
+      "status": "recuperado",
+      "bytes": 196060,
+      "sha256": "fe552ea897e6a657dd8640b8ad5168ae5b653b70a3881f60d895b3569dd6b64f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P16/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P16/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P16/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 110325,
+      "sha256": "29fbc2245e851df2f52d768e6670c7a62e6db3f118d3a669dff77445472d8e6f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P16/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P16/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P16/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 60890,
+      "sha256": "d3d87c1f043e74fee753a536a3d8211f32baaa6a7b0f75fe21a7ff0f037cecd3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P16/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P16/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P16/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 120076,
+      "sha256": "11854b51dc265e9c38378edb0d0c8fc5b49fc578c94f554e42b140a6145efbe0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P16/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P16/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P16/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 82842,
+      "sha256": "7b3ef827bbc81f190c3743fc386d231c441aa6c41b68ef4b2f50537fdce447af",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P16/2026-11-06/caixa-05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P16/2026-11-06/caixa-05.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P16/2026-11-06/caixa-05.jpeg",
+      "status": "recuperado",
+      "bytes": 83998,
+      "sha256": "fa193be8551f5325618e15de1d046df88e7328bbe72e85d72506fe84775124db",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P17/2026-11-11/caixa-frente.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P17/2026-11-11/caixa-frente.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 697851,
+      "sha256": "014aab24439fe54e7e60db524cdff14ff10c533e636ce72fd62a886d61a70c89",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P17/2026-11-11/caixa-verso.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P17/2026-11-11/caixa-verso.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 939042,
+      "sha256": "e493e41d590e4588b7a0fe645e24dd1ab2cb740a215fd0a92033204a40f44fbd",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-frente.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-frente.jpeg",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-1.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-1.jpeg",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-2.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-2.jpeg",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-especificacoes.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-16/caixa-usbc-usbc-lateral-especificacoes.jpeg",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-25-fotos-reais/foto01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-25-fotos-reais/foto01.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 86831,
+      "sha256": "0479fce0adb246b2f2b276b38d3018d49d33c7e326907f72289a2793114b99b1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-25-fotos-reais/foto02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-25-fotos-reais/foto02.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 77259,
+      "sha256": "0f3909d576524cb03f969aebeef02d8b305f8d894e91c0b02bcc12f6b726b42e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-25-fotos-reais/foto03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-25-fotos-reais/foto03.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 143430,
+      "sha256": "34f342f02665efe3eef08ccac00357595f6fffd21d6145be31d684f5ccc2a39b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-25-fotos-reais/foto04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-25-fotos-reais/foto04.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 89561,
+      "sha256": "bf847b523e9a76aec19d4c5f31bbadcee3ddcb3b220d086387fa0ee0b4aa69a4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P19/2026-11-25-fotos-reais/foto05.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P19/2026-11-25-fotos-reais/foto05.jpeg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 99180,
+      "sha256": "bf654d92e176d8684917971faf112197de110abd47776214b63800ab5560a500",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P20/ella-dock-caixa-especificacoes.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P20/ella-dock-caixa-especificacoes.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P20/ella-dock-caixa-especificacoes.jpeg",
+      "status": "recuperado",
+      "bytes": 115448,
+      "sha256": "71ac13f7bc48e2466b783fc16bcef655cc4b97258224151e4eca9cdb16e853f0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P20/ella-dock-caixa-etiqueta.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P20/ella-dock-caixa-etiqueta.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P20/ella-dock-caixa-etiqueta.jpeg",
+      "status": "recuperado",
+      "bytes": 52310,
+      "sha256": "2b74d7573a3fdb3dc82fd71509de986caec32973afcc4d71f9fcf755e1b093ed",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P20/ella-dock-caixa-frente.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P20/ella-dock-caixa-frente.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P20/ella-dock-caixa-frente.jpeg",
+      "status": "recuperado",
+      "bytes": 78572,
+      "sha256": "65aeedd2e1422d2df27476de45351a77522863f1fa97df1588d634dbe1db193d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P20/ella-dock-caixa-lateral.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P20/ella-dock-caixa-lateral.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P20/ella-dock-caixa-lateral.jpeg",
+      "status": "recuperado",
+      "bytes": 47269,
+      "sha256": "4e85d01b3effbef8f737cbc40a4dde99fef1fd17b976ea27eb12fc1c414764b6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P23/2026-11-23/caixa-01.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P23/2026-11-23/caixa-01.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 906206,
+      "sha256": "6826247828ee6fca82605ab2ae49ef608fdde2e213cb1ade1158c9e37f937705",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P23/2026-11-23/caixa-02.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P23/2026-11-23/caixa-02.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 794807,
+      "sha256": "b487c82dea5c3157aaa6c660e958338d3bcc814cf02c7d02972ef0d9ac08b9a1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P23/2026-11-23/caixa-03.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P23/2026-11-23/caixa-03.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 833317,
+      "sha256": "9f5670265f3c86e61d20af25a6e0dbde323709abdb3be6606d7dad13e1c86b6a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-frente.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-frente.png",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P24/jbl-tune-780nc-caixa-frente.png",
+      "status": "recuperado",
+      "bytes": 867373,
+      "sha256": "b7b2651c4baf851a98904c167f3044631434419bcaccf1d282a68476ae957831",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-frente.webp",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-frente.webp",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 438446,
+      "sha256": "79f6fa7006a5881eab3eaf99b6b0b906ddfd1fba65d85e9e04240df7a0192878",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-lateral.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-lateral.png",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P24/jbl-tune-780nc-caixa-lateral.png",
+      "status": "recuperado",
+      "bytes": 958246,
+      "sha256": "c75b2ade29c5fc6634367606fa8a017c4b19da9e2ea695c6c00087663405af00",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-lateral.webp",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-lateral.webp",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 465054,
+      "sha256": "51adeacb576cf60d5f0be925aafbe38cbad7852fffabfecc269f96456f7c5985",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-verso.png",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-verso.png",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P24/jbl-tune-780nc-caixa-verso.png",
+      "status": "recuperado",
+      "bytes": 999379,
+      "sha256": "863396b0be3f9cb81243fca2d0c6b4d7ee448461b53a808716ce9345a3a80c16",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P24/jbl-tune-780nc-caixa-verso.webp",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P24/jbl-tune-780nc-caixa-verso.webp",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 489970,
+      "sha256": "769d3871387c4fc7e6319b18f3b0b4af5d4dc45cef89ccd3e85694b3b1df8f81",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P25/2026-11-06/caixa-01.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P25/2026-11-06/caixa-01.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P25/2026-11-06/caixa-01.jpeg",
+      "status": "recuperado",
+      "bytes": 82060,
+      "sha256": "d316dd45d45a41ae7306130716abcc1e623e091867c4b1c8fc87d3d4a4141ef3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P25/2026-11-06/caixa-02.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P25/2026-11-06/caixa-02.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P25/2026-11-06/caixa-02.jpeg",
+      "status": "recuperado",
+      "bytes": 71572,
+      "sha256": "1d55f2ff7454267fb9b03ee0e2ea9f7ecb87f06bb4447b8570b9d5a6c6de7075",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P25/2026-11-06/caixa-03.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P25/2026-11-06/caixa-03.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P25/2026-11-06/caixa-03.jpeg",
+      "status": "recuperado",
+      "bytes": 123619,
+      "sha256": "c5a8300296ea503818816181a4766eda60d53ca1407f8539b5570b9674cc797e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "referencias-produtos/P25/2026-11-06/caixa-04.jpeg",
+      "url": "https://preview-feed-story.netlify.app/referencias-produtos/P25/2026-11-06/caixa-04.jpeg",
+      "http": "200",
+      "vinculo_identico_09_11": "referencias-produtos/P25/2026-11-06/caixa-04.jpeg",
+      "status": "recuperado",
+      "bytes": 71753,
+      "sha256": "051b3fde1e3e63ed1d539e6a4db5c2bcb05ec30e7330c5e59b8ffea4676eaed1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-03-S1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-03-S1.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-03-S1.png",
+      "status": "recuperado",
+      "bytes": 1847505,
+      "sha256": "0ecc60f77555b38b789d1ad7d97161bdcd3d1014e145b36e37d8012a3914ce27",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-03-S2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-03-S2.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-03-S2.png",
+      "status": "recuperado",
+      "bytes": 1808161,
+      "sha256": "8e60d51dc938d89621abe04f17c781f8faa1a39eb6dba418968c377be96809d3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-03-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-03-S3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-03-S3.png",
+      "status": "recuperado",
+      "bytes": 1767483,
+      "sha256": "c618a22a88166010ba1484e60a2564184a33217589e19d1c5d89c8a83d7f0f27",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-04-S1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-04-S1.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-04-S1.png",
+      "status": "recuperado",
+      "bytes": 2223179,
+      "sha256": "15acbe7b5e86c9b8ab9ed4460f3d1ef8c89215600b78730015ae9b52f647cc17",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-04-S2-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-04-S2-v2.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-04-S2-v2.png",
+      "status": "recuperado",
+      "bytes": 2150013,
+      "sha256": "a9473147787738af1b756058aa2aa859cd335fc7ad51ebb239044c898806df98",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-04-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-04-S3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-04-S3.png",
+      "status": "recuperado",
+      "bytes": 2068322,
+      "sha256": "1eb79d1d326fdd56c55df8a396b918bef04f064b166f2bc9c1cb5340bd0f4875",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S1-fundo-neutro.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S1-fundo-neutro.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S1-fundo-neutro.png",
+      "status": "recuperado",
+      "bytes": 1956858,
+      "sha256": "eb4834e63404cd182d7b5078047866937b3facdc093a2a8aa5e3e7aec9eda9ee",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S2-ambientes.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S2-ambientes.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S2-ambientes.png",
+      "status": "recuperado",
+      "bytes": 2380581,
+      "sha256": "4e6943682f5ab4205e657884e16131767319524aab8fbbccc863435236afa5e8",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S3-ambientes.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S3-ambientes.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S3-ambientes.png",
+      "status": "recuperado",
+      "bytes": 2094594,
+      "sha256": "0c020d0d2d7e265aa8cf73661791fd4fb20f9c0827d747d67034b792af0af224",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S4-ambientes.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S4-ambientes.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S4-ambientes.png",
+      "status": "recuperado",
+      "bytes": 2244624,
+      "sha256": "210f1eaaee7e441ecbe0157eb529094705f7599c01dc27d8fc0b6a4f48375945",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S5-ambientes.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S5-ambientes.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S5-ambientes.png",
+      "status": "recuperado",
+      "bytes": 1972129,
+      "sha256": "f274b865d29b3d4df1712c65297ac99ef1f9ed1983dec685d8d5ee7805eba2b7",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-05-JBL6-S6-ambientes.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-05-JBL6-S6-ambientes.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-05-JBL6-S6-ambientes.png",
+      "status": "recuperado",
+      "bytes": 2012410,
+      "sha256": "9654f993093c5acf7b57f743822859dd7adff9850e4f71ded1a8cae382e917b1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S1.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S1.png",
+      "status": "recuperado",
+      "bytes": 2795304,
+      "sha256": "5fd79869864e97d7a12ef7585a0f89418839b2cb8e5485636eb0723b523f6452",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S2.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S2.png",
+      "status": "recuperado",
+      "bytes": 2381143,
+      "sha256": "b6c082d605f955749f51080ee8698dfdd98648d2f002a893fbde1811d887001f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S3.png",
+      "status": "recuperado",
+      "bytes": 2101564,
+      "sha256": "4ce8df6eda3c0a621bfd07e4760dbc5ffac44a116b10144e19346e4cd0491bc0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S4.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S4.png",
+      "status": "recuperado",
+      "bytes": 2301554,
+      "sha256": "80bcf32d0f5667a503ec973005ee82599f20317a2e27949463082f4afff9e9dc",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S5.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S5.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S5.png",
+      "status": "recuperado",
+      "bytes": 2814701,
+      "sha256": "40e3a7ec8d0df4508c5eaf381ac875de413435510d0f77a3f667ed3a23833829",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-06-CAIXAS6-S6.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-06-CAIXAS6-S6.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-06-CAIXAS6-S6.png",
+      "status": "recuperado",
+      "bytes": 2040927,
+      "sha256": "ff485463705af81f83748bb8f575e9ad38bc984e8f9e8b18abc66c85cf04aa02",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S1-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S1-v2.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S1-v2.png",
+      "status": "recuperado",
+      "bytes": 2352117,
+      "sha256": "b792ca5b285580cc2e2e6b61bf50bf0d970a140c451ae26cbd7a0c44cd5973e5",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S2.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S2.png",
+      "status": "recuperado",
+      "bytes": 2192566,
+      "sha256": "c43a0e4023d32abf57a23803fe715c5e9c0f398988b6e45e298f978c6a5547f6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S3.png",
+      "status": "recuperado",
+      "bytes": 2099034,
+      "sha256": "f63015af39b4c125c97b602b01f5e93a000b9706c182cb168bfc9f9b7cf06125",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S4.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S4.png",
+      "status": "recuperado",
+      "bytes": 1965336,
+      "sha256": "d53581b9f2bbd494943c7d39938589a3eec07f3a0e1f3a19211243d3e1e4ee4c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S5-revisado-20261109.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S5-revisado-20261109.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S5-revisado-20261109.png",
+      "status": "recuperado",
+      "bytes": 2044944,
+      "sha256": "ba814862c3d2952c604003392336c4a19e564eb911c4d9cf51d1667ab242c7c0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-07-CAIXAS6-S6-revisado-20261109.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-07-CAIXAS6-S6-revisado-20261109.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-07-CAIXAS6-S6-revisado-20261109.png",
+      "status": "recuperado",
+      "bytes": 1945853,
+      "sha256": "66642dfdb04238ab5cd6369ab32d1508676a1b4745c7948fc7a1b1ce0e35e98c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S1.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S1.png",
+      "status": "recuperado",
+      "bytes": 2011543,
+      "sha256": "c6fa4a9d3eb72877efaf1b9c0951b7e36799b12d97acbd011de4968c197fb28f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S2-revisado-20261109.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S2-revisado-20261109.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S2-revisado-20261109.png",
+      "status": "recuperado",
+      "bytes": 2759742,
+      "sha256": "6778e03683c86ed6d7eec44f06c8ea01349e9c22edbbce38bc6bf3ac7499f977",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S3.png",
+      "status": "recuperado",
+      "bytes": 2322363,
+      "sha256": "46605bbdcf8404dcb40efdcc126d3144239eaa87c7b7140b0f27f0ea5da949f4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S4-revisado-20261109.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S4-revisado-20261109.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S4-revisado-20261109.png",
+      "status": "recuperado",
+      "bytes": 3571876,
+      "sha256": "26e38874444656c27a36c1a58d90676fd7141e9720e97abbc74f40d677fce63c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S5.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S5.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S5.png",
+      "status": "recuperado",
+      "bytes": 3420420,
+      "sha256": "7e92fbc88c5d95a4afa24b06b5f9f2cabc92fa317e7a5bb1d065065ffb884f66",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-08-CAIXAS6-S6.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-08-CAIXAS6-S6.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-08-CAIXAS6-S6.png",
+      "status": "recuperado",
+      "bytes": 2330913,
+      "sha256": "28d5b05865ed00bbd06186d081b7cde8d1032f8a0289fcff6af92cb3314b6c55",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-BLACK6-S5-produtos-planilha-v4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-BLACK6-S5-produtos-planilha-v4.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-BLACK6-S5-produtos-planilha-v4.png",
+      "status": "recuperado",
+      "bytes": 2194074,
+      "sha256": "65c0befacf694d93faf73f23d230b948b4465ea2b7995c379ac236795d5ccda6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-BLACK6-S6-layout-v3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-BLACK6-S6-layout-v3.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-BLACK6-S6-layout-v3.png",
+      "status": "recuperado",
+      "bytes": 1622366,
+      "sha256": "350c0856397ef95790897793843f99e0f97aa4574bf885b71d3597c28305b83d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-FANCY-ANTECIPADO-S7.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-FANCY-ANTECIPADO-S7.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-FANCY-ANTECIPADO-S7.png",
+      "status": "recuperado",
+      "bytes": 2977696,
+      "sha256": "793a55383265f3e2db0daf697be4f4df81237795f9ef5d3aad29491486bbaf2e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-FANCY-ANTECIPADO-S8.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-FANCY-ANTECIPADO-S8.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-FANCY-ANTECIPADO-S8.png",
+      "status": "recuperado",
+      "bytes": 2663504,
+      "sha256": "c167a5481e6d132c96cde0dc515f3591bde003c54cad125c178e4d49be91728e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-ROTINA6-S1-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-ROTINA6-S1-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-ROTINA6-S1-caixas.png",
+      "status": "recuperado",
+      "bytes": 2534214,
+      "sha256": "e1fa35c8d0b4f86ef8c59fcecb3be9d01b64a04628a5163aaa8ec4f14ae930e3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-ROTINA6-S2-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-ROTINA6-S2-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-ROTINA6-S2-caixas.png",
+      "status": "recuperado",
+      "bytes": 2491310,
+      "sha256": "c914f2d5b982ef155ff273a10510e89f22a95a63736e06dfd524a1d0a44f1d78",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-ROTINA6-S3-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-ROTINA6-S3-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-ROTINA6-S3-caixas.png",
+      "status": "recuperado",
+      "bytes": 2604368,
+      "sha256": "d0a567fd26e5d3b6c4d662f31a74bdddd69e85cb77761881c15b639432e60983",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-09-ROTINA6-S4-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-09-ROTINA6-S4-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-09-ROTINA6-S4-caixas.png",
+      "status": "recuperado",
+      "bytes": 2703480,
+      "sha256": "86d22376aaef4e9e8f22bab846c2c0021e7f87e33dd109d0b239985d0d083219",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-REEL-ZOOM-S5-fonte-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-REEL-ZOOM-S5-fonte-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1697457,
+      "sha256": "2a7857a2f1f73d27eb2a04d036a5ad51774dcced3290133af1980965992df932",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-REEL-ZOOM-S6-fonte-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-REEL-ZOOM-S6-fonte-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1626209,
+      "sha256": "167f957a71de7363723a41375fb969a9540b7504188c01aa03e470af73b596bb",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-ROTINA6-S1-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-ROTINA6-S1-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-10-ROTINA6-S1-caixas.png",
+      "status": "recuperado",
+      "bytes": 2571884,
+      "sha256": "e8d5b7e24fa57fe3b6a6f901fb7f0443c1b46903eda5351c3239ea6f786a5336",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-ROTINA6-S2-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-ROTINA6-S2-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-10-ROTINA6-S2-caixas.png",
+      "status": "recuperado",
+      "bytes": 2338298,
+      "sha256": "31fd225de6509c7a0b24aca6b202053c21c5cac450d32ffc1edeebafcbb8deca",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-ROTINA6-S3-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-ROTINA6-S3-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-10-ROTINA6-S3-caixas.png",
+      "status": "recuperado",
+      "bytes": 2031422,
+      "sha256": "facff09af4a7b402058ea8f9a8e5584e4d35b81e1c7738bb7ad048a2b473403d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-10-ROTINA6-S4-caixas.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-10-ROTINA6-S4-caixas.png",
+      "http": "200",
+      "vinculo_identico_09_11": "stories/2026-11-10-ROTINA6-S4-caixas.png",
+      "status": "recuperado",
+      "bytes": 1989078,
+      "sha256": "0bab22a1e72a2b5b19b2dc952058c7d2f3aeed98010b9ceda96a9c99068abff5",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S1-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S1-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2668595,
+      "sha256": "b095a63b3ec92b79063e34db469ec1e46bda2ee862ed154866e77586e5addb41",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S2-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S2-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1900305,
+      "sha256": "1cf2db82f508294905d02536bd1b342bd9c6098710dc2a3a6163a48f28793cdf",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S3-capa-notebook-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S3-capa-notebook-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2622832,
+      "sha256": "2b7cc9cc7e0668d57c4a17252e68e6f92d3da10960b523393828b2ce72af7531",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S4-capa-notebook-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S4-capa-notebook-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2000855,
+      "sha256": "e37942d4b154f649ac9c517ecc8ed93207636fa3c8eae342791bab3139341b19",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S5-caixa-informacoes-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S5-caixa-informacoes-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2141611,
+      "sha256": "985bb5d8e69d19a242bce017c1da0614a11c6df7b612aecae8c802ac80fcb2df",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-11-ROTINA6-S6-caixa-informacoes-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-11-ROTINA6-S6-caixa-informacoes-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2277042,
+      "sha256": "96d1871ed490d7e20cb608156348c3c12ec4ddb9b984ed797f65feed695f909c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S1-magsafe-boombox4-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S1-magsafe-boombox4-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2477950,
+      "sha256": "c94ab5548452c9e019b1aa64da3659c60dc400a15960838420344d9387eebbc4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S2-magsafe-boombox4-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S2-magsafe-boombox4-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2392789,
+      "sha256": "cdc2cf9cbf424b1a4b3ef97fb693daf06d90767f0701dbe24f121ee38da2ebe0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S3-magsafe-boombox4-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S3-magsafe-boombox4-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2111934,
+      "sha256": "16fb66445a8f2f6f72241c90ef111c0baef824eacfd072586baa71fcd05c79cd",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S4-magsafe-boombox4-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S4-magsafe-boombox4-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2145180,
+      "sha256": "7fed59d795b06f6b886111058d9eae76c990febe10a6a25b9170a7e3a0b29865",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S5-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S5-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1719443,
+      "sha256": "fab08e7e2f7b99d75d53f4a4db823a0761b64399ef066fe7e4a050971758290b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-12-ROTINA6-S6-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-12-ROTINA6-S6-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2131136,
+      "sha256": "3687fdfbc7c39f8287ec83bd4ceae236d294deb401f06f8cb98aa52f8441f8b2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S1-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S1-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2156199,
+      "sha256": "b66ab9f2d051f5f99416b139874d328a4ed9b30d3f1ccdc54f51f67fbbeeaad9",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S2-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S2-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2373904,
+      "sha256": "b07cafea5bd6b39e70756e19aed54eed206f57b2d03d12825219bf39acc9428b",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S3-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S3-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1838351,
+      "sha256": "40ca01f3b4d46a01c7d804e933dbab3accffd215f423842e02ab3efdc0929208",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S4-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S4-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1973820,
+      "sha256": "a484f0358282038cd9974bd9e751b8c891e71b8fe53d9844f8943934b75d8ec2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S5-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S5-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2689671,
+      "sha256": "750d5c225a252dbfd3a2dc850f115d4dd99cf9f95c9ecc9e3ea6f423a693c06e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-13-ROTINA6-S6-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-13-ROTINA6-S6-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2227299,
+      "sha256": "43590092caa5362f5a8c390bfd90333737f85c7812e0b1b971ff8f23fe987830",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S1-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S1-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1989659,
+      "sha256": "005c8fdffd4acddd9f77a0d09a777357936294d6245bf8cd0b1c8cbf2b2fe46a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S2-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S2-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2256421,
+      "sha256": "1cfcbc69042516915e97800c84f38b4cf7b2b6221788dda44bac3396ef271d6d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S3-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S3-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2230071,
+      "sha256": "0b987b1ead61e1052dcd2c40269350e9a97e31685a4652d998ac487d1354ab78",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S4-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S4-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1999386,
+      "sha256": "e3a2b5c52fdf645a5c1ea69cc2e8f068c6108d66460b9a6b7745baa3492e7f8d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S5-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S5-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2102144,
+      "sha256": "87108872a54ff790640894dec3b41c75fd4e89e98a0ee6807dc4b29f5d5457c3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-14-ROTINA6-S6-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-14-ROTINA6-S6-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2082697,
+      "sha256": "2cc1971edf498f2406b86185a5d70b1fc43c58498b12be84580d9a0d1d06911d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S1-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S1-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1870035,
+      "sha256": "4c19cbff39da159f172f571e9e2d45544eb6ca4122f06917aa31e91cc521145f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S2-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S2-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1880680,
+      "sha256": "a7a886827d052d46efb962648939a0d32cc2709e28a235b7495ba30d7c7507f4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S3-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S3-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2805903,
+      "sha256": "1cfdd45b92547376297d5f84de75faf2cf3e8bec17843989c9fd3008ced19a81",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S4-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S4-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2373956,
+      "sha256": "7c9f5debd55dcf4b1ede0c2fc24c580501d3ee7d34260811b52006608d265282",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S5-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S5-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1630276,
+      "sha256": "ad91eb65b1cc6e5fbde43facb798a5060084c5bbea2b46cb0b4c90b81ca75682",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-15-ROTINA6-S6-arte-v1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-15-ROTINA6-S6-arte-v1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1903821,
+      "sha256": "604555ffc477a3a0697f326d8e024b5605946ba64f5842f469d104d003d366ea",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-01-11h00.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-01-11h00.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2221888,
+      "sha256": "d443008129011eadf9b29f17d1983756311944a4e1002214bb0a21200d1f11df",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-02-11h15.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-02-11h15.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2089731,
+      "sha256": "592e89bf52dcd56ba2c64a5aec69ad3707266c10d2f662f1eb65b54ab86e5946",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-03-15h00.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-03-15h00.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2026916,
+      "sha256": "e83be233b64a5586bb1ef6c7487432b9f560db53e5f76ceca23b2f074f74ce41",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-04-15h15.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-04-15h15.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2404878,
+      "sha256": "714b959fecf1154aaeb17fcf122f138eee3317775ac28397f4cc025c027a8cf8",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-05-18h30-somente-carteira.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-05-18h30-somente-carteira.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2269798,
+      "sha256": "ee6de644aa197defff77155b4304d7bb235d222b22ff56a16e197344d12f98f5",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-16-06-19h15-revisado-tecnico.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-16-06-19h15-revisado-tecnico.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2388910,
+      "sha256": "4a35fc9a217125a9dc66e794f831ac917bca91009f9b349a6e9dbaaf7876d2a0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-17-01-11h00.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-17-01-11h00.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2121107,
+      "sha256": "2a0a0d016482325f990c05ef062f60ed7a326bba82dbf322041279728dd2beb0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-17-02-11h15.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-17-02-11h15.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2243491,
+      "sha256": "a5dd503bb4ff1c33a65f2375a767bbfbcf5be0d4d6e58e64615b1f44abce02f6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-17-03-15h00.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-17-03-15h00.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2385235,
+      "sha256": "a25378b1df639e8da443ff36d048806b16f1ef9b8a753c54c3dd9a5cb52d02df",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-16-e-17/2026-11-17-04-15h15.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-16-e-17/2026-11-17-04-15h15.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2341739,
+      "sha256": "f7c5dc6d9cceafbbc0b1f3b5c1dcde4d316c7fc5836d894124aeca9598f545c1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/2026-11-23-S1-aukey.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/2026-11-23-S1-aukey.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3333239,
+      "sha256": "d7cea91b89ea16b01945a9c0ed389979059cc9150deb3c8355618125570d4c7c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/2026-11-23-S2-aukey.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/2026-11-23-S2-aukey.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3183251,
+      "sha256": "fd9f241dab10d5712729d0bb235c44ad458fe5bb137192d79110cb4453a852fc",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/2026-11-23-S3-capinha-rosa.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/2026-11-23-S3-capinha-rosa.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3513693,
+      "sha256": "258c0815231cdf6217bb7caeddbddcf4610c0215225288cc9ee9702077f93ada",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/2026-11-23-S4-capinha-rosa.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/2026-11-23-S4-capinha-rosa.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2923927,
+      "sha256": "d2a233095793160bfa6354c63619650cba9e4cb2fd87ef2b171f743d5fdacb65",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/controle/manifesto-S1-S2.json",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/controle/manifesto-S1-S2.json",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-caixas-revisadas/controle/manifesto-S3-S4.json",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-caixas-revisadas/controle/manifesto-S3-S4.json",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-estilo-isolution/2026-11-23-S5-smartwatch.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-estilo-isolution/2026-11-23-S5-smartwatch.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2692542,
+      "sha256": "2a067de69416d921528a44c33fc481fe26099c2f1a4f35d52ef17e2c67018162",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-23-estilo-isolution/2026-11-23-S6-smartwatch.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-23-estilo-isolution/2026-11-23-S6-smartwatch.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2849636,
+      "sha256": "2df2a2168ad86766e5673b128143ed1d9bf4021bdc5be31cb910e4f1db04c96a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-24-estilo-isolution/2026-11-24-S1-wiwu-t23-fones-corrigidos-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-24-estilo-isolution/2026-11-24-S1-wiwu-t23-fones-corrigidos-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2833951,
+      "sha256": "5da6e541f7236ce88e9a4e903ea12615e71f5577d53c3b312a10cb5b9473f148",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-24-estilo-isolution/2026-11-24-S2-wiwu-t23-tela-ligada-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-24-estilo-isolution/2026-11-24-S2-wiwu-t23-tela-ligada-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2784038,
+      "sha256": "f2e9354d23449a1059f045f0776d5334ebc2a0ea38a535bc500e0b2217f575ae",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-24-estilo-isolution/2026-11-24-S3-alca-dourada.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-24-estilo-isolution/2026-11-24-S3-alca-dourada.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3968766,
+      "sha256": "b798c7ce915fa7bd04697edfd878cb7a6936a133aef5dbb55852bc2aa605ec21",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-24-estilo-isolution/2026-11-24-S4-alca-dourada.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-24-estilo-isolution/2026-11-24-S4-alca-dourada.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3169065,
+      "sha256": "02868cabafa4c163504f7750a9e56471871880d64090a3c56b33fc78d8f8e7c0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-25-estilo-anterior-v4/2026-11-25-S1-capinha-laranja.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-25-estilo-anterior-v4/2026-11-25-S1-capinha-laranja.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3637307,
+      "sha256": "583a5ec06d790c88f1ae13cf2f0e91563868b4c8e4d15b52af9344b1c74516c2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-25-estilo-anterior-v4/2026-11-25-S2-capinha-laranja.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-25-estilo-anterior-v4/2026-11-25-S2-capinha-laranja.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2950226,
+      "sha256": "584569e1629a766122211e0022b8ad0a811768c913066697aa74e679f5206d3f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-25-estilo-anterior-v4/2026-11-25-S3-redmi-azul.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-25-estilo-anterior-v4/2026-11-25-S3-redmi-azul.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3109475,
+      "sha256": "5d0cf5630799ef7f705c1185761ffb967fe4d7a8001105b580a7208276862845",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/2026-11-25-estilo-anterior-v4/2026-11-25-S4-redmi-azul.png",
+      "url": "https://preview-feed-story.netlify.app/stories/2026-11-25-estilo-anterior-v4/2026-11-25-S4-redmi-azul.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3736387,
+      "sha256": "5c8caf3a13afe36756690c40b6a40958c5b09c6ad22ecc61c711c2eabfd3d362",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/ajustes-finais-25nov-v3/2026-11-27-S5-aeroguard-rosa.png",
+      "url": "https://preview-feed-story.netlify.app/stories/ajustes-finais-25nov-v3/2026-11-27-S5-aeroguard-rosa.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2884704,
+      "sha256": "5c6705397be519c0751a36be6488d151ae78d081f4d25175d91e4dcee41f2d13",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/ajustes-finais-25nov-v3/2026-11-27-S6-aeroguard-rosa.png",
+      "url": "https://preview-feed-story.netlify.app/stories/ajustes-finais-25nov-v3/2026-11-27-S6-aeroguard-rosa.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3051203,
+      "sha256": "7608b827ec56b6f2f166919d327573e3cd7a3c33579bfe42cbfa5780dbf37a13",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/ajustes-finais-25nov-v3/2026-11-29-S4-boombox4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/ajustes-finais-25nov-v3/2026-11-29-S4-boombox4.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3002102,
+      "sha256": "0b45ef9ca2833c5e61ca1d81463d87d5ad9fc7bfce90aefcafb2987647873875",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-26-S1-capinha-holografica.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-26-S1-capinha-holografica.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3026732,
+      "sha256": "1051d35c43b55670bdf4d696425deae7454445a7259bc3b9d4482da728c71854",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-26-S2-capinha-holografica.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-26-S2-capinha-holografica.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3592601,
+      "sha256": "cde858d8022866b1c506da539539de66bb51a28876967695b4090537469b7f53",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-26-S3-jbl-go4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-26-S3-jbl-go4.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2996176,
+      "sha256": "39fd7ed597bf90588f928ade22443f42f7e1614b18df8da4f69e490f2e1a348a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-26-S4-jbl-go4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-26-S4-jbl-go4.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3864357,
+      "sha256": "69bb95a4682ab96829e61411ce7c4f8d4e8d447f70b5ce5f083777b29e832135",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-27-S1-imenso-ultra.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-27-S1-imenso-ultra.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3085700,
+      "sha256": "b18d1bb3285158b71fae19c60644a8884b8bcc25d4350cf23b1b111db2183945",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-27-S2-imenso-ultra.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-27-S2-imenso-ultra.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3012732,
+      "sha256": "db80b7d3e987aae641c63d9a38f90482de50094aaf071dc3df57d999c87337c0",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-27-S3-dupla-aro.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-27-S3-dupla-aro.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3585956,
+      "sha256": "8fa5110e7bbf6a3c9bce36286826b53d48bf4d1a7b064ddcffe2c36ebf133aa5",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S1-iwill.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S1-iwill.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3577177,
+      "sha256": "c734ad95ff114c153388208dfa37e6df3c3368515333d64c78f64b21e67d4ac2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S2-iwill.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S2-iwill.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3102578,
+      "sha256": "e3d026d73782255fc27c1cca107723feed8e451293cae558c884b4ac2dc4cc93",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S3-sw03.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S3-sw03.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 4008103,
+      "sha256": "f6913bb2f616430640ad1dfb4037e3ec9233ac0bdfd90fec2c296cf6691bd529",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S4-sw03.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S4-sw03.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3525120,
+      "sha256": "31aa96bc9cfe9e88ac80cb16e8b64dcd11d2d871d0122f5c4f49c1e197688249",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S5-capinha-foto.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S5-capinha-foto.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3000007,
+      "sha256": "953b76a6ca41ea17637979b7fc9c243242431d3fea74b1b2d1f7254b71505fd4",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-28-S6-capinha-foto.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-28-S6-capinha-foto.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2950500,
+      "sha256": "2017ce7811218563f97508f17ac4d3c54636248d95a4b6333c88c129017d434c",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-29-S1-keyko-pop.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-29-S1-keyko-pop.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3508839,
+      "sha256": "1805d27b25b1d63924c5f8628337846c04bb4efa1ca7d2121b555f57e86ada45",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-29-S2-keyko-pop.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-29-S2-keyko-pop.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3262342,
+      "sha256": "8e12a77cb78d3e472e56a70de5e4210ce9cd8f64a32ede4abe1715eac98f8f1a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/diagramacao-26a29nov-v2/2026-11-29-S3-boombox4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/diagramacao-26a29nov-v2/2026-11-29-S3-boombox4.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3608897,
+      "sha256": "df5c7726c7aeafb9580092b0c969d98a59b4ac2d495f84af1f71a4fc23245370",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/reel-neutro-logo-26nov/2026-11-26-S5.png",
+      "url": "https://preview-feed-story.netlify.app/stories/reel-neutro-logo-26nov/2026-11-26-S5.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2046316,
+      "sha256": "6e2d70b918a0c60af67816506617ccd7e79834117a98d0868267f2b8a963eaa9",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/reel-neutro-logo-26nov/2026-11-26-S6.png",
+      "url": "https://preview-feed-story.netlify.app/stories/reel-neutro-logo-26nov/2026-11-26-S6.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1822790,
+      "sha256": "d667a6505e07a3dc5f56954e5007d9f296f2a28877689c6afe66fb21a6513570",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/reels-24-26nov-2026/2026-11-24-S5.png",
+      "url": "https://preview-feed-story.netlify.app/stories/reels-24-26nov-2026/2026-11-24-S5.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3828823,
+      "sha256": "8450e6d8110a5e8d87d75774ed6568b13a548926e1c22ad04b075e5d7d4c3708",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/reels-24-26nov-2026/2026-11-24-S6.png",
+      "url": "https://preview-feed-story.netlify.app/stories/reels-24-26nov-2026/2026-11-24-S6.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3823524,
+      "sha256": "4fab2c37d093ddb43d6fad042846d9a75f3aa98c7f2eea099c7f0ce46ff9df2e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-16-11-usbc-capa/2026-11-18-REV-S1.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-16-11-usbc-capa/2026-11-18-REV-S1.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2515724,
+      "sha256": "359f71fd9890f0227b652da69cc681725972cc1d29197c43f9601258d25fd34a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-16-11-usbc-capa/2026-11-18-REV-S2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-16-11-usbc-capa/2026-11-18-REV-S2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2163204,
+      "sha256": "e97fe7136e2ba92849977f971fb7a638f0c2ce0cad0804bd805a234f11e7e8ba",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-16-11-usbc-capa/2026-11-18-REV-S3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-16-11-usbc-capa/2026-11-18-REV-S3.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2082138,
+      "sha256": "a36197616ec2c0ab2d2762429d3e18749df98d54b2851fdba1a7fb44fcda63db",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-16-11-usbc-capa/2026-11-18-REV-S4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-16-11-usbc-capa/2026-11-18-REV-S4.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2352039,
+      "sha256": "bf86a0efa8ece1fe1682b24b9377965ff235f9af403fcf39ef5e860d0695e780",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-16-11-usbc-capa/2026-11-20-REV-S6.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-16-11-usbc-capa/2026-11-20-REV-S6.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-jbl-speck-19-11/2026-11-20-S5-jbl.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-jbl-speck-19-11/2026-11-20-S5-jbl.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2242579,
+      "sha256": "cea362140b978c5baef79e3316603962b02d963480e34a265b52ffa4b41be579",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl-sem-asteriscos-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl-sem-asteriscos-v2.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl-texto-baixo-v3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl-texto-baixo-v3.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1989589,
+      "sha256": "44fc3ed5664f54b59d4776df821d02e9761d7b11b7e3fc7e4dff34364e971e63",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-jbl-speck-19-11/2026-11-20-S6-jbl.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-reel-vitrine-19-11/2026-11-22-S5-vitrine.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-reel-vitrine-19-11/2026-11-22-S5-vitrine.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2175404,
+      "sha256": "c9a932b827abfb8c3023d3eee3ab1652218628984ab9793baa033d01f7871ed1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-reel-vitrine-19-11/2026-11-22-S6-vitrine.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-reel-vitrine-19-11/2026-11-22-S6-vitrine.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1946189,
+      "sha256": "990c5315e45212a06927a770c96c89f50c805625240a6108cdc6f7bfb9939311",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-trend-18-11/2026-11-19-S5-trend.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-trend-18-11/2026-11-19-S5-trend.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1586693,
+      "sha256": "2c2986768556a1e77ddf0bb6545029125cc11c0328cf28f58593ee1144e7b073",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-trend-18-11/2026-11-19-S6-trend.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-trend-18-11/2026-11-19-S6-trend.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1559046,
+      "sha256": "1fc63a42021c3a37ab3f8477dce3f5aa4a6763872e60baa8007f61291f70fe38",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-trend-18-11/2026-11-22-S5-UP03.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-trend-18-11/2026-11-22-S5-UP03.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/revisao-trend-18-11/2026-11-22-S6-UP03.png",
+      "url": "https://preview-feed-story.netlify.app/stories/revisao-trend-18-11/2026-11-22-S6-UP03.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-17-S5-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-17-S5-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1698778,
+      "sha256": "eddabe5aabd89961d99d6b2cda36e76fb0a0d217595dfa6535244440099bfe7f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-17-S6-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-17-S6-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1579264,
+      "sha256": "c4a70308e11ce0f2e7661f091c012e5855dab764efd7fd29664a41db4e42ba65",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-18-S5-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-18-S5-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2685381,
+      "sha256": "fccde96ebcdcabd0e8ab1f414edc7ce9ccaf31f06a2ad9a0c0cde866c3fea7d8",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-18-S6-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-18-S6-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2197484,
+      "sha256": "35f94b3767eec25121af9efa938e1bdf794ced80b26d05de818b4a042a5170f2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-19-S1-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-19-S1-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2164173,
+      "sha256": "3ef797baf0e58fa5abd2570e96129a9c8ce695b246de4e9872f7b8b7d37a6339",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-19-S2-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-19-S2-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1983145,
+      "sha256": "133b4e816e8606e5281cdd5289d41f3d287bae47f0871e92cfbd87b7613b3e11",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-19-S3-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-19-S3-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2419253,
+      "sha256": "9fd1c1a9fd4417fd6d6b23314ddc010bd8215ed13fd2008f56da3c6072a7eced",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-19-S4-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-19-S4-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2370239,
+      "sha256": "0b4f9b4daa91d894c958ce3917394e16829e724f3572f13da0bcdeb476ce795f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S1-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S1-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2040681,
+      "sha256": "9d1a07eea2b3729c52cd6691d082a3a97ee69302a81473b609e455eec37131c2",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-corrigido-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-corrigido-v2.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-escala-powerbank-v5.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-escala-powerbank-v5.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcao-v3.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcao-v3.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcao-v4.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcao-v4.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcoes-produtos-v7.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado-proporcoes-produtos-v7.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1879886,
+      "sha256": "60afe6cef977a014ed4dee9a43fc9416b0129a7192b73cdb258d995789c4cdd3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S2-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S2-equilibrado.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S3-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S3-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2479984,
+      "sha256": "3cb4bfb45348c063a70043822f8bf8bdf0a24b7bc7d1e2457f37a3123956e34f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-20-S4-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-20-S4-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1974225,
+      "sha256": "80fa0f1e423c3e35b15b72ced1ad2c34a89cefccb2f86f8e5b25281c9553ddd3",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S1-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S1-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2173728,
+      "sha256": "12b155e16c2b46b8a26a6c950cb2c6333e75f162d56f67fcea241c8519a51b50",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S2-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S2-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2032952,
+      "sha256": "5534b21d1b918516f63eae5fce2e32f093cd5844c3d21913386052562f15b33f",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S3-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S3-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1900466,
+      "sha256": "592569268637a5db255dd8162fd088ffd8389525b5517e27361fd3c044468c62",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S4-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S4-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2214011,
+      "sha256": "8861904fce27a9375400ccf78f11e50be20025b7524ed92b3ce95fc49e8c13ae",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S5-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S5-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2052563,
+      "sha256": "45467ec35cfc92299eaa9d8d0d485c91a509ae357db438c48b5c521fc4c4625d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S6-equilibrado-corrigido-v2.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S6-equilibrado-corrigido-v2.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1986490,
+      "sha256": "e3375e06936886066ae85ac55f371eae47617115504a2a5dc76e6cba84563306",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-21-S6-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-21-S6-equilibrado.png",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-22-S1-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-22-S1-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2626666,
+      "sha256": "1c26e833519917b5167dd0131baa4a00c2e0b4b59b11df21cee1c457f9b6e2f1",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-22-S2-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-22-S2-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2835703,
+      "sha256": "a4a662ea5d76c838902537ce80a6c941f1a99de4aa74df4a2fb98a2d0616b17a",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-22-S3-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-22-S3-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2298051,
+      "sha256": "e5cb75e381dbe5d3b48d5d9982dab2fdb6c5cea0bd4eb1d8c876e95725150184",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/semana-16-a-22-11/2026-11-22-S4-equilibrado.png",
+      "url": "https://preview-feed-story.netlify.app/stories/semana-16-a-22-11/2026-11-22-S4-equilibrado.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2106134,
+      "sha256": "c35b05a70af8fb08bea1f86ef6631776c7ef873c8c9311bf5ceb5fe708e2de20",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/story-sem-ruido-26nov/2026-11-27-S4-dupla-aro.png",
+      "url": "https://preview-feed-story.netlify.app/stories/story-sem-ruido-26nov/2026-11-27-S4-dupla-aro.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3251778,
+      "sha256": "1a688f3c338519520d6205350bc9e92871a7538049021a92f30d30e0e9d8b5ab",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/texturas-corrigidas-24nov/2026-11-25-S5-laut-keyko.png",
+      "url": "https://preview-feed-story.netlify.app/stories/texturas-corrigidas-24nov/2026-11-25-S5-laut-keyko.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3510471,
+      "sha256": "b3116e2c3f86b104fd8c4305bdec390990a09def157a1a15c0323ed294d8b62e",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/texturas-corrigidas-24nov/2026-11-25-S6-laut-keyko.png",
+      "url": "https://preview-feed-story.netlify.app/stories/texturas-corrigidas-24nov/2026-11-25-S6-laut-keyko.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3109825,
+      "sha256": "28a9da47a3aefaf41c99b53d461c2d57da4657667b86fedcd82259d46ed049da",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/texturas-corrigidas-24nov/capinha-foto-detalhe.png",
+      "url": "https://preview-feed-story.netlify.app/stories/texturas-corrigidas-24nov/capinha-foto-detalhe.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2744470,
+      "sha256": "5f8e83a4f8e93affa9a97e4fdd7c9d8834ea6a47d3d5e0f0044699a53631da4d",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "stories/texturas-corrigidas-24nov/capinha-foto-intro.png",
+      "url": "https://preview-feed-story.netlify.app/stories/texturas-corrigidas-24nov/capinha-foto-intro.png",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3652998,
+      "sha256": "4d080f8cff6842a3f36ec063c2569bb3161bf9a0ddfbc947ca7e2e0da9cf14f6",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "textos/analise-caixas-09-11-2026.json",
+      "url": "https://preview-feed-story.netlify.app/textos/analise-caixas-09-11-2026.json",
+      "http": "404",
+      "referencias": [
+        "Analise citada no texto do JSON editorial"
+      ],
+      "status": "indisponivel"
+    },
+    {
+      "caminho": "textos/analise-caixas-10-11-2026.json",
+      "url": "https://preview-feed-story.netlify.app/textos/analise-caixas-10-11-2026.json",
+      "http": "404",
+      "referencias": [
+        "Analise citada no texto do JSON editorial"
+      ],
+      "status": "indisponivel"
+    },
+    {
+      "caminho": "textos/conteudo.json",
+      "url": "https://preview-feed-story.netlify.app/textos/conteudo.json",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1384045,
+      "sha256": "5ad67c4a4e0c53a162e29b73339ff1f4f029bbd9fcf871b6ccc24ab389eef11a",
+      "referencias": [
+        "ponto de entrada"
+      ]
+    },
+    {
+      "caminho": "textos/roteiro.md",
+      "url": "https://preview-feed-story.netlify.app/textos/roteiro.md",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 31826,
+      "sha256": "5dcd39d055820b21947372a8189bc7e1558de9f343540c416a2ed828803f624a",
+      "referencias": [
+        "HTML"
+      ]
+    },
+    {
+      "caminho": "textos/stories-por-dia.md",
+      "url": "https://preview-feed-story.netlify.app/textos/stories-por-dia.md",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 104055,
+      "sha256": "dd01d1df7a673538274ac0c4978d1e6c6961c9e0d9286b788aab27e1aa516d1c",
+      "referencias": [
+        "referencia em JS"
+      ]
+    },
+    {
+      "caminho": "videos/reel-5-24-11-2026.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-5-24-11-2026.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 168645,
+      "sha256": "36a68452536ead58638b60bd106f1fc9f03d3ca9845ae10c94bba2ea1562877a",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reel-5-24-11-2026.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-5-24-11-2026.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2450879,
+      "sha256": "2efb3837cbba47db20c9c5de7719c8114fae5e7299d4204629a1dae5a49d5259",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reel-6-26-11-2026.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-6-26-11-2026.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 78558,
+      "sha256": "defd01c20fc54d2b176907578e3b365f98d9b0e6423e6d63b34fe19c2111d327",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reel-6-26-11-2026.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-6-26-11-2026.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 5489951,
+      "sha256": "d575e58756197f7eb301fa8a1a1cd67fd5c55b5a7a8f3cf42a3e429261436b25",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reel-vitrine-22-11-2026.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-vitrine-22-11-2026.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 91279,
+      "sha256": "816d129213a54478414ed6f0fb99c1028f8ac38b0872c7f9dc50e034ad8178f0",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reel-vitrine-22-11-2026.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reel-vitrine-22-11-2026.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1545255,
+      "sha256": "126af616d00ecf90eb0abe755354152ccabb4d3dd302f12838c2cc08ad98f109",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-01.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-01.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 182913,
+      "sha256": "129a975dd9da734755833cec5f57f707704418e083e1173c4139dd04fcc1bd10",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-01.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-01.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 3166488,
+      "sha256": "3608d7239ae7a96a30d7d8f7e2e478bdc1d65e21b7ccc2b662bfef1ab508f5de",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-02.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-02.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 185696,
+      "sha256": "6c345b73d21d4fe88e23ca0fbe183414835dae468a78df3fe21a818cd5a7a131",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-02.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-02.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 2455482,
+      "sha256": "cc3087127d0dd85c65828565f46c3d7d21a711fd5a206ab459fa8c2d840b9cb5",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-03.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-03.jpg",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-03.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-03.mp4",
+      "http": "404",
+      "status": "indisponivel",
+      "referencias": [
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-humor-1.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-humor-1.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/reels-humor-1.jpg",
+      "status": "recuperado",
+      "bytes": 106269,
+      "sha256": "a545c3ad979b9c99438c281c8120e2953af57a139d45ea08671db576e8b61b42",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-humor-1.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-humor-1.mp4",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/reels-humor-1.mp4",
+      "status": "recuperado",
+      "bytes": 2133445,
+      "sha256": "dccb3c8d7dd1d7aeb98befe5eca4bcb59c5978ead89fa23f2f94d572c9cb6955",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-humor-7.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-humor-7.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/reels-humor-7.jpg",
+      "status": "recuperado",
+      "bytes": 152178,
+      "sha256": "19533f7c9b2bcc30e88aacfc91e0859fd464bda960c1fccf2c492388b8022b22",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/reels-humor-7.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/reels-humor-7.mp4",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/reels-humor-7.mp4",
+      "status": "recuperado",
+      "bytes": 5856113,
+      "sha256": "25569669ff1d5b63ec250bfaa804c08e4576cfef76462c6cd55f82f15a77b99c",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/trend-1080p.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/trend-1080p.jpg",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/trend-1080p.jpg",
+      "status": "recuperado",
+      "bytes": 102437,
+      "sha256": "75e78996803504d726c6c018726b602a043d71f83e1709872fe137655184f24d",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/trend-1080p.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/trend-1080p.mp4",
+      "http": "200",
+      "vinculo_identico_09_11": "videos/trend-1080p.mp4",
+      "status": "recuperado",
+      "bytes": 2668588,
+      "sha256": "39d421f4f3e5fd7bbe3108e5f075aa0b2bdf983448f12944c4cec388b3f65b0d",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/trend-gta-iphone-19-11.jpg",
+      "url": "https://preview-feed-story.netlify.app/videos/trend-gta-iphone-19-11.jpg",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 70669,
+      "sha256": "9262e3335a206c59b9076fb38d08628d690dc5f7e1b9f754dc60ed066e159c77",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    },
+    {
+      "caminho": "videos/trend-gta-iphone-19-11.mp4",
+      "url": "https://preview-feed-story.netlify.app/videos/trend-gta-iphone-19-11.mp4",
+      "http": "200",
+      "status": "recuperado",
+      "bytes": 1533385,
+      "sha256": "2946f5ee701d7235f5d731daf3c07ae20915eaaeb5439e833a96ee76845bc2ff",
+      "referencias": [
+        "HTML",
+        "JSON publicado",
+        "dados incorporados no HTML publicado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "product": "P36",
+    "label": "Capinha com aro rosa · iPhone 17 Pro Max",
+    "stories": [
+      {
+        "title": "Aro rosa em\ndestaque.",
+        "note": "Traseira transparente com recortes\nseparados para câmera e sensores.",
+        "photo": "midia/produtos/rosa-aro-fechado-story-12dez.png",
+        "art": "artes/2026-12-12-Aro-Rosa-01.png"
+      },
+      {
+        "title": "Abra o aro.",
+        "note": "O aro articulado funciona como apoio.\nConfira o encaixe com a iSolution.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/rose.png",
+        "art": "artes/2026-12-12-Aro-Rosa-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P19",
+    "label": "Capinha Creative · Personalizável",
+    "stories": [
+      {
+        "title": "Sua foto na capa.",
+        "note": "Escolha a imagem que aparece\nno painel traseiro.",
+        "photo": "midia/produtos/creative-panda-story-12dez.png",
+        "art": "artes/2026-12-12-Creative-01.png"
+      },
+      {
+        "title": "Outra arte,\noutro visual.",
+        "note": "Confira a versão compatível\ncom seu iPhone.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/creative-isolution-story-12dez.png",
+        "art": "artes/2026-12-12-Creative-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P32",
+    "label": "AMET Ultra Crystal · iPhone Duo",
+    "stories": [
+      {
+        "title": "Duas partes.\nUm Duo.",
+        "note": "Capa frontal e traseira transparentes\npara o iPhone Duo dobrável.",
+        "photo": "midia/produtos/duo-aberto-referencia-apple.png",
+        "art": "artes/2026-12-12-AMET-Duo-01.png"
+      },
+      {
+        "title": "Na mão, na bolsa.",
+        "note": "Anel MagSafe branco na traseira.\nConfira o encaixe com a iSolution.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/duo-fechado-story-09dez.png",
+        "art": "artes/2026-12-12-AMET-Duo-02.png"
+      }
+    ]
+  }
+]

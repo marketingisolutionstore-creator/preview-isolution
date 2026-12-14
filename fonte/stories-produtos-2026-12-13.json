@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P33",
+    "label": "AKTIV Woven Tech II · iPhone 18 Pro Max",
+    "stories": [
+      {
+        "title": "Textura de perto.",
+        "note": "Acabamento tramado em Cherry Red.\nVersão para iPhone 18 Pro Max.",
+        "photo": "midia/produtos/aktiv-13dez-pedra.png",
+        "art": "artes/2026-12-13-AKTIV-Woven-01.png"
+      },
+      {
+        "title": "Pronta para sair.",
+        "note": "Perfil fino e acabamento tramado.\nConfira o encaixe para seu iPhone.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/aktiv-13dez-bolsa.png",
+        "art": "artes/2026-12-13-AKTIV-Woven-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P30",
+    "label": "Carregador WIWU 3 em 1 · WI-W038",
+    "stories": [
+      {
+        "title": "Tudo no\nmesmo lugar.",
+        "note": "Base 3 em 1 para celular, relógio\ne fones compatíveis.",
+        "photo": "midia/P30-wiwu-carregador-story-1.png",
+        "art": "artes/2026-12-13-WIWU-01.png"
+      },
+      {
+        "title": "De perto, a base.",
+        "note": "Liga de alumínio. Saídas indicadas\nna caixa de 15 W, 3 W e 2,5 W.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+        "art": "artes/2026-12-13-WIWU-02.png"
+      }
+    ]
+  }
+]

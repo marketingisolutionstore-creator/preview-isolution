@@ -1,0 +1,283 @@
+{
+  "datas": {
+    "2026-12-07": {
+      "id": "O01",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 70 na capa TechMoove",
+      "publicado": {
+        "origem": "Post de 7 de dezembro confirmado pela iSolution",
+        "feedConfirmado": true
+      },
+      "ofertas": [
+        "O01"
+      ],
+      "stories": [
+        "O01",
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-08": {
+      "id": "P12",
+      "tipo": "produto",
+      "titulo": "Fones WIWU T23 com estojo touchscreen colorido",
+      "publicado": {
+        "origem": "Arquivos de 8 de dezembro fornecidos pela iSolution",
+        "feed": "midia/publicado-2026-12-08/feed-wiwu-t23.jpeg",
+        "stories": [
+          "midia/publicado-2026-12-08/01-jbl-tune-780nc-ouca-do-seu-jeito.jpeg",
+          "midia/publicado-2026-12-08/02-jbl-tune-780nc-da-musica-as-chamadas.jpeg",
+          "midia/publicado-2026-12-08/03-iwill-capa-envelope-caramelo.jpeg",
+          "midia/publicado-2026-12-08/04-iwill-capa-envelope-fecho-magnetico.jpeg",
+          "midia/publicado-2026-12-08/05-wiwu-t23-estojo-com-tela.jpeg",
+          "midia/publicado-2026-12-08/06-wiwu-t23-controle-no-estojo.jpeg",
+          "midia/publicado-2026-12-08/07-techmoove-natal-70.jpeg"
+        ]
+      },
+      "stories": [
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-09": {
+      "id": "O02",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 100 na capa TechMoove",
+      "ofertas": [
+        "O02"
+      ],
+      "stories": [
+        "O02",
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-10": {
+      "id": "P14",
+      "tipo": "produto",
+      "titulo": "Capa envelope caramelo para notebook",
+      "stories": [
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-11": {
+      "id": "O03",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · 50% na capa TechMoove com película Zeus",
+      "ofertas": [
+        "O03"
+      ],
+      "stories": [
+        "O03",
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-12": {
+      "id": "P32",
+      "tipo": "produto",
+      "titulo": "AMET Ultra Crystal MagSafe Duo",
+      "stories": [
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ],
+      "visualFonte": "midia/produtos/duo-aberto-referencia-apple.png"
+    },
+    "2026-12-13": {
+      "id": "O04",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 70 na capa TechMoove",
+      "ofertas": [
+        "O01"
+      ],
+      "stories": [
+        "O01",
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-14": {
+      "id": "P31",
+      "tipo": "produto",
+      "titulo": "Capinha Classic com apoio",
+      "stories": [
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-15": {
+      "id": "O05",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 100 na capa TechMoove",
+      "ofertas": [
+        "O02"
+      ],
+      "stories": [
+        "O02",
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-16": {
+      "id": "P29",
+      "tipo": "produto",
+      "titulo": "iWill Hub USB-C Stand 10 em 1",
+      "stories": [
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-17": {
+      "id": "O06",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · 50% na capa TechMoove com película Zeus",
+      "ofertas": [
+        "O03"
+      ],
+      "stories": [
+        "O03",
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-18": {
+      "id": "P30",
+      "tipo": "produto",
+      "titulo": "WIWU WI-W038 · carregador sem fio 3 em 1",
+      "stories": [
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-19": {
+      "id": "O07",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 70 na capa TechMoove",
+      "ofertas": [
+        "O01"
+      ],
+      "stories": [
+        "O01",
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-20": {
+      "id": "P33",
+      "tipo": "produto",
+      "titulo": "AKTIV Tech Woven Tech II",
+      "stories": [
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-21": {
+      "id": "O08",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · R$ 100 na capa TechMoove",
+      "ofertas": [
+        "O02"
+      ],
+      "stories": [
+        "O02",
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-22": {
+      "id": "P13",
+      "tipo": "produto",
+      "titulo": "Fones Redmi azuis",
+      "stories": [
+        "O01"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-23": {
+      "id": "O09",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · 50% na capa TechMoove com película Zeus",
+      "ofertas": [
+        "O03"
+      ],
+      "stories": [
+        "O03",
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    },
+    "2026-12-24": {
+      "id": "P34",
+      "tipo": "produto",
+      "titulo": "WIWU AeroShield Aurora",
+      "stories": [
+        "O02"
+      ],
+      "horaStoriesNatal": [
+        "17:30"
+      ]
+    },
+    "2026-12-25": {
+      "id": "O10",
+      "tipo": "oferta",
+      "titulo": "Promoção de Natal · Descontos nas capinhas TechMoove",
+      "ofertas": [
+        "O01",
+        "O02",
+        "O03"
+      ],
+      "stories": [
+        "O01",
+        "O03"
+      ],
+      "horaStoriesNatal": [
+        "19:00",
+        "19:15"
+      ]
+    }
+  }
+}

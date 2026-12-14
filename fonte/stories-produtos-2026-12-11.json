@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P21",
+    "label": "Fancy Suprema Neo Slim · FP09",
+    "stories": [
+      {
+        "title": "Carga para levar.",
+        "note": "Power bank magnético com capacidade\nnominal de 10.000 mAh.",
+        "photo": "midia/produtos/fancy-fp09-proporcao.png",
+        "art": "artes/2026-12-11-Fancy-FP09-01.png"
+      },
+      {
+        "title": "USB-C ou indução.",
+        "note": "Até 20 W por USB-C e até 15 W sem fio\nem aparelhos compatíveis.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/fancy-fp09-anel-story-11dez.png",
+        "art": "artes/2026-12-11-Fancy-FP09-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P37",
+    "label": "WIWU AeroGuard Ultra",
+    "stories": [
+      {
+        "title": "Dark Cherry\nde perto.",
+        "note": "Traseira translúcida, bordas\nDark Cherry e aro integrado.",
+        "photo": "midia/produtos/wiwu-aeroguard-fechada-story-11dez.png",
+        "art": "artes/2026-12-11-WIWU-AeroGuard-01.png"
+      },
+      {
+        "title": "Apoio giratório.",
+        "note": "O aro gira 360° para ajustar o apoio\ndo aparelho, conforme a embalagem.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/wiwu-aeroguard-apoio-story-11dez.png",
+        "art": "artes/2026-12-11-WIWU-AeroGuard-02.png"
+      }
+    ]
+  }
+]
