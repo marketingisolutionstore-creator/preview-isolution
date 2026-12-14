@@ -180,5 +180,80 @@
       "fume-marinho-rosada",
       "marfim-grafite"
     ]
+  },
+  "ajustes_stories": {
+    "2026-12-14-story-1.png": {
+      "contorno": "retoque-marinho-rosada",
+      "area_contorno": [
+        519,
+        635,
+        837,
+        714
+      ]
+    },
+    "2026-12-15-story-1.png": {
+      "contorno": "retoque-fume-marinho-rosada",
+      "area_contorno": [
+        155,
+        650,
+        890,
+        735
+      ]
+    },
+    "2026-12-15-story-2.png": {
+      "contorno": "retoque-marfim-grafite",
+      "area_contorno": [
+        205,
+        640,
+        885,
+        725
+      ]
+    },
+    "2026-12-16-story-1.png": {
+      "contorno": "retoque-azuis-veludo",
+      "area_contorno": [
+        509,
+        634,
+        830,
+        721
+      ],
+      "cena": "azuis-veludo-botoes-11dez"
+    },
+    "2026-12-17-story-1.png": {
+      "contorno": "retoque-marinho-rosada",
+      "area_contorno": [
+        200,
+        637,
+        837,
+        720
+      ]
+    },
+    "2026-12-17-story-2.png": {
+      "contorno": "retoque-cristal-pessego",
+      "area_contorno": [
+        448,
+        625,
+        822,
+        694
+      ]
+    },
+    "2026-12-19-story-1.png": {
+      "contorno": "retoque-marinho-azul",
+      "area_contorno": [
+        181,
+        640,
+        845,
+        726
+      ]
+    },
+    "2026-12-19-story-2.png": {
+      "contorno": "retoque-fume-marinho-rosada",
+      "area_contorno": [
+        155,
+        649,
+        890,
+        735
+      ]
+    }
   }
 }
