@@ -33,7 +33,7 @@
       for (const [id, draft] of Object.entries(data.story_drafts)) if (ids.has(id) && object(draft)) {
         const clean = {}; if (typeof draft.text === 'string') clean.text = draft.text; if (allowedAngles.has(draft.angle)) clean.angle = draft.angle; if (Object.keys(clean).length) drafts[id] = clean;
       }
-      for (const [id, value] of Object.entries(data.scheduled_publications)) if (pubKeys.has(id) && value === true) scheduled[id] = true;
+      for (const [id, value] of Object.entries(data.scheduled_publications)) if (pubKeys.has(id) && typeof value === 'boolean') scheduled[id] = value;
       const oldDrafts = localStorage.getItem(draftKey), oldScheduled = localStorage.getItem(scheduledKey);
       try { localStorage.setItem(draftKey, JSON.stringify(drafts)); localStorage.setItem(scheduledKey, JSON.stringify(scheduled)); }
       catch (error) { for (const [key,value] of [[draftKey,oldDrafts],[scheduledKey,oldScheduled]]) { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key,value); } throw error; }

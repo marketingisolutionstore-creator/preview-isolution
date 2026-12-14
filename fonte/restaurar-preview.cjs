@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const feedCaption = require('./legenda-feed.cjs');
-const { applyPromotionReels, renderPromotionReels, renderPublicationDownload } = require('./reels-natal.cjs');
+const { applyPromotionReels, renderPromotionReels } = require('./reels-natal.cjs');
 
 const root = path.dirname(__dirname);
 const mirror = 'Netlify-publicado-2026-11-24';
@@ -307,17 +307,21 @@ const archiveDays = newDays.map(day => day.data).filter(date => fileExists('paco
 data.recursos_stories = { ...data.recursos_stories, dias_com_pacote_local: archiveDays };
 const safeJson = JSON.stringify(data).replace(/</g, '\\u003c');
 const rule = 'Na campanha de Natal, o feed alterna promoção TechMoove e produto. De 9 a 25/12, cada dia de promoção no feed tem 6 Stories: 2 da promoção e 4 de produtos. Cada dia de produto no feed tem 7 Stories: 1 da promoção e 6 de produtos, com 2 deles sobre o produto do feed. O segundo Story de cada par tem chamada para o WhatsApp.';
-const feedStatusMarkup = "const feedStatus=p=>p.publicacao_confirmada===true?'Publicado':p.publicacao_confirmada===false?'Ainda não publicado':'';\n";
+const feedStatusMarkup = `const publicationIds=new Set(DATA.planejamento.publicacoes.map(p=>p.id));
+const feedStatus=(p, attributes='')=>publicationIds.has(p.id)?'<span data-publication-status="'+esc(p.id)+'"'+attributes+'></span>':'';
+`;
 const html = layout
   .replace('<head>', '<head><base href="' + mirror + '/preview/">')
   .replace('</head>', '<link rel="stylesheet" href="../../fonte/ordem-grade.css"></head>')
   .replace(/const DATA=.*?(?=;?\r?\nconst\s)/, 'const DATA=' + safeJson + ';')
   .replace('</style>', '.photo-tile{position:relative}.feed-status{position:absolute;bottom:6px;left:6px;right:6px;padding:4px 6px;border-radius:4px;background:#171310;color:#fff;text-align:center;font-size:.7rem;pointer-events:none}</style>')
   .replace("document.querySelector('#feed-grid').innerHTML=[...posts].reverse().map", feedStatusMarkup + "document.querySelector('#feed-grid').innerHTML=posts.map")
-  .replace("aria-label=\"Abrir '+esc(p.produto)", "aria-label=\"Abrir '+esc(p.produto)+(feedStatus(p)?' · '+feedStatus(p):'')")
-  .replace("'+photoMarkup(p)+(photosOf(p).length", "'+photoMarkup(p)+(feedStatus(p)?'<span class=\"feed-status\">'+feedStatus(p)+'</span>':'')+(photosOf(p).length")
-  .replace("scheduled(p)+' · '+esc(day(p))", "scheduled(p)+' · '+esc(day(p))+(feedStatus(p)?' · '+feedStatus(p):'')")
-  .replace("scheduled(p)+' · '+p.dia;", "scheduled(p)+' · '+p.dia+(feedStatus(p)?' · '+feedStatus(p):'');")
+  .replace(`'">'+photoMarkup(p)+(photosOf(p).length`, `'"'+(publicationIds.has(p.id)?' aria-describedby="feed-status-'+esc(p.id)+'"':'')+'>'+photoMarkup(p)+feedStatus(p,' class="feed-status" id="feed-status-'+esc(p.id)+'"')+(photosOf(p).length`)
+  .replace("scheduled(p)+' · '+esc(day(p))", "scheduled(p)+' · '+esc(day(p))+(publicationIds.has(p.id)?' · '+feedStatus(p):'')")
+  .replace("scheduled(p)+' · '+p.dia;", `scheduled(p)+' · '+p.dia;
+ if(publicationIds.has(p.id))document.querySelector('#modal-meta').insertAdjacentHTML('beforeend',' · '+feedStatus(p));
+ window.syncPublicationStatuses?.();
+ `)
   .replace(/<p>24 produtos de referência,[\s\S]*?<\/p>/, '<p>' + rule + '</p>')
   .replace('14 semanas de produtos.', 'Preview do feed.')
   .replace(/<p>24 publicações · 37 fotos · 10 carrosséis<br>Prévia aproximada com miniaturas 3:4<\/p>/, '<p>Campanha de Natal e publicações recuperadas.</p>')
@@ -333,28 +337,6 @@ const html = layout
   .replace(/<script async src="\/.netlify\/scripts\/hud[^>]*><\/script>/, '')
   .replace('</body>', '<script src="../../fonte/ordem-grade.js"></script><script src="../../fonte/fila-produtos.js"></script></body>');
 if (!html.includes('const DATA=' + safeJson + ';')) throw Error('Não foi possível substituir o planejamento.');
-const planner = read(mirror + '/preview/planejamento.js')
-  .replace("'Publicação confirmada · 15/11'", "'Publicado em ' + shortDate(p.data) : p.publicacao_confirmada === false && p.status === 'pronto' ? 'Ainda não publicado'")
-  .replace("const storyNumber = s => Number(", "const storyNumber = s => s.ordem_no_dia || Number(")
-  .replace("const isPairedDay = day => Boolean(day &&", "const isPairedDay = day => Boolean(day && !(day.data >= '2026-12-07' && day.data <= '2026-12-25') &&")
-  .replace("(isPairedDay(d)?' paired-stories':'')", "(isPairedDay(d) || d.stories.some(story => story.promocao_natal) ? ' paired-stories' : '')")
-  .replaceAll("(isPairedDay(d)?' paired-stories':'')", "(d?.pares_de_produtos || isPairedDay(d) ? ' paired-stories' : '')")
-  .replace("const pairNumber=isPairedDay(day)?Math.floor(day.stories.findIndex(story=>story.id===s.id)/2)+1:null;", "const pairNumber=s.par_produto ?? (isPairedDay(day)?Math.floor(day.stories.findIndex(story=>story.id===s.id)/2)+1:null);")
-  .replace("const distribution=isPairedDay(d)?", "const distribution=d.pares_de_produtos ? d.stories.filter(story=>story.par_produto).length+' Stories de produto em '+d.pares_de_produtos+' pares'+(d.data <= '2026-12-25' ? ' · '+d.stories.filter(story=>story.promocao_natal).length+' de Natal' : ' · 1 de atendimento') : isPairedDay(d)?")
-  .replace(/  const storyPublicationGuide = .*?;\r?\n/, '  const storyPublicationGuide = ' + JSON.stringify(rule) + ';\n')
-  .replace("Rotina padrão a partir de '+date(routineStart)+': seis Stories por dia, organizados em três pares. Variedade de produtos com dois Stories para cada um.<br>No Esquenta Black: um par da campanha; os demais pares apresentam produtos e acompanham a publicação do dia.<br>", '')
-  .replace(/  const storyExceptionNote = .*?;\r?\n/, '')
-  .replace("+(storyExceptionNote?'<p class=\"story-exception-note\">'+safe(storyExceptionNote)+'</p>':'')", '')
-  .replace(/^  const (?:blackCampaign|campaignDays) = .*?;\r?\n/gm, '')
-  .replace(/^  function campaignBanner\(\) \{[\s\S]*?^  \}\r?\n\r?\n/gm, '')
-  .replace('+campaignBanner()', '')
-  .replace(/^    (?:document\.querySelectorAll\('\[data-campaign-date\]'\)|const campaignDate=).*?\r?\n/gm, '')
-  .replace(",'black-friday'", '')
-  .replace("Baixar PNG ↗</a>", "Baixar arte ↗</a>")
-  .replace("(p?'Produto: '+(s.tema_produto||p.produto)+'.':'Tema do Reel:", "(s.tipo==='produto'?'Produto: '+(s.tema_produto||p?.produto||'produto da iSolution')+'.':'Tema do Reel:")
-  .replace(" + (s.flexivel ?", " + (s.link_sticker ? '<div class=\"actions\"><a class=\"download\" href=\"'+safe(s.link_sticker)+'\" target=\"_blank\" rel=\"noopener\">Link do sticker de WhatsApp ↗</a></div>' : '') + (s.flexivel ?")
-  .replace('href="../textos/stories-por-dia.md">Baixar todos os roteiros de Stories', 'href="../../fonte/roteiro-restaurado.md">Baixar roteiro de dezembro')
-  .replace(/\(p \? '<p>Publicação às 19h: /, "(p ? '<p>'+ (p.publicacao_confirmada ? 'Publicado no feed' : 'Publicação às 19h') + ' · ");
 const december = plan.publicacoes.filter(pub => pub.data.startsWith('2026-12-'));
 const publications = new Map(december.map(pub => [pub.id, pub]));
 const formatDate = date => date.slice(8) + '/12';
@@ -380,7 +362,7 @@ const downloads = read(mirror + '/preview/preview-downloads.js').replace(
   .replace("if (complete(day)) return true;", "if (complete(day) || (day?.pares_de_produtos && artStories(day).length)) return true;")
   .replace("if (day?.reservas_nao_produzir && downloadable(day))", "if (day?.pares_de_produtos && count < day.stories.length && downloadable(day) && (!isFile || dayArchive(date))) note.textContent = 'O ZIP contém as ' + count + ' artes prontas. As outras ' + (day.stories.length - count) + ' estão no roteiro e aguardam produção.';\n    if (day?.reservas_nao_produzir && downloadable(day))");
 if (!fileExists('index-simples.html')) fs.copyFileSync(path.join(root, 'index.html'), path.join(root, 'index-simples.html'), fs.constants.COPYFILE_EXCL);
-write('fonte/planejamento-restaurado.js', renderPublicationDownload(planner));
+// A interface do planejamento é mantida em fonte/planejamento-restaurado.js.
 write('fonte/downloads-restaurados.js', downloads);
 write('fonte/roteiro-restaurado.md', script);
 write('index.html', renderPromotionReels(html, data));

@@ -14,14 +14,24 @@
   const isPendingReel = p => p?.tipo === 'reel' && p.status === 'a_produzir' && p.tema_a_definir === true;
   const isPendingReelStory = s => s?.status_producao === 'aguardando_referencia' && isPendingReel(pubMap[s.publicacao]);
   const reelPendingNote = 'Aguardando referência escolhida pelo usuário. Tema, roteiro, legenda e chamadas serão definidos após a escolha.';
-  const status = p => p.publicacao_confirmada ? 'Publicado em ' + shortDate(p.data) : p.publicacao_confirmada === false && p.status === 'pronto' ? 'Ainda não publicado' : isPendingReel(p) ? 'Aguardando referência' : p.status === 'aguardando_importacao' ? 'Foto atual aguardando importação' : p.status === 'pronto' ? 'Material disponível' : 'A produzir';
+  const productionStatus = p => isPendingReel(p) ? 'Aguardando referência' : p.status === 'aguardando_importacao' ? 'Foto atual aguardando importação' : 'A produzir';
+  const saoPauloClock = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23'
+  });
+  function localTime() {
+    const {year, month, day, hour} = Object.fromEntries(saoPauloClock.formatToParts(new Date()).map(part => [part.type, part.value]));
+    return {today: `${year}-${month}-${day}`, hour: Number(hour)};
+  }
+  let clock = localTime();
   const relative = file => '../' + file;
   const modal = document.querySelector('#photo-modal');
   const routineStart = plan.rotina_stories?.inicio || plan.inicio;
+  const blackCampaign = plan.campanha_esquenta_black;
   const storyExceptions = Object.fromEntries((plan.excecoes_stories || []).map(exception=>[exception.data,exception]));
   const storyNumber = s => s.ordem_no_dia || Number(s.id.match(/-S(\d+)$/)?.[1] || (dayMap[s.id.slice(0,10)]?.stories.findIndex(story=>story.id===s.id) ?? 0) + 1);
   const isPairedDay = day => Boolean(day && !(day.data >= '2026-12-07' && day.data <= '2026-12-25') && day.data>=routineStart && day.stories.length>0 && day.stories.length%2===0);
-  const initialStoryDay = [new URLSearchParams(location.search).get('dia'), DATA.meta?.data_revisao, routineStart, plan.inicio].find(value => dayMap[value]);
+  const requestedDay = new URLSearchParams(location.search).get('dia');
+  const initialStoryDay = dayMap[requestedDay] ? requestedDay : clock.today;
   const isCampaignStory = s => s.campanha === 'esquenta_black' || s.estilo_visual === 'campanha_black';
   let selectedDay = initialStoryDay;
   const storyMap = Object.fromEntries(plan.dias.flatMap(d => d.stories).map(s => [s.id, s]));
@@ -34,12 +44,14 @@
   const storyAngle = s => drafts[s.id]?.angle || 'auto';
   const scheduledStorageKey = 'isolution-scheduled-publications-v1';
   const scheduleKey = p => p.data + ':' + p.id;
+  function readScheduled(json) {
+    const saved = JSON.parse(json || '{}');
+    if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return {};
+    return Object.fromEntries(Object.entries(saved).filter(([,value]) => typeof value === 'boolean'));
+  }
   let scheduledPosts = {}, scheduledPersistence = true;
   try {
-    const saved = JSON.parse(localStorage.getItem(scheduledStorageKey) || '{}');
-    if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
-      for (const [key,value] of Object.entries(saved)) if (value === true) scheduledPosts[key] = true;
-    }
+    scheduledPosts = readScheduled(localStorage.getItem(scheduledStorageKey));
   } catch (error) {scheduledPersistence = false;}
   const missingMedia = message => '<div class="missing-media" role="img" aria-label="'+safe(message)+'"><strong>Aguardando importação</strong><span>'+safe(message)+'</span></div>';
   const sync = DATA.sincronizacao_continuidade;
@@ -48,25 +60,48 @@
     banner.innerHTML='<strong>Continuidade de 16/11 · importação pendente</strong><p>'+safe(sync.texto_aviso)+'</p><small>Semana de 16 a 22/11 atualizada pelo resumo. A agenda posterior ainda será reconciliada com o planejamento.json original.</small>';
     document.querySelector('main').prepend(banner);
   }
-  const isScheduled = p => scheduledPosts[scheduleKey(p)] === true;
+  const isScheduled = p => scheduledPosts[scheduleKey(p)] ?? (p.publicacao_confirmada === true);
+  const isPublished = p => isScheduled(p) && (p.data < clock.today || (p.data === clock.today && clock.hour >= 19));
+  const publicationStatus = p => !isScheduled(p) ? 'Não publicado' : isPublished(p) ? 'Publicado' : 'Programado';
+  const statusBadge = p => '<span class="plan-status '+(isPublished(p)?'ready':'pending')+'" data-publication-status="'+safe(p.id)+'">'+publicationStatus(p)+'</span>';
+  const productionBadge = p => p.status === 'pronto' ? '' : '<span class="plan-status pending">'+productionStatus(p)+'</span>';
   function schedulingControl(id) {
     const p=pubMap[id];if(!p)return '';
-    return '<label class="scheduling-check'+(isScheduled(p)?' is-scheduled':'')+'"><input type="checkbox" data-scheduled="'+safe(id)+'" aria-label="Já programei: '+safe(p.titulo)+', '+date(p.data)+' às 19h"'+(isScheduled(p)?' checked':'')+'><span>Já programei</span></label>';
+    return '<label class="scheduling-check'+(isScheduled(p)?' is-scheduled':'')+'"><input type="checkbox" data-scheduled="'+safe(id)+'" aria-label="Já programado: '+safe(p.titulo)+', '+date(p.data)+' às 19h"'+(isScheduled(p)?' checked':'')+'><span>Já programado</span></label>';
   }
   window.schedulingControl=schedulingControl;
+  function syncPublicationStatuses() {
+    document.querySelectorAll('[data-publication-status]').forEach(el=>{
+      const p=pubMap[el.dataset.publicationStatus];if(!p)return;
+      const label=publicationStatus(p);
+      if(el.textContent!==label)el.textContent=label;
+      if(el.classList.contains('plan-status')){
+        el.classList.toggle('ready',isPublished(p));
+        el.classList.toggle('pending',!isPublished(p));
+      }
+    });
+  }
+  window.syncPublicationStatuses=syncPublicationStatuses;
   function syncScheduled() {
+    const previousDay=clock.today;
+    clock=localTime();
+    if(selectedDay===previousDay && clock.today!==previousDay)showStoryDay(clock.today);
     document.querySelectorAll('[data-scheduled]').forEach(input=>{
       const p=pubMap[input.dataset.scheduled];if(!p)return;
       input.checked=isScheduled(p);input.closest('.scheduling-check').classList.toggle('is-scheduled',input.checked);
     });
     document.querySelectorAll('[data-schedule-entry]').forEach(el=>el.classList.toggle('is-scheduled',isScheduled(pubMap[el.dataset.scheduleEntry])));
-    const total=plan.publicacoes.filter(isScheduled).length;
-    document.querySelector('[data-scheduling-summary]').textContent=total+' de '+plan.publicacoes.length+' publicações programadas';
-    document.querySelector('[data-scheduling-note]').textContent=scheduledPersistence?'Marque “Já programei” depois de agendar a publicação. Os checks ficam salvos neste navegador.':'O navegador não permitiu salvar os checks. As marcações valem enquanto esta página estiver aberta.';
+    syncPublicationStatuses();
+    const published=plan.publicacoes.filter(isPublished).length;
+    const scheduled=plan.publicacoes.filter(isScheduled).length-published;
+    const summary=document.querySelector('[data-scheduling-summary]');
+    const totals=`${scheduled} ${scheduled===1?'programada':'programadas'} · ${published} ${published===1?'publicada':'publicadas'}`;
+    if(summary.textContent!==totals)summary.textContent=totals;
+    document.querySelector('[data-scheduling-note]').textContent=scheduledPersistence?'Marque “Já programado” depois de agendar a postagem. A partir das 19h, o status muda para “Publicado” no preview. As marcações ficam neste navegador.':'O navegador não permitiu salvar as marcações. Elas valem enquanto esta página estiver aberta.';
   }
   function setScheduled(id,checked) {
     const p=pubMap[id];if(!p)return;
-    if(checked)scheduledPosts[scheduleKey(p)]=true;else delete scheduledPosts[scheduleKey(p)];
+    if(checked===(p.publicacao_confirmada===true))delete scheduledPosts[scheduleKey(p)];else scheduledPosts[scheduleKey(p)]=checked;
     try {localStorage.setItem(scheduledStorageKey,JSON.stringify(scheduledPosts));scheduledPersistence=true;}catch(error){scheduledPersistence=false;}
     syncScheduled();
   }
@@ -74,8 +109,7 @@
   window.addEventListener('storage',event=>{
     if(event.key!==scheduledStorageKey&&event.key!==null)return;
     try {
-      const saved=JSON.parse(event.newValue||'{}');scheduledPosts={};
-      if(saved&&typeof saved==='object'&&!Array.isArray(saved))for(const p of plan.publicacoes)if(saved[scheduleKey(p)]===true)scheduledPosts[scheduleKey(p)]=true;
+      scheduledPosts=readScheduled(event.newValue);
       syncScheduled();
     } catch(error) {/* Preservar o estado atual se outra aba gravar um valor inválido. */}
   });
@@ -180,7 +214,7 @@
   function planCard(p) {
     return '<article class="calendar-entry'+(isScheduled(p)?' is-scheduled':'')+'" data-schedule-entry="'+p.id+'"><button class="calendar-card plan-card" data-plan="' + p.id + '" aria-label="Ver roteiro de ' + safe(p.titulo) + ', ' + date(p.data) + ', às 19h">' +
       (p.imagem_pendente?missingMedia(p.imagem_pendente):p.status==='a_produzir'?productionCover(false,isPendingReel(p)):'<img src="' + relative(p.capa) + '" alt="">')+'<span class="plan-card-text"><small>' + safe(p.dia.replace('-feira','')) + ' · ' + shortDate(p.data) + ' · 19h</small>' +
-      '<strong>' + safe(p.titulo) + '</strong><span class="plan-card-format">' + safe(p.formato) + '</span><span class="plan-status ' + (p.status === 'pronto' ? 'ready' : 'pending') + '">' + status(p) + '</span></span></button><div class="calendar-check">'+schedulingControl(p.id)+'</div></article>';
+      '<strong>' + safe(p.titulo) + '</strong><span class="plan-card-format">' + safe(p.formato) + '</span>'+statusBadge(p)+productionBadge(p)+'</span></button><div class="calendar-check">'+schedulingControl(p.id)+'</div></article>';
   }
 
   document.querySelector('#calendar-grid').innerHTML = DATA.calendario.map(w => '<section class="calendar-week"><div class="calendar-week-title"><strong>Semana ' + w.semana + '</strong><span>' + shortDate(w.inicio) + ' a ' + shortDate(w.fim) + '</span></div><div class="week-cards">' + w.publicacoes.map(id => planCard(pubMap[id])).join('') + '</div></section>').join('');
@@ -188,7 +222,6 @@
   schedulingProgress.innerHTML='<strong data-scheduling-summary role="status" aria-live="polite"></strong><p data-scheduling-note></p>';
   document.querySelector('#calendar-grid').before(schedulingProgress);
   document.querySelectorAll('[data-scheduling-slot]').forEach(el=>el.innerHTML=schedulingControl(el.dataset.schedulingSlot));
-  syncScheduled();
 
   function storyArtwork(s) {
     const file = relative(s.arte_final);
@@ -208,30 +241,49 @@
     return '<article data-story-id="' + safe(s.id) + '" class="story-card' + (compact ? ' compact' : '') + (campaign?' campaign-story':'') + '"><div class="story-head"><span class="small-label">Story ' + storyNumber(s) + '</span><strong>' + safe(s.horario) + '</strong></div>'+(subject?'<p class="story-subject">'+(pairNumber?'Par '+pairNumber+' · ':'')+safe(subject)+'</p>':'')+'<h3>' + safe(s.fase) + '</h3>' + image + productionNote + editor + '<p class="story-direction"><strong>Visual:</strong> ' + safe(s.visual) + '</p><p class="story-direction"><strong>Interação:</strong> ' + safe(s.interacao) + '</p>' + (s.link_sticker ? '<div class="actions"><a class="download" href="'+safe(s.link_sticker)+'" target="_blank" rel="noopener">Link do sticker de WhatsApp ↗</a></div>' : '') + (s.flexivel ? '<p class="story-flex">Espaço flexível para promoção ou aviso confirmado. Na ausência, use o texto acima.</p>' : '') + '<div class="story-actions">'+(!compact?'<button class="copy generate-prompt" data-generate-prompt="'+s.id+'"'+(!text.trim()?' disabled':'')+'>Gerar prompt</button>':'')+'<button class="copy" data-copy-story="'+s.id+'"'+(!text.trim()?' disabled':'')+'>Copiar texto</button></div>'+(!compact?'<button class="text-button reset-story" data-reset-story="'+s.id+'"'+(!custom?' disabled':'')+'>Restaurar sugestão</button>':'')+'</article>';
   }
 
-  document.querySelector('#stories').innerHTML = '<div class="stories-library"><span class="small-label">Stories todos os dias</span><h2>Um roteiro para cada dia.</h2><p class="note">' + date(plan.inicio) + ' a ' + date(plan.fim) + ' · ' + plan.resumo.dias + ' dias · ' + plan.resumo.stories + ' Stories.<br>'+safe(storyPublicationGuide)+' Veja os horários de cada sequência na data escolhida.</p>'+'<div class="story-toolbar"><button class="date-arrow" id="previous-story-day" aria-label="Dia anterior">←</button><label for="story-date">Escolher data<input id="story-date" type="date" min="' + plan.inicio + '" max="' + plan.fim + '" value="' + initialStoryDay + '"></label><button class="date-arrow" id="next-story-day" aria-label="Próximo dia">→</button><button class="copy" id="copy-story-day">Copiar roteiro do dia</button></div><div id="stories-day"></div><p class="planning-note">Promoções, preços, condições e horários especiais entram somente quando confirmados. Use os espaços flexíveis indicados no roteiro para esses avisos.</p><div class="actions"><a class="download" download href="../../fonte/roteiro-restaurado.md">Baixar roteiro de dezembro ↗</a></div></div>';
+  document.querySelector('#stories').innerHTML = '<div class="stories-library"><span class="small-label">Stories todos os dias</span><h2>Um roteiro para cada dia.</h2><p class="note">' + date(plan.inicio) + ' a ' + date(plan.fim) + ' · ' + plan.resumo.dias + ' dias · ' + plan.resumo.stories + ' Stories.<br>'+safe(storyPublicationGuide)+' Veja os horários de cada sequência na data escolhida.</p>'+'<div class="story-toolbar"><button class="date-arrow" id="previous-story-day" aria-label="Dia anterior">←</button><label for="story-date">Escolher data<input id="story-date" type="date"></label><button class="date-arrow" id="next-story-day" aria-label="Próximo dia">→</button><button class="copy" id="copy-story-day">Copiar roteiro do dia</button></div><div id="stories-day"></div><p class="planning-note">Promoções, preços, condições e horários especiais entram somente quando confirmados. Use os espaços flexíveis indicados no roteiro para esses avisos.</p><div class="actions"><a class="download" download href="../../fonte/roteiro-restaurado.md">Baixar roteiro de dezembro ↗</a></div></div>';
 
   const promptGuide=document.createElement('p');promptGuide.className='prompt-guide';promptGuide.innerHTML='Edite o texto e escolha um ângulo, quando disponível. Clique em <strong>Gerar prompt</strong> para copiar as instruções e colar no chat. Produtos usam fotografia em tela cheia; a campanha tem direção gráfica própria e as chamadas dos vídeos prontos seguem a referência aprovada. Reels sem tema aguardam referência escolhida pelo usuário. Todas as artes são 9:16. Suas alterações ficam neste navegador.';document.querySelector('#stories .story-toolbar').before(promptGuide);
   function showStoryDay(value) {
-    if (!dayMap[value]) return;
+    const picker = document.querySelector('#story-date');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(Date.parse(value))) {
+      picker.value = selectedDay;
+      return;
+    }
     selectedDay = value;
-    const d = dayMap[value], p = pubMap[d.publicacao];
-    document.querySelector('#story-date').value = value;
-    document.querySelector('#previous-story-day').disabled = value === plan.inicio;
-    document.querySelector('#next-story-day').disabled = value === plan.fim;
+    const d = dayMap[value];
+    picker.value = value;
+    document.querySelector('#previous-story-day').disabled = value <= plan.inicio;
+    document.querySelector('#next-story-day').disabled = value >= plan.fim;
+    document.querySelector('#copy-story-day').disabled = !d;
+    const panel = document.querySelector('#stories-day');
+    if (!d) {
+      panel.innerHTML = '<div class="stories-day-heading"><h3>'+date(value)+'</h3><p>Nenhum Story planejado para esta data.</p></div>';
+      return;
+    }
+    const p = pubMap[d.publicacao];
     const campaignCount=d.stories.filter(isCampaignStory).length,reelCount=d.stories.filter(s=>s.tipo==='reel').length,hasCampaign=campaignCount>0,pairCount=d.stories.length/2;
     const distribution=d.pares_de_produtos ? d.stories.filter(story=>story.par_produto).length+' Stories de produto em '+d.pares_de_produtos+' pares'+(d.data <= '2026-12-25' ? ' · '+d.stories.filter(story=>story.promocao_natal).length+' de Natal' : ' · 1 de atendimento') : isPairedDay(d)?({3:'Três',4:'Quatro'}[pairCount]||pairCount)+' pares'+(hasCampaign?' · '+campaignCount+' Stories Esquenta Black + '+(d.stories.length-campaignCount)+' Stories dos demais conteúdos':reelCount?' · '+(d.stories.length-reelCount)+' Stories de produtos + '+reelCount+(d.stories.filter(isPendingReelStory).length===reelCount?' reservas do Reel':' chamadas do Reel'):' · '+d.stories.length+' Stories'):'';
-    document.querySelector('#stories-day').innerHTML = '<div class="stories-day-heading"><h3>' + safe(d.dia) + ' · ' + date(value) + ' · ' + (d.reservas_nao_produzir?d.artes_previstas_nesta_entrega+' Stories prontos · '+d.reservas_nao_produzir+' reservas do Reel':d.stories.length+' Stories') + '</h3>'+(distribution?'<span class="story-day-distribution">'+distribution+'</span>':'') + (p ? '<p>'+ (p.publicacao_confirmada ? 'Publicado no feed' : 'Publicação às 19h') + ' · <button class="text-button" data-plan="' + p.id + '">' + safe(p.titulo) + ' ↗</button></p>' : hasCampaign?'<p>Campanha exclusiva nos Stories · sem publicação extra no feed.</p>':'<p>Dia sem post no feed · outros produtos, interação e consultas.</p>') + (d.observacao?'<p class="story-direction">'+safe(d.observacao)+'</p>':'') + '</div><div class="story-grid'+(isPairedDay(d) || d.stories.some(story => story.promocao_natal) ? ' paired-stories' : '')+'">' + d.stories.map(s => storyCard(s)).join('') + '</div>';
+    panel.innerHTML = '<div class="stories-day-heading"><h3>' + safe(d.dia) + ' · ' + date(value) + ' · ' + (d.reservas_nao_produzir?d.artes_previstas_nesta_entrega+' Stories prontos · '+d.reservas_nao_produzir+' reservas do Reel':d.stories.length+' Stories') + '</h3>'+(distribution?'<span class="story-day-distribution">'+distribution+'</span>':'') + (p ? '<p>Feed às 19h · '+statusBadge(p)+' · <button class="text-button" data-plan="' + p.id + '">' + safe(p.titulo) + ' ↗</button></p>' : hasCampaign?'<p>Campanha exclusiva nos Stories · sem publicação extra no feed.</p>':'<p>Dia sem post no feed · outros produtos, interação e consultas.</p>') + (d.observacao?'<p class="story-direction">'+safe(d.observacao)+'</p>':'') + '</div><div class="story-grid'+(isPairedDay(d) || d.stories.some(story => story.promocao_natal) ? ' paired-stories' : '')+'">' + d.stories.map(s => storyCard(s)).join('') + '</div>';
   }
   window.showStoryDay = showStoryDay;
   showStoryDay(initialStoryDay);
+  document.querySelector('[data-tab="stories"]').addEventListener('click', () => {
+    syncScheduled();
+    if(selectedDay!==clock.today)showStoryDay(clock.today);
+  });
   document.querySelector('#story-date').addEventListener('change', e => showStoryDay(e.target.value));
-  function changeDay(offset) {const index = plan.dias.findIndex(d => d.data === selectedDay);const d = plan.dias[index + offset];if (d) showStoryDay(d.data);}
+  function changeDay(offset) {
+    const days = offset < 0 ? plan.dias.slice().reverse() : plan.dias;
+    const next = days.find(d => offset < 0 ? d.data < selectedDay : d.data > selectedDay);
+    if (next) showStoryDay(next.data);
+  }
   document.querySelector('#previous-story-day').addEventListener('click', () => changeDay(-1));
   document.querySelector('#next-story-day').addEventListener('click', () => changeDay(1));
 
   function publicationText(p) {
     if(isPendingReel(p))return date(p.data)+' · '+p.hora+' · '+p.titulo+'\nReserva a produzir\n\n'+reelPendingNote;
-    return date(p.data) + ' · ' + p.hora + ' · ' + p.titulo + '\n' + status(p) + '\n\nObjetivo: ' + p.objetivo + '\n\n' + p.roteiro.map(s => s.etapa + ': ' + s.cena + '\n' + s.orientacao+(s.texto_tela?'\nTexto na tela: '+s.texto_tela:'')+(s.narracao?'\nLocução sugerida: '+s.narracao:'')).join('\n\n') + '\n\nLegenda sugerida:\n' + p.legenda;
+    return date(p.data) + ' · ' + p.hora + ' · ' + p.titulo + '\n' + publicationStatus(p) + '\n\nObjetivo: ' + p.objetivo + '\n\n' + p.roteiro.map(s => s.etapa + ': ' + s.cena + '\n' + s.orientacao+(s.texto_tela?'\nTexto na tela: '+s.texto_tela:'')+(s.narracao?'\nLocução sugerida: '+s.narracao:'')).join('\n\n') + '\n\nLegenda sugerida:\n' + p.legenda;
   }
   function dayText(d) {return date(d.data) + ' · ' + d.dia + '\n\n' + d.stories.map(s => s.horario + ' · ' + s.fase + '\n' + (isPendingReelStory(s)?reelPendingNote:storyText(s) + '\nVisual: ' + s.visual + '\nInteração: ' + s.interacao)).join('\n\n');}
   async function copy(text, button, label='Texto copiado') {document.querySelector('#toast').textContent = label+'.';await copyCaption(text, button);if(button.classList.contains('done'))button.textContent=label;}
@@ -244,14 +296,14 @@
     document.querySelector('#modal-title').textContent = p.titulo;
     if(isPendingReel(p)){
       const d=dayMap[p.data];
-      document.querySelector('#modal-body').innerHTML='<div class="plan-summary"><div class="publication-controls"><span class="plan-status pending">Aguardando referência</span>'+schedulingControl(p.id)+'</div><div class="production-media">'+productionCover(true,true)+'</div><h3>Reel · tema a definir</h3><p class="plan-objective">'+safe(p.observacao_producao||reelPendingNote)+'</p><p class="note">Reserva mantida para '+date(p.data)+' às '+safe(p.hora)+'.</p></div><section class="plan-stories"><h3>Stories de '+date(p.data)+'</h3><div class="story-grid'+(d?.pares_de_produtos || isPairedDay(d) ? ' paired-stories' : '')+'">'+d.stories.map(s=>storyCard(s,true)).join('')+'</div></section>';
+      document.querySelector('#modal-body').innerHTML='<div class="plan-summary"><div class="publication-controls">'+statusBadge(p)+productionBadge(p)+schedulingControl(p.id)+'</div><div class="production-media">'+productionCover(true,true)+'</div><h3>Reel · tema a definir</h3><p class="plan-objective">'+safe(p.observacao_producao||reelPendingNote)+'</p><p class="note">Reserva mantida para '+date(p.data)+' às '+safe(p.hora)+'.</p></div><section class="plan-stories"><h3>Stories de '+date(p.data)+'</h3><div class="story-grid'+(d?.pares_de_produtos || isPairedDay(d) ? ' paired-stories' : '')+'">'+d.stories.map(s=>storyCard(s,true)).join('')+'</div></section>';
       if(!modal.open)modal.showModal();modal.scrollTop=0;return;
     }
     const video = videoMap[p.video_id];
     const productReferences='<div class="plan-references">'+p.referencias.map(id=>'<button class="open-photo" data-post="'+id+'" aria-label="Ver fotos de '+safe(postMap[id].produto)+'">'+(postMap[id].imagem_pendente?missingMedia(postMap[id].imagem_pendente):'<img src="'+relative(postMap[id].arquivo)+'" alt="'+safe(postMap[id].produto)+'">')+'</button>').join('')+'</div>';
     const references = video ? '<video class="plan-video" controls playsinline preload="metadata" poster="' + relative(video.poster) + '"><source src="' + relative(video.arquivo) + '" type="video/mp4"></video>' : p.tipo==='reel'&&p.status==='a_produzir'?'<div class="production-media">'+productionCover(true)+'</div><details class="production-references"><summary>Ver produtos de referência ('+p.referencias.length+')</summary>'+productReferences+'</details>':productReferences;
     const d = dayMap[p.data];
-    document.querySelector('#modal-body').innerHTML = '<div class="plan-summary"><div class="publication-controls"><span class="plan-status ' + (p.status === 'pronto' ? 'ready' : 'pending') + '">' + status(p) + '</span>'+schedulingControl(p.id)+'</div><p class="plan-objective">' + safe(p.objetivo) + '</p><span class="small-label">' + (p.status === 'pronto' ? 'Material de referência' : 'Referências para produzir') + '</span>' + references + (video ? '<div class="actions"><a class="download" href="'+safe(relative(video.arquivo))+'" download>Baixar Reel ↗</a></div>' : p.post_id ? '<div class="actions"><button class="copy" data-post="' + p.post_id + '">Ver fotos da publicação</button></div>' : '') + '<div class="plan-caption"><h3>Legenda sugerida</h3><div class="caption-copy">' + safe(p.legenda) + '</div><div class="actions"><button class="copy" data-copy-pub-caption="' + p.id + '">Copiar legenda</button></div></div></div><div class="plan-script"><span class="small-label">' + safe(p.formato) + ' · 19h</span><h3>Roteiro da publicação</h3><ol>' + p.roteiro.map(s => '<li><strong>' + safe(s.etapa) + '</strong><p>' + safe(s.cena) + '</p><small>' + safe(s.orientacao) + '</small>'+(s.texto_tela?'<div class="reel-copy"><span>Texto na tela</span><p>'+safe(s.texto_tela)+'</p></div>':'')+(s.narracao?'<div class="reel-copy narration"><span>Locução sugerida</span><p>'+safe(s.narracao)+'</p></div>':'')).join('') + '</ol><button class="copy" data-copy-plan="' + p.id + '">Copiar roteiro</button></div><section class="plan-stories"><h3>Stories de ' + date(p.data) + '</h3><div class="story-grid'+(d?.pares_de_produtos || isPairedDay(d) ? ' paired-stories' : '')+'">' + d.stories.map(s => storyCard(s, true)).join('') + '</div></section>';
+    document.querySelector('#modal-body').innerHTML = '<div class="plan-summary"><div class="publication-controls">'+statusBadge(p)+productionBadge(p)+schedulingControl(p.id)+'</div><p class="plan-objective">' + safe(p.objetivo) + '</p><span class="small-label">' + (p.status === 'pronto' ? 'Material de referência' : 'Referências para produzir') + '</span>' + references + (video ? '<div class="actions"><a class="download" href="'+safe(relative(video.arquivo))+'" download>Baixar Reel ↗</a></div>' : p.post_id ? '<div class="actions"><button class="copy" data-post="' + p.post_id + '">Ver fotos da publicação</button></div>' : '') + '<div class="plan-caption"><h3>Legenda sugerida</h3><div class="caption-copy">' + safe(p.legenda) + '</div><div class="actions"><button class="copy" data-copy-pub-caption="' + p.id + '">Copiar legenda</button></div></div></div><div class="plan-script"><span class="small-label">' + safe(p.formato) + ' · 19h</span><h3>Roteiro da publicação</h3><ol>' + p.roteiro.map(s => '<li><strong>' + safe(s.etapa) + '</strong><p>' + safe(s.cena) + '</p><small>' + safe(s.orientacao) + '</small>'+(s.texto_tela?'<div class="reel-copy"><span>Texto na tela</span><p>'+safe(s.texto_tela)+'</p></div>':'')+(s.narracao?'<div class="reel-copy narration"><span>Locução sugerida</span><p>'+safe(s.narracao)+'</p></div>':'')).join('') + '</ol><button class="copy" data-copy-plan="' + p.id + '">Copiar roteiro</button></div><section class="plan-stories"><h3>Stories de ' + date(p.data) + '</h3><div class="story-grid'+(d?.pares_de_produtos || isPairedDay(d) ? ' paired-stories' : '')+'">' + d.stories.map(s => storyCard(s, true)).join('') + '</div></section>';
     if (!modal.open) modal.showModal();modal.scrollTop = 0;
   };
   modal.addEventListener('close', () => modal.querySelectorAll('video').forEach(v => v.pause()));
@@ -267,4 +319,13 @@
   });
   const requestedTab = location.hash.slice(1);
   if (['feed','calendario','stories','videos','legendas'].includes(requestedTab)) showTab(requestedTab);
+  function refreshOnMinute() {
+    syncScheduled();
+    window.setTimeout(refreshOnMinute, 60_000-Date.now()%60_000);
+  }
+  refreshOnMinute();
+  window.addEventListener('focus', syncScheduled);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) syncScheduled();
+  });
 })();
