@@ -208,11 +208,26 @@ def offer_details(canvas, draw, offer, top, *, feed):
     text(draw, COMPATIBILITY, top + (258 if feed else 273), 30 if feed else 32, SECONDARY)
 
 
-def render(offer, scene_name, variant, *, feed):
+def render(offer, scene_name, variant, *, feed, story_file=None):
     canvas, foreground = scene(scene_name, feed=feed)
+    product_top = CASE_SCENES["cenas"][scene_name].get("topo_produto")
+    adjustment = CASE_SCENES.get("ajustes_stories", {}).get(story_file)
+    if adjustment:
+        product_top = product_top if product_top is not None else foreground.getbbox()[1]
+        if "cena" in adjustment:
+            canvas, foreground = scene(adjustment["cena"], feed=False)
+        contour_box = tuple(adjustment["area_contorno"])
+        mask_scale = 4
+        mask = Image.new("L", (canvas.width * mask_scale, canvas.height * mask_scale))
+        contour_draw = ImageDraw.Draw(mask)
+        for exterior, *openings in CASE_CONTOURS[adjustment["contorno"]]:
+            for polygon, value in [(exterior, 255), *((hole, 0) for hole in openings)]:
+                contour_draw.polygon([(round(x * mask_scale), round(y * mask_scale)) for x, y in polygon],
+                                     fill=value)
+        foreground.paste(mask.resize(canvas.size, RESAMPLE).crop(contour_box), contour_box)
     draw = ImageDraw.Draw(canvas)
     ornaments(draw, variant, feed=feed)
-    headline(canvas, draw, foreground, feed=feed, product_top=CASE_SCENES["cenas"][scene_name].get("topo_produto"))
+    headline(canvas, draw, foreground, feed=feed, product_top=product_top)
     top, bottom = (935, 1321) if feed else (1284, 1711)
     offer_bubble(draw, top, bottom)
     button_top = bottom - (83 if feed else 97)
@@ -255,7 +270,8 @@ def main():
             feed_count += 1
         for story, scene_name in zip(day["stories"], scenes):
             offer = offer_from(story["title"])
-            write(render(offer, scene_name, variant, feed=False), OUTPUT / Path(story["art"]).name)
+            story_file = Path(story["art"]).name
+            write(render(offer, scene_name, variant, feed=False, story_file=story_file), OUTPUT / story_file)
             story_count += 1
     print(f"{feed_count} posts de Natal e {story_count} Stories renderizados.")
 
