@@ -240,13 +240,13 @@ Eleve o notebook e conecte seus acessórios pelo cabo USB-C integrado ao suporte
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Até 50 h de uso. Com volume a 60%. Conexão sem fio v5.4 e bateria de 400 mAh. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Sem fio ou com cabo. Drivers de 40 mm e modo jogo de baixa latência. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Textura de perto. Acabamento tramado em Cherry Red, com perfil fino. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Pronta para sair. Veja o acabamento na mão e confirme a versão com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Até 50 h de som. A 60% do volume. Bateria de 400 mAh.
+- 11:15 · Produto · WhatsApp · Sem fio ou com cabo. Conexão sem fio v5.4 e entrada AUX. Ajustes pelo app HAVIT LIFE. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Trama em destaque. Acabamento tramado em Cherry Red, com perfil fino.
+- 15:15 · Produto · WhatsApp · Qual é o seu iPhone? Confirme a versão e a disponibilidade da capinha Cherry Red. Toque no link e fale com a gente no WhatsApp.
 - 17:30 · Promoção de Natal · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-- 19:00 · Produto · Apresentação · Post do dia · Conexões à mão. 3 portas USB-A 3.0 e HDMI 4K UHD. Leitores SD e microSD. Saída de áudio P2.
-- 19:15 · Produto · WhatsApp · Post do dia · Rede e energia. Ethernet RJ45 até 100 Mb/s. USB-C e entrada USB-C PD até 87 W. Toque no link e fale com a gente no WhatsApp.
+- 19:00 · Produto · Apresentação · Post do dia · Mais portas na mesa. 3 portas USB-A 3.0 e HDMI 4K UHD. Leitores SD e microSD e saída de áudio P2. Veja o hub no post de hoje.
+- 19:15 · Produto · WhatsApp · Post do dia · Rede e recarga. Ethernet RJ45 até 100 Mb/s. Uma porta USB-C e uma entrada USB-C PD de até 87 W. Toque no link e fale com a gente no WhatsApp.
 
 ### 17/12 · Promoção de Natal · 50% na capa TechMoove com película Zeus
 
@@ -261,10 +261,10 @@ Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Duas partes. Um Duo. Capa frontal e traseira transparentes para o iPhone Duo dobrável. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Na mão, na bolsa. Anel MagSafe branco na traseira. Confira o encaixe com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Sua foto na capa. Escolha a imagem que aparece no painel traseiro. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Mude quando quiser. O panda é um exemplo. Peça uma demonstração à @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Duas partes. Um Duo. Capa frontal e traseira transparentes para o iPhone Duo dobrável.
+- 11:15 · Produto · WhatsApp · MagSafe à vista. O anel branco fica na traseira. Confira o encaixe para o seu iPhone Duo. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Sua foto na capa. Escolha a imagem que aparece no painel traseiro.
+- 15:15 · Produto · WhatsApp · Mude a imagem. O panda é um exemplo. Peça uma demonstração. Toque no link e fale com a gente no WhatsApp.
 - 19:00 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
 - 19:15 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 

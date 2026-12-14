@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P32",
+    "label": "AMET Ultra Crystal · iPhone Duo",
+    "stories": [
+      {
+        "title": "Duas partes. Um Duo.",
+        "note": "Capa frontal e traseira transparentes\npara o iPhone Duo dobrável.",
+        "photo": "midia/produtos/duo-aberto-story-17dez.png",
+        "art": "artes/2026-12-17-AMET-Duo-01.png"
+      },
+      {
+        "title": "MagSafe à vista.",
+        "note": "O anel branco fica na traseira.\nConfira o encaixe para o seu iPhone Duo.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/duo-magsafe-story-17dez.png",
+        "art": "artes/2026-12-17-AMET-Duo-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P19",
+    "label": "Capinha Creative · Personalizável",
+    "stories": [
+      {
+        "title": "Sua foto na capa.",
+        "note": "Escolha a imagem que aparece\nno painel traseiro.",
+        "photo": "midia/produtos/creative-painel-story-17dez.png",
+        "art": "artes/2026-12-17-Creative-01.png"
+      },
+      {
+        "title": "Mude a imagem.",
+        "note": "O panda é um exemplo.\nPeça uma demonstração.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/creative-panda-story-17dez.png",
+        "art": "artes/2026-12-17-Creative-02.png"
+      }
+    ]
+  }
+]

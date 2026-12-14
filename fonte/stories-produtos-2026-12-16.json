@@ -1,0 +1,60 @@
+[
+  {
+    "product": "P35",
+    "label": "Havit Life 02H · H612BT",
+    "stories": [
+      {
+        "title": "Até 50 h de som.",
+        "note": "A 60% do volume.\nBateria de 400 mAh.",
+        "photo": "midia/produtos/havit-16dez-autonomia.png",
+        "art": "artes/2026-12-16-Havit-01.png"
+      },
+      {
+        "title": "Sem fio ou com cabo.",
+        "note": "Conexão sem fio v5.4 e entrada AUX.\nAjustes pelo app HAVIT LIFE.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "theme": "dark",
+        "photo": "midia/produtos/havit-16dez-conexao.png",
+        "art": "artes/2026-12-16-Havit-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P33",
+    "label": "AKTIV Woven Tech II · iPhone 18 Pro Max",
+    "stories": [
+      {
+        "title": "Trama em destaque.",
+        "note": "Acabamento tramado em Cherry Red,\ncom perfil fino.",
+        "photo": "midia/produtos/aktiv-16dez-cherry-trama.png",
+        "art": "artes/2026-12-16-AKTIV-Woven-01.png"
+      },
+      {
+        "title": "Qual é o seu iPhone?",
+        "note": "Confirme a versão e a disponibilidade\nda capinha Cherry Red.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/aktiv-16dez-cherry-bolsa.png",
+        "art": "artes/2026-12-16-AKTIV-Woven-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P29",
+    "label": "iWill Hub USB-C Stand · 10 em 1",
+    "stories": [
+      {
+        "title": "Mais portas na mesa.",
+        "note": "3 portas USB-A 3.0 e HDMI 4K UHD.\nLeitores SD e microSD e saída de áudio P2.\nVeja o hub no post de hoje.",
+        "photo": "midia/produtos/iwill-16dez-notebook.png",
+        "art": "artes/2026-12-16-iWill-Hub-01.png"
+      },
+      {
+        "title": "Rede e recarga.",
+        "note": "Ethernet RJ45 até 100 Mb/s.\nUma porta USB-C e uma entrada\nUSB-C PD de até 87 W.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/iwill-16dez-mesa.png",
+        "art": "artes/2026-12-16-iWill-Hub-02.png"
+      }
+    ]
+  }
+]
