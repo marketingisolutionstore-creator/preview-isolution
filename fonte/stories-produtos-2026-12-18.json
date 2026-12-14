@@ -1,0 +1,59 @@
+[
+  {
+    "product": "P34",
+    "label": "WIWU AeroShield Aurora",
+    "stories": [
+      {
+        "title": "Do rosa claro ao pink.",
+        "note": "Borda em degradê e traseira translúcida.",
+        "photo": "midia/produtos/aurora-18dez-pedra.png",
+        "art": "artes/2026-12-18-Aurora-01.png"
+      },
+      {
+        "title": "Apoio que gira.",
+        "note": "O aro traseiro gira 360°,\ncomo indica a embalagem.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/aurora-18dez-aro.png",
+        "art": "artes/2026-12-18-Aurora-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P21",
+    "label": "Fancy Suprema Neo Slim · FP09",
+    "stories": [
+      {
+        "title": "Energia extra.",
+        "note": "Formato compacto e 10.000 mAh\nde capacidade nominal.",
+        "photo": "midia/produtos/fancy-fp09-18dez-estojo.png",
+        "art": "artes/2026-12-18-Fancy-FP09-01.png"
+      },
+      {
+        "title": "Por cabo ou sem fio.",
+        "note": "Até 20 W via USB-C e até 15 W\npor indução em aparelhos compatíveis.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/fancy-fp09-18dez-inducao.png",
+        "art": "artes/2026-12-18-Fancy-FP09-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P30",
+    "label": "WIWU WI-W038 · Carregador 3 em 1",
+    "stories": [
+      {
+        "title": "Uma base, três lugares.",
+        "note": "Carregue celular, relógio e fones\ncompatíveis na mesma base.\nVeja no post de hoje.",
+        "photo": "midia/produtos/wiwu-w038-18dez-mesa.png",
+        "art": "artes/2026-12-18-WIWU-01.png"
+      },
+      {
+        "title": "Serve no seu kit?",
+        "note": "Base em liga de alumínio. A embalagem\nindica saídas de 15 W, 3 W e 2,5 W.",
+        "cta": "Confirme a compatibilidade com a gente\npelo WhatsApp.",
+        "photo": "midia/produtos/wiwu-w038-18dez-encaixe.png",
+        "art": "artes/2026-12-18-WIWU-02.png"
+      }
+    ]
+  }
+]

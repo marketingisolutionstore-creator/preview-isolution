@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P36",
+    "label": "Capinha com aro rosa · iPhone 17 Pro Max",
+    "stories": [
+      {
+        "title": "Cristal com aro rosa.",
+        "note": "Traseira transparente com aberturas\nseparadas para câmera e sensores.",
+        "photo": "midia/produtos/rosa-cristal-fechada-story-19dez.png",
+        "art": "artes/2026-12-19-Aro-Rosa-01.png"
+      },
+      {
+        "title": "Abra e apoie.",
+        "note": "O aro articulado vira apoio.\nConfira o encaixe para o seu iPhone.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/rosa-cristal-apoio-story-19dez.png",
+        "art": "artes/2026-12-19-Aro-Rosa-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P29",
+    "label": "iWill Hub USB-C Stand · 10 em 1",
+    "stories": [
+      {
+        "title": "Vídeo, áudio e dados.",
+        "note": "3 portas USB-A 3.0, HDMI 4K UHD e áudio P2.\nLeitores para cartões SD e microSD.",
+        "photo": "midia/produtos/iwill-19dez-portas.png",
+        "art": "artes/2026-12-19-iWill-Hub-01.png"
+      },
+      {
+        "title": "Internet e recarga.",
+        "note": "Ethernet RJ45 de até 100 Mb/s.\nUma porta USB-C e uma entrada\nUSB-C PD de até 87 W.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/iwill-19dez-rede.png",
+        "art": "artes/2026-12-19-iWill-Hub-02.png"
+      }
+    ]
+  }
+]

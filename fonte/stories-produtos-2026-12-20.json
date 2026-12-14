@@ -1,0 +1,61 @@
+[
+  {
+    "product": "P35",
+    "label": "Havit Life 02H · H612BT",
+    "stories": [
+      {
+        "title": "Conforto ao ouvir.",
+        "note": "Dois drivers de 40 mm.\nAlmofadas extra macias.",
+        "photo": "midia/produtos/havit-20dez-almofadas.png",
+        "art": "artes/2026-12-20-Havit-01.png"
+      },
+      {
+        "title": "Pronto para jogar.",
+        "note": "Modo jogo de baixa latência.\nEntrada AUX para ouvir com cabo.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "theme": "dark",
+        "photo": "midia/produtos/havit-20dez-modo-jogo.png",
+        "art": "artes/2026-12-20-Havit-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P37",
+    "label": "WIWU AeroGuard Ultra",
+    "stories": [
+      {
+        "title": "Bordas em tom vinho.",
+        "note": "Dark Cherry com traseira translúcida\ne aro integrado.",
+        "photo": "midia/produtos/wiwu-aeroguard-20dez-dark-cherry.png",
+        "art": "artes/2026-12-20-WIWU-AeroGuard-01.png"
+      },
+      {
+        "title": "Ajuste o ângulo.",
+        "note": "Apoio com aro que gira 360°,\nconforme a embalagem.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "theme": "dark",
+        "photo": "midia/produtos/wiwu-aeroguard-20dez-aro.png",
+        "art": "artes/2026-12-20-WIWU-AeroGuard-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P33",
+    "label": "AKTIV Woven Tech II · Cherry Red",
+    "stories": [
+      {
+        "title": "Cherry Red de perto.",
+        "note": "Acabamento tramado, visível de perto.\nVeja a capinha no post de hoje.",
+        "photo": "midia/produtos/aktiv-20dez-textura.png",
+        "art": "artes/2026-12-20-AKTIV-Woven-01.png"
+      },
+      {
+        "title": "Veja o perfil.",
+        "note": "Borda fina e acabamento tramado.\nVersão para iPhone 18 Pro Max.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/aktiv-20dez-perfil.png",
+        "art": "artes/2026-12-20-AKTIV-Woven-02.png"
+      }
+    ]
+  }
+]

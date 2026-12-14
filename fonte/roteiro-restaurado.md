@@ -279,13 +279,13 @@ Carregador sem fio 3 em 1 em liga de alumínio. A embalagem indica saídas de 15
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Rosa em degradê. A traseira translúcida deixa aparecer o acabamento do iPhone. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Leve no dia a dia. Apoio traseiro giratório de 360°, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Carga para levar. Power bank magnético com capacidade nominal de 10.000 mAh. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · USB-C ou indução. Até 20 W por USB-C e até 15 W sem fio em aparelhos compatíveis. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Do rosa claro ao pink. Borda em degradê e traseira translúcida.
+- 11:15 · Produto · WhatsApp · Apoio que gira. O aro traseiro gira 360°, como indica a embalagem. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Energia extra. Formato compacto e 10.000 mAh de capacidade nominal.
+- 15:15 · Produto · WhatsApp · Por cabo ou sem fio. Até 20 W via USB-C e até 15 W por indução em aparelhos compatíveis. Toque no link e fale com a gente no WhatsApp.
 - 17:30 · Promoção de Natal · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-- 19:00 · Produto · Apresentação · Post do dia · Tudo no mesmo lugar. Base 3 em 1 para celular, relógio e fones compatíveis.
-- 19:15 · Produto · WhatsApp · Post do dia · De perto, a base. Liga de alumínio. Saídas indicadas na caixa de 15 W, 3 W e 2,5 W. Toque no link e fale com a gente no WhatsApp.
+- 19:00 · Produto · Apresentação · Post do dia · Uma base, três lugares. Carregue celular, relógio e fones compatíveis na mesma base. Veja no post de hoje.
+- 19:15 · Produto · WhatsApp · Post do dia · Serve no seu kit? Base em liga de alumínio. A embalagem indica saídas de 15 W, 3 W e 2,5 W. Confirme a compatibilidade com a gente pelo WhatsApp.
 
 ### 19/12 · Promoção de Natal · R$ 70 na capa TechMoove
 
@@ -300,10 +300,10 @@ Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Aro rosa em destaque. Traseira transparente e recortes separados para câmera e sensores. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Abra o aro. O aro articulado funciona como apoio. Veja o encaixe na @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Conexões à mão. 3 portas USB-A 3.0 e HDMI 4K UHD. Leitores SD e microSD. Saída de áudio P2. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Rede e energia. Ethernet RJ45 até 100 Mb/s. USB-C e entrada USB-C PD até 87 W. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Cristal com aro rosa. Traseira transparente com aberturas separadas para câmera e sensores.
+- 11:15 · Produto · WhatsApp · Abra e apoie. O aro articulado vira apoio. Confira o encaixe para o seu iPhone. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Vídeo, áudio e dados. 3 portas USB-A 3.0, HDMI 4K UHD e áudio P2. Leitores para cartões SD e microSD.
+- 15:15 · Produto · WhatsApp · Internet e recarga. Ethernet RJ45 de até 100 Mb/s. Uma porta USB-C e uma entrada USB-C PD de até 87 W. Toque no link e fale com a gente no WhatsApp.
 - 19:00 · Promoção de Natal · Post do dia · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
 - 19:15 · Promoção de Natal · Post do dia · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
@@ -318,13 +318,13 @@ Acabamento tramado e perfil fino. A embalagem identifica a versão IP 18 Pro Max
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Até 50 h de uso. Com volume a 60%. Conexão sem fio v5.4 e bateria de 400 mAh. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Sem fio ou com cabo. Drivers de 40 mm e modo jogo de baixa latência. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Dark Cherry de perto. Traseira translúcida, bordas Dark Cherry e aro integrado. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Apoio giratório. O aro gira 360° para ajustar o apoio do aparelho, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Conforto ao ouvir. Dois drivers de 40 mm. Almofadas extra macias.
+- 11:15 · Produto · WhatsApp · Pronto para jogar. Modo jogo de baixa latência. Entrada AUX para ouvir com cabo. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Bordas em tom vinho. Dark Cherry com traseira translúcida e aro integrado.
+- 15:15 · Produto · WhatsApp · Ajuste o ângulo. Apoio com aro que gira 360°, conforme a embalagem. Toque no link e fale com a gente no WhatsApp.
 - 17:30 · Promoção de Natal · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-- 19:00 · Produto · Apresentação · Post do dia · Textura de perto. Acabamento tramado em Cherry Red, com perfil fino.
-- 19:15 · Produto · WhatsApp · Post do dia · Pronta para sair. Veja o acabamento na mão e confirme a versão com a @isolution. Toque no link e fale com a gente no WhatsApp.
+- 19:00 · Produto · Apresentação · Post do dia · Cherry Red de perto. Acabamento tramado, visível de perto. Veja a capinha no post de hoje.
+- 19:15 · Produto · WhatsApp · Post do dia · Veja o perfil. Borda fina e acabamento tramado. Versão para iPhone 18 Pro Max. Toque no link e fale com a gente no WhatsApp.
 
 ### 21/12 · Promoção de Natal · R$ 100 na capa TechMoove
 
