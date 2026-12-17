@@ -1,0 +1,104 @@
+:root {
+  color-scheme: dark;
+  --ink: #d7e1ec;
+  --muted: #90a2b8;
+  --green: #62e6b0;
+  --blue: #84c7ff;
+  --panel: #121922;
+  --line: #293342;
+  --gutter: clamp(16px, 2.5vw, 44px);
+}
+
+body {
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: #0b1017;
+  color: var(--ink);
+  font: 14px/1.65 "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+}
+
+header, .status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px var(--gutter);
+  background: var(--panel);
+}
+header { border-bottom: 1px solid var(--line); }
+h1 { margin: 0 auto 0 0; font-size: 15px; font-weight: 600; }
+.prompt { color: var(--green); margin-right: 6px; }
+.path, #batch, time { color: var(--muted); font-weight: 400; }
+button {
+  cursor: pointer;
+  color: var(--ink);
+  font: 500 13px/1.4 system-ui, sans-serif;
+  border: 1px solid #354253;
+  border-radius: 6px;
+  background: #1b2531;
+  padding: 7px 13px;
+}
+button:hover { border-color: var(--muted); }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+
+main {
+  min-width: 0;
+  overflow: auto;
+  padding: 18px var(--gutter);
+  scrollbar-color: #374453 transparent;
+  overflow-anchor: none;
+}
+.row {
+  display: grid;
+  grid-template-columns: 12ch 1fr;
+  gap: 2.5ch;
+}
+.stamp { color: #7e91a9; font-size: .92em; }
+.message { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.command, .done, #percent { color: var(--green); }
+.info, .fn { color: var(--blue); }
+.keyword { color: #c9a2ff; }
+.literal { color: #f6c487; }
+.row:last-child .message::after {
+  content: "";
+  display: inline-block;
+  width: .55em;
+  height: 1em;
+  margin-left: .5em;
+  vertical-align: -.15em;
+  background: var(--green);
+  animation: blink 1.1s steps(2, jump-none) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+progress {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: var(--line);
+  accent-color: var(--green);
+  border: 0;
+}
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--green); }
+progress::-moz-progress-bar { background: var(--green); }
+.status { font-size: 13px; }
+#activity { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+#batch { margin-left: auto; }
+body.paused #activity { background: #f6c487; }
+body.paused .message::after { animation: none; }
+
+@media (max-width: 630px) {
+  header, .status { gap: 10px; }
+  button { padding: 6px 9px; }
+  .path, .stamp, #elapsed { display: none; }
+  .row { display: block; }
+  main { font-size: 12px; }
+  .status { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .row:last-child .message::after { animation: none; }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terminal · iSolution</title>
+  <link rel="stylesheet" href="fonte/terminal.css">
+  <script defer src="fonte/terminal.js"></script>
+</head>
+<body>
+  <header>
+    <h1><span class="prompt" aria-hidden="true">&gt;_</span> isolution<span class="path">/preview</span></h1>
+    <button id="pause" type="button">Pausar</button>
+    <button id="fullscreen" type="button" hidden>Tela cheia</button>
+  </header>
+  <main id="output" aria-label="Saída simulada do terminal" aria-live="off" tabindex="0"></main>
+  <footer>
+    <div class="track"><progress id="progress" max="60000" value="0" aria-label="Progresso do lote"></progress></div>
+    <div class="status">
+      <span id="activity" aria-hidden="true"></span>
+      <span id="phase"></span>
+      <span id="percent"></span>
+      <span id="batch"></span>
+      <time id="elapsed" aria-label="Tempo em execução"></time>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,6 +1,15 @@
 (() => {
   const plan = DATA.planejamento;
   if (!plan) return;
+  const terminal = document.createElement('a');
+  terminal.href = '../../terminal.html';
+  terminal.target = '_blank';
+  terminal.rel = 'noopener';
+  terminal.textContent = 'Terminal ↗';
+  terminal.title = 'Abrir terminal simulado em outra aba';
+  terminal.style.cssText = 'align-self:center;font-weight:800;font-size:13px;color:#81786F;text-decoration:none';
+  document.querySelector('.nav').append(terminal);
+
   const postMap = Object.fromEntries(DATA.posts.map(p => [p.id, p]));
   const pubMap = Object.fromEntries(plan.publicacoes.map(p => [p.id, p]));
   const dayMap = Object.fromEntries(plan.dias.map(d => [d.data, d]));
