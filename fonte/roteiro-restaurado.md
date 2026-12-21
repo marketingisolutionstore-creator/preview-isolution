@@ -330,20 +330,18 @@ https://acesse.one/4VET2kB
 
 19:00 · Feed · Planejado
 
-Promoção de Natal · R$ 100 na capa TechMoove.
+Azul ou rosé? 🎁
 
-R$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.
+Em compras de R$ 600 em produtos ou serviços, você ganha R$ 100 de desconto na capa TechMoove para as famílias iPhone 14 e iPhone 15.
 
-Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-
-Clique no link e fale com a gente pelo WhatsApp.
+Mande o modelo do seu iPhone pelo WhatsApp e consulte as cores disponíveis.
 https://acesse.one/4VET2kB
 
 - 11:00 · Produto · Apresentação · Duas partes. Um Duo. Capa frontal e traseira transparentes para o iPhone Duo dobrável. (Arte a produzir.)
 - 11:15 · Produto · WhatsApp · Na mão, na bolsa. Anel MagSafe branco na traseira. Confira o encaixe com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
 - 15:00 · Produto · Apresentação · Traseira à vista. Capa translúcida para iPhone 17 Pro com aro articulado. (Arte a produzir.)
 - 15:15 · Produto · WhatsApp · O detalhe do aro. A versão cinza-clara combina o aro metálico com a moldura em tom frio. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 19:00 · Promoção de Natal · Post do dia · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
+- 19:00 · Promoção de Natal · Post do dia · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 - 19:15 · Promoção de Natal · Post do dia · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
 ### 22/12 · Fones Redmi azuis
@@ -371,20 +369,18 @@ https://acesse.one/4VET2kB
 
 19:00 · Feed · Planejado
 
-Promoção de Natal · 50% na capa TechMoove com película Zeus.
+Vai colocar uma película Zeus no iPhone? Aproveite para escolher a capinha. ✨
 
-50% de desconto na capa TechMoove. Na compra de uma película Zeus.
+Na compra de uma película Zeus, a capa TechMoove fica pela metade do preço. São 50% de desconto na capa para as famílias iPhone 14 e iPhone 15.
 
-Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-
-Clique no link e fale com a gente pelo WhatsApp.
+Chame a gente no WhatsApp para conferir o encaixe e as cores.
 https://acesse.one/4VET2kB
 
 - 11:00 · Produto · Apresentação · Textura de perto. Acabamento tramado em Cherry Red, com perfil fino. (Arte a produzir.)
 - 11:15 · Produto · WhatsApp · Pronta para sair. Veja o acabamento na mão e confirme a versão com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
 - 15:00 · Produto · Apresentação · Tudo no mesmo lugar. Base 3 em 1 para celular, relógio e fones compatíveis. (Arte a produzir.)
 - 15:15 · Produto · WhatsApp · De perto, a base. Liga de alumínio. Saídas indicadas na caixa de 15 W, 3 W e 2,5 W. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 19:00 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
+- 19:00 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 - 19:15 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
 ### 24/12 · Capinha WIWU AeroShield Aurora
@@ -410,24 +406,20 @@ https://acesse.one/4VET2kB
 
 19:00 · Feed · Planejado
 
-Promoção de Natal · Descontos nas capinhas TechMoove.
+Feliz Natal! 🎄 Qual destas ofertas combina com a sua compra?
 
-R$ 70 de desconto na capa TechMoove. Em compras de R$ 300 em produtos ou serviços.
+• R$ 70 de desconto na capa TechMoove em compras de R$ 300 em produtos ou serviços.
+• R$ 100 de desconto na capa TechMoove em compras de R$ 600 em produtos ou serviços.
+• 50% de desconto na capa TechMoove na compra de uma película Zeus.
 
-R$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.
-
-50% de desconto na capa TechMoove. Na compra de uma película Zeus.
-
-Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-
-Clique no link e fale com a gente pelo WhatsApp.
+Para as famílias iPhone 14 e iPhone 15. Fale com a iSolution pelo WhatsApp para consultar modelos e cores.
 https://acesse.one/4VET2kB
 
 - 11:00 · Produto · Apresentação · Dark Cherry de perto. Traseira translúcida, bordas Dark Cherry e aro integrado. (Arte a produzir.)
 - 11:15 · Produto · WhatsApp · Apoio giratório. O aro gira 360° para ajustar o apoio do aparelho, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
 - 15:00 · Produto · Apresentação · Até 50 h de uso. Com volume a 60%. Conexão sem fio v5.4 e bateria de 400 mAh. (Arte a produzir.)
 - 15:15 · Produto · WhatsApp · Sem fio ou com cabo. Drivers de 40 mm e modo jogo de baixa latência. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 19:00 · Promoção de Natal · Post do dia · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.
+- 19:00 · Promoção de Natal · Post do dia · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 - 19:15 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
 ### 26/12 · Capinha transparente com aro rosa para iPhone 17 Pro Max

@@ -546,21 +546,21 @@ window.agendaNatal = {
     "feed": {
       "title": "Promoção de Natal · R$ 100 na capa TechMoove",
       "time": "19:00",
-      "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+      "source": "Capas azul-clara e rosé sobre papel de seda em uma caixa de presente vinho.",
       "specs": [
         "R$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.",
         "Capas TechMoove para as famílias iPhone 14 e iPhone 15."
       ],
-      "art": "artes/natal-vinho/O08-feed.png",
-      "caption": "Promoção de Natal · R$ 100 na capa TechMoove.\n\nR$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.\n\nCapas TechMoove para as famílias iPhone 14 e iPhone 15.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+      "art": "artes/natal-vinho/variacoes/O08-feed.png",
+      "caption": "Azul ou rosé? 🎁\n\nEm compras de R$ 600 em produtos ou serviços, você ganha R$ 100 de desconto na capa TechMoove para as famílias iPhone 14 e iPhone 15.\n\nMande o modelo do seu iPhone pelo WhatsApp e consulte as cores disponíveis.\nhttps://acesse.one/4VET2kB"
     },
     "stories": [
       {
         "title": "R$ 100 de desconto na capa TechMoove",
         "time": "19:00",
-        "note": "Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
-        "art": "artes/natal-vinho/2026-12-21-story-1.png",
+        "note": "Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
+        "source": "Capa azul-marinho sobre caixa vinho com fita dourada.",
+        "art": "artes/natal-vinho/variacoes/2026-12-21-story-1.png",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       },
@@ -568,9 +568,9 @@ window.agendaNatal = {
         "title": "R$ 100 de desconto na capa TechMoove",
         "time": "19:15",
         "note": "Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+        "source": "Capas clara e azul lado a lado com fita dourada e ramo de pinheiro.",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
-        "art": "artes/natal-vinho/2026-12-21-story-2.png",
+        "art": "artes/natal-vinho/variacoes/2026-12-21-story-2.png",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
@@ -591,8 +591,8 @@ window.agendaNatal = {
         "title": "R$ 70 de desconto na capa TechMoove",
         "time": "17:30",
         "note": "Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
-        "art": "artes/natal-vinho/2026-12-22-story-1.png",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+        "art": "artes/natal-vinho/variacoes/2026-12-22-story-1.png",
+        "source": "Capa grafite em caixa vinho com fita e enfeite dourado.",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
@@ -626,21 +626,21 @@ window.agendaNatal = {
     "feed": {
       "title": "Promoção de Natal · 50% na capa TechMoove com película Zeus",
       "time": "19:00",
-      "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+      "source": "Capas clara e grafite sobre veludo vinho com estrelas douradas.",
       "specs": [
         "50% de desconto na capa TechMoove. Na compra de uma película Zeus.",
         "Capas TechMoove para as famílias iPhone 14 e iPhone 15."
       ],
-      "art": "artes/natal-vinho/O09-feed.png",
-      "caption": "Promoção de Natal · 50% na capa TechMoove com película Zeus.\n\n50% de desconto na capa TechMoove. Na compra de uma película Zeus.\n\nCapas TechMoove para as famílias iPhone 14 e iPhone 15.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+      "art": "artes/natal-vinho/variacoes/O09-feed.png",
+      "caption": "Vai colocar uma película Zeus no iPhone? Aproveite para escolher a capinha. ✨\n\nNa compra de uma película Zeus, a capa TechMoove fica pela metade do preço. São 50% de desconto na capa para as famílias iPhone 14 e iPhone 15.\n\nChame a gente no WhatsApp para conferir o encaixe e as cores.\nhttps://acesse.one/4VET2kB"
     },
     "stories": [
       {
         "title": "50% de desconto na capa TechMoove",
         "time": "19:00",
-        "note": "Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
-        "art": "artes/natal-vinho/2026-12-23-story-1.png",
+        "note": "Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
+        "source": "Capa pêssego com aro claro entre laços de veludo e flor vermelha.",
+        "art": "artes/natal-vinho/variacoes/2026-12-23-story-1.png",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       },
@@ -648,9 +648,9 @@ window.agendaNatal = {
         "title": "50% de desconto na capa TechMoove",
         "time": "19:15",
         "note": "Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+        "source": "Capa rosé sobre fundo vinho com estrelas douradas.",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
-        "art": "artes/natal-vinho/2026-12-23-story-2.png",
+        "art": "artes/natal-vinho/variacoes/2026-12-23-story-2.png",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
@@ -675,9 +675,9 @@ window.agendaNatal = {
         "title": "R$ 100 de desconto na capa TechMoove",
         "time": "17:30",
         "note": "Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+        "source": "Capas rosé e azul-marinho sobre veludo vinho à luz de vela.",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
-        "art": "artes/natal-vinho/2026-12-24-story-1.png",
+        "art": "artes/natal-vinho/variacoes/2026-12-24-story-1.png",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
@@ -689,23 +689,23 @@ window.agendaNatal = {
     "feed": {
       "title": "Promoção de Natal · Descontos nas capinhas TechMoove",
       "time": "19:00",
-      "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+      "source": "Três capas TechMoove em leque e resumo das três ofertas de Natal.",
       "specs": [
         "R$ 70 de desconto na capa TechMoove. Em compras de R$ 300 em produtos ou serviços.",
         "R$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.",
         "50% de desconto na capa TechMoove. Na compra de uma película Zeus.",
         "Capas TechMoove para as famílias iPhone 14 e iPhone 15."
       ],
-      "art": "artes/natal-vinho/O10-feed.png",
-      "caption": "Promoção de Natal · Descontos nas capinhas TechMoove.\n\nR$ 70 de desconto na capa TechMoove. Em compras de R$ 300 em produtos ou serviços.\n\nR$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.\n\n50% de desconto na capa TechMoove. Na compra de uma película Zeus.\n\nCapas TechMoove para as famílias iPhone 14 e iPhone 15.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+      "art": "artes/natal-vinho/variacoes/O10-feed.png",
+      "caption": "Feliz Natal! 🎄 Qual destas ofertas combina com a sua compra?\n\n• R$ 70 de desconto na capa TechMoove em compras de R$ 300 em produtos ou serviços.\n• R$ 100 de desconto na capa TechMoove em compras de R$ 600 em produtos ou serviços.\n• 50% de desconto na capa TechMoove na compra de uma película Zeus.\n\nPara as famílias iPhone 14 e iPhone 15. Fale com a iSolution pelo WhatsApp para consultar modelos e cores.\nhttps://acesse.one/4VET2kB"
     },
     "stories": [
       {
         "title": "R$ 70 de desconto na capa TechMoove",
         "time": "19:00",
-        "note": "Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15. Já está no nosso feed.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
-        "art": "artes/natal-vinho/2026-12-25-story-1.png",
+        "note": "Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
+        "source": "Capa azul-clara sobre caixa redonda com borda dourada e mensagem de Natal.",
+        "art": "artes/natal-vinho/variacoes/2026-12-25-story-1.png",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       },
@@ -713,9 +713,9 @@ window.agendaNatal = {
         "title": "50% de desconto na capa TechMoove",
         "time": "19:15",
         "note": "Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.",
-        "source": "Arte de Natal com capinhas em cenário vinho, luz dourada e ramos de pinheiro.",
+        "source": "Capas grafite e azul-marinho lado a lado com fita e estrelas douradas.",
         "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21%20Vim%20pelos%20Stories%20da%20iSolution.%20Quero%20saber%20mais%20sobre%20o%20produto%20em%20destaque.",
-        "art": "artes/natal-vinho/2026-12-25-story-2.png",
+        "art": "artes/natal-vinho/variacoes/2026-12-25-story-2.png",
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],

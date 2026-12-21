@@ -21,6 +21,8 @@ function updateContact(paragraph) {
 function feedCaption(caption) {
   const text = caption?.trim() || '';
   if (!text) return '';
+  // Preserva chamadas personalizadas que já terminam com o link da loja.
+  if (text.endsWith('\n' + whatsappLink) && /\bWhatsApp\b/i.test(text) && !oldContact.test(text)) return text;
   const paragraphs = text.split(/\r?\n[ \t]*\r?\n/);
   const hashtags = paragraphs.at(-1)?.startsWith('#') ? paragraphs.pop() : null;
   const copy = paragraphs.map(updateContact).filter(Boolean);
