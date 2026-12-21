@@ -654,7 +654,40 @@ window.agendaNatal = {
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
-    "productStories": [],
+    "productStories": [
+      {
+        "title": "Vermelho cereja.",
+        "time": "11:00",
+        "note": "A trama fina dá textura à traseira\nda capinha na cor Cherry Red.",
+        "source": "AKTIV Woven Tech II · iPhone 18 Pro Max",
+        "art": "artes/2026-12-23-AKTIV-Woven-01.png"
+      },
+      {
+        "title": "Como fica na mão?",
+        "time": "11:15",
+        "note": "O perfil fino acompanha as linhas do iPhone.\nConsulte a versão para o seu modelo.\nToque no link e fale com a gente\nno WhatsApp.",
+        "source": "AKTIV Woven Tech II · iPhone 18 Pro Max",
+        "art": "artes/2026-12-23-AKTIV-Woven-02.png",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+AKTIV+Woven+Tech+II.",
+        "interaction": "Adicionar o sticker de link com o WhatsApp do produto. Texto do sticker: Fale com a gente."
+      },
+      {
+        "title": "Uma base para três.",
+        "time": "15:00",
+        "note": "Carregue o celular, o relógio e os fones\ncompatíveis na mesma base.",
+        "source": "WIWU WI-W038 · Carregador 3 em 1",
+        "art": "artes/2026-12-23-WIWU-3-em-1-01.png"
+      },
+      {
+        "title": "Carga por indução.",
+        "time": "15:15",
+        "note": "A base em liga de alumínio tem saídas\nde 15 W, 3 W e 2,5 W.\nConfirme a compatibilidade com a gente\npelo WhatsApp.",
+        "source": "WIWU WI-W038 · Carregador 3 em 1",
+        "art": "artes/2026-12-23-WIWU-3-em-1-02.png",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Carregador+sem+fio+WIWU+WI-W038+3+em+1.",
+        "interaction": "Adicionar o sticker de link com o WhatsApp do produto. Texto do sticker: Fale com a gente."
+      }
+    ],
     "offer": true,
     "notes": "2 Stories de Natal. O primeiro sai junto com o feed."
   },
@@ -681,7 +714,56 @@ window.agendaNatal = {
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
-    "productStories": [],
+    "productStories": [
+      {
+        "title": "Mais portas na mesa.",
+        "time": "11:00",
+        "note": "3 portas USB-A 3.0, HDMI 4K UHD e áudio P2.\nLeitores de cartões SD e microSD.",
+        "source": "iWill Hub USB-C Stand · 10 em 1",
+        "art": "artes/2026-12-24-iWill-Hub-01.png"
+      },
+      {
+        "title": "Rede e energia.",
+        "time": "11:15",
+        "note": "Conecte o cabo de rede à porta RJ45\nde até 100 Mb/s. A entrada USB-C PD\naceita até 87 W.\nToque no link e fale com a gente\nno WhatsApp.",
+        "source": "iWill Hub USB-C Stand · 10 em 1",
+        "art": "artes/2026-12-24-iWill-Hub-02.png",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+iWill+Hub+USB-C+Stand+10+em+1.",
+        "interaction": "Adicionar o sticker de link com o WhatsApp do produto. Texto do sticker: Fale com a gente."
+      },
+      {
+        "title": "Qual foto você usaria?",
+        "time": "15:00",
+        "note": "Escolha a imagem que vai aparecer\nno painel da sua capinha.",
+        "source": "Capinha Creative · Personalizável",
+        "art": "artes/2026-12-24-Creative-01.png"
+      },
+      {
+        "title": "Hoje é o panda.",
+        "time": "15:15",
+        "note": "Amanhã pode ser a foto do seu pet.\nPeça uma demonstração.\nToque no link e fale com a gente\nno WhatsApp.",
+        "source": "Capinha Creative · Personalizável",
+        "art": "artes/2026-12-24-Creative-02.png",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+Creative+com+imagem+personaliz%C3%A1vel.",
+        "interaction": "Adicionar o sticker de link com o WhatsApp do produto. Texto do sticker: Fale com a gente."
+      },
+      {
+        "title": "Do rosa ao pink.",
+        "time": "19:00",
+        "note": "A moldura muda de tom e a traseira\ntranslúcida revela a cor do iPhone.",
+        "source": "WIWU AeroShield Aurora",
+        "art": "artes/2026-12-24-Aurora-01.png"
+      },
+      {
+        "title": "Apoio que gira.",
+        "time": "19:15",
+        "note": "O aro gira 360°. Quando for guardar\no celular na bolsa, é só fechar o aro.\nToque no link e fale com a gente\nno WhatsApp.",
+        "source": "WIWU AeroShield Aurora",
+        "art": "artes/2026-12-24-Aurora-02.png",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+WIWU+AeroShield+Aurora.",
+        "interaction": "Adicionar o sticker de link com o WhatsApp do produto. Texto do sticker: Fale com a gente."
+      }
+    ],
     "offer": false,
     "notes": "1 Story de Natal. O feed é dedicado a um produto."
   },

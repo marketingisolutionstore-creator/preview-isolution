@@ -376,10 +376,10 @@ Na compra de uma película Zeus, a capa TechMoove fica pela metade do preço. S�
 Chame a gente no WhatsApp para conferir o encaixe e as cores.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Textura de perto. Acabamento tramado em Cherry Red, com perfil fino. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Pronta para sair. Veja o acabamento na mão e confirme a versão com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Tudo no mesmo lugar. Base 3 em 1 para celular, relógio e fones compatíveis. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · De perto, a base. Liga de alumínio. Saídas indicadas na caixa de 15 W, 3 W e 2,5 W. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Vermelho cereja. A trama fina dá textura à traseira da capinha na cor Cherry Red.
+- 11:15 · Produto · WhatsApp · Como fica na mão? O perfil fino acompanha as linhas do iPhone. Consulte a versão para o seu modelo. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Uma base para três. Carregue o celular, o relógio e os fones compatíveis na mesma base.
+- 15:15 · Produto · WhatsApp · Carga por indução. A base em liga de alumínio tem saídas de 15 W, 3 W e 2,5 W. Confirme a compatibilidade com a gente pelo WhatsApp.
 - 19:00 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 - 19:15 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
@@ -394,13 +394,13 @@ Traseira translúcida com moldura rosa em degradê. Suporte traseiro giratório 
 Clique no link e fale com a gente pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Conexões à mão. 3 portas USB-A 3.0 e HDMI 4K UHD. Leitores SD e microSD. Saída de áudio P2. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Rede e energia. Ethernet RJ45 até 100 Mb/s. USB-C e entrada USB-C PD até 87 W. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Sua foto na capa. Escolha a imagem que aparece no painel traseiro. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Mude quando quiser. O panda é um exemplo. Peça uma demonstração à @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
+- 11:00 · Produto · Apresentação · Mais portas na mesa. 3 portas USB-A 3.0, HDMI 4K UHD e áudio P2. Leitores de cartões SD e microSD.
+- 11:15 · Produto · WhatsApp · Rede e energia. Conecte o cabo de rede à porta RJ45 de até 100 Mb/s. A entrada USB-C PD aceita até 87 W. Toque no link e fale com a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Qual foto você usaria? Escolha a imagem que vai aparecer no painel da sua capinha.
+- 15:15 · Produto · WhatsApp · Hoje é o panda. Amanhã pode ser a foto do seu pet. Peça uma demonstração. Toque no link e fale com a gente no WhatsApp.
 - 17:30 · Promoção de Natal · R$ 100 de desconto na capa TechMoove Em compras de R$ 600 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-- 19:00 · Produto · Apresentação · Post do dia · Rosa em degradê. A traseira translúcida deixa aparecer o acabamento do iPhone.
-- 19:15 · Produto · WhatsApp · Post do dia · Leve no dia a dia. Apoio traseiro giratório de 360°, conforme a embalagem. Toque no link e fale com a gente no WhatsApp.
+- 19:00 · Produto · Apresentação · Post do dia · Do rosa ao pink. A moldura muda de tom e a traseira translúcida revela a cor do iPhone.
+- 19:15 · Produto · WhatsApp · Post do dia · Apoio que gira. O aro gira 360°. Quando for guardar o celular na bolsa, é só fechar o aro. Toque no link e fale com a gente no WhatsApp.
 
 ### 25/12 · Promoção de Natal · Descontos nas capinhas TechMoove
 

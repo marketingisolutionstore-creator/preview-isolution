@@ -1,0 +1,62 @@
+[
+  {
+    "product": "P29",
+    "label": "iWill Hub USB-C Stand · 10 em 1",
+    "stories": [
+      {
+        "title": "Mais portas na mesa.",
+        "note": "3 portas USB-A 3.0, HDMI 4K UHD e áudio P2.\nLeitores de cartões SD e microSD.",
+        "photo": "midia/produtos/2026-12-24-iWill-Hub-01.png",
+        "art": "artes/2026-12-24-iWill-Hub-01.png"
+      },
+      {
+        "title": "Rede e energia.",
+        "note": "Conecte o cabo de rede à porta RJ45\nde até 100 Mb/s. A entrada USB-C PD\naceita até 87 W.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/2026-12-24-iWill-Hub-02.png",
+        "art": "artes/2026-12-24-iWill-Hub-02.png"
+      }
+    ],
+    "original": "midia/referencias-originais/iwill-usbc-stand-10-em-1.png"
+  },
+  {
+    "product": "P19",
+    "label": "Capinha Creative · Personalizável",
+    "stories": [
+      {
+        "title": "Qual foto você usaria?",
+        "note": "Escolha a imagem que vai aparecer\nno painel da sua capinha.",
+        "photo": "midia/produtos/2026-12-24-Creative-01.png",
+        "art": "artes/2026-12-24-Creative-01.png"
+      },
+      {
+        "title": "Hoje é o panda.",
+        "note": "Amanhã pode ser a foto do seu pet.\nPeça uma demonstração.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/2026-12-24-Creative-02.png",
+        "art": "artes/2026-12-24-Creative-02.png"
+      }
+    ],
+    "original": "Netlify-publicado-2026-11-24/referencias-produtos/P19/2026-11-25-fotos-reais/foto05.jpeg"
+  },
+  {
+    "product": "P34",
+    "label": "WIWU AeroShield Aurora",
+    "stories": [
+      {
+        "title": "Do rosa ao pink.",
+        "note": "A moldura muda de tom e a traseira\ntranslúcida revela a cor do iPhone.",
+        "photo": "midia/produtos/2026-12-24-Aurora-01.png",
+        "art": "artes/2026-12-24-Aurora-01.png"
+      },
+      {
+        "title": "Apoio que gira.",
+        "note": "O aro gira 360°. Quando for guardar\no celular na bolsa, é só fechar o aro.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/2026-12-24-Aurora-02.png",
+        "art": "artes/2026-12-24-Aurora-02.png"
+      }
+    ],
+    "original": "midia/P34-wiwu-aeroshield-feed-retocada.png"
+  }
+]
