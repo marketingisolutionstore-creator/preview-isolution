@@ -1,0 +1,40 @@
+[
+  {
+    "product": "P32",
+    "label": "AMET Ultra Crystal · iPhone Duo",
+    "stories": [
+      {
+        "title": "Duas peças, um Duo.",
+        "note": "A capa transparente tem uma peça\npara cada lado do iPhone dobrável.",
+        "photo": "midia/produtos/duo-21dez-aberto.png",
+        "art": "artes/2026-12-21-AMET-Duo-01.png"
+      },
+      {
+        "title": "MagSafe à vista.",
+        "note": "Com o Duo fechado, veja o anel branco\ne a borda elevada ao redor das câmeras.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/duo-21dez-magsafe.png",
+        "art": "artes/2026-12-21-AMET-Duo-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P02",
+    "label": "Aro de apoio · iPhone 17 Pro",
+    "stories": [
+      {
+        "title": "Bordas em cinza.",
+        "note": "A traseira translúcida deixa à mostra\na cor do seu iPhone.",
+        "photo": "midia/produtos/p02-cinza-21dez-traseira.png",
+        "art": "artes/2026-12-21-Aro-Cinza-01.png"
+      },
+      {
+        "title": "Um aro que vira apoio.",
+        "note": "Abra o aro para apoiar o iPhone na mesa.\nFeche para guardar no bolso.",
+        "cta": "Toque no link e fale com a gente\nno WhatsApp.",
+        "photo": "midia/produtos/p02-cinza-21dez-detalhe.png",
+        "art": "artes/2026-12-21-Aro-Cinza-02.png"
+      }
+    ]
+  }
+]

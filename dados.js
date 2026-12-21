@@ -582,8 +582,8 @@ window.agendaNatal = {
     "feed": {
       "title": "Fones Redmi azuis",
       "time": "19:00",
-      "art": "midia/P13-redmi-feed-netlify.png",
-      "source": "Foto do feed recuperada da versão publicada no Netlify.",
+      "art": "artes/produtos/P13-feed.png",
+      "source": "Redmi Buds 6 Active azuis no estojo fechado, com tampa transparente, sobre pedra clara.",
       "caption": "Acabamento azul brilhante e um estojo que deixa os fones à vista. 💙\n\nA tampa transparente faz parte do design dos fones Redmi e permite visualizar os encaixes no estojo. As hastes com detalhes escuros e os contornos arredondados completam a construção do conjunto, feito para guardar e levar os fones juntos.\n\nClique no link e fale com a gente pelo WhatsApp.\nhttps://acesse.one/4VET2kB\n\n#iSolution #Redmi #FonesDeOuvido"
     },
     "stories": [

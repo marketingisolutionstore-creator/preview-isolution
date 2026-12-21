@@ -75,6 +75,8 @@ function technicalSheet(product) {
 
 function buildProductStoryPair(date, product, frames, pairNumber, whatsapp, { mainPost = false } = {}) {
   if (frames.length !== 2) throw Error(`Par de Stories incompleto para ${product.id} em ${date}.`);
+  const originalPhoto = readyStoryPairs.get(`${date}/${product.id}`)?.original;
+  if (originalPhoto && !fileExists(originalPhoto)) throw Error('Foto original ausente em ' + originalPhoto);
   const cta = 'Toque no link e fale com a gente no WhatsApp.';
   return frames.map((frame, index) => {
     const { title, note, time, art, reference } = frame;
@@ -104,7 +106,10 @@ function buildProductStoryPair(date, product, frames, pairNumber, whatsapp, { ma
       acompanha_feed: mainPost,
       legenda: product.caption,
       referencia: media(reference),
-      referencias_visuais: [{ arquivo: media(reference), descricao: 'Referência visual do produto' }],
+      referencias_visuais: [
+        { arquivo: media(reference), descricao: 'Referência visual do produto' },
+        ...(originalPhoto ? [{ arquivo: media(originalPhoto), tipo: 'referencia_primaria_produto_real', descricao: 'Foto original do produto' }] : [])
+      ],
       ficha_tecnica: technicalSheet(product)
     };
   });
