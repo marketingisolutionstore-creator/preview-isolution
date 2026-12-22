@@ -1,6 +1,6 @@
 # Roteiro de postagens · Dezembro de 2026
 
-Na campanha de Natal, o feed alterna promoção TechMoove e produto. De 9 a 25/12, cada dia de promoção no feed tem 6 Stories: 2 da promoção e 4 de produtos. Cada dia de produto no feed tem 7 Stories: 1 da promoção e 6 de produtos, com 2 deles sobre o produto do feed. O segundo Story de cada par tem chamada para o WhatsApp.
+De 9 a 24/12, os dias de promoção no feed têm 6 Stories e os de produto têm 7. Em 25/12, o feed traz a mensagem de Feliz Natal e as ofertas TechMoove continuam nos Stories. Dia 26, o destaque é a capinha com aro rosa. Dia 27, o Reel mostra o power bank Fancy FP09.
 
 Horários de Brasília. Depois do Natal, dias de feed de produto têm três duplas de produto e um Story de atendimento. Os Reels continuam em dias reservados.
 
@@ -32,9 +32,9 @@ Horários de Brasília. Depois do Natal, dias de feed de produto têm três dupl
 | 22/12 | 19:00 | Feed | Fones Redmi azuis | Planejado |
 | 23/12 | 19:00 | Feed | Promoção de Natal · 50% na capa TechMoove com película Zeus | Planejado |
 | 24/12 | 19:00 | Feed | Capinha WIWU AeroShield Aurora | Planejado |
-| 25/12 | 19:00 | Feed | Promoção de Natal · Descontos nas capinhas TechMoove | Planejado |
+| 25/12 | 19:00 | Feed | Feliz Natal! · iSolution | Planejado |
 | 26/12 | 19:00 | Feed | Capinha transparente com aro rosa para iPhone 17 Pro Max | Planejado |
-| 27/12 | 19:00 | Reel | Reel · tema a definir | Aguardando referência |
+| 27/12 | 19:00 | Reel | Fancy FP09 · Com cabo ou sem fio? | Planejado |
 | 28/12 | 19:00 | Feed | Headphone Havit Life 02H (H612BT) grafite | Planejado |
 | 29/12 | 19:00 | Reel | Reel · tema a definir | Aguardando referência |
 | 30/12 | 19:00 | Feed | Capinha WIWU AeroGuard Ultra Dark Cherry | Planejado |
@@ -402,53 +402,57 @@ https://acesse.one/4VET2kB
 - 19:00 · Produto · Apresentação · Post do dia · Do rosa ao pink. A moldura muda de tom e a traseira translúcida revela a cor do iPhone.
 - 19:15 · Produto · WhatsApp · Post do dia · Apoio que gira. O aro gira 360°. Quando for guardar o celular na bolsa, é só fechar o aro. Toque no link e fale com a gente no WhatsApp.
 
-### 25/12 · Promoção de Natal · Descontos nas capinhas TechMoove
+### 25/12 · Feliz Natal! · iSolution
 
 19:00 · Feed · Planejado
 
-Feliz Natal! 🎄 Qual destas ofertas combina com a sua compra?
+Tem abraço que a gente dá na porta de casa. Tem abraço que chega pela tela, com a família toda tentando caber na chamada de vídeo. ❤️
 
-• R$ 70 de desconto na capa TechMoove em compras de R$ 300 em produtos ou serviços.
-• R$ 100 de desconto na capa TechMoove em compras de R$ 600 em produtos ou serviços.
-• 50% de desconto na capa TechMoove na compra de uma película Zeus.
+De perto ou de longe, que hoje sobre tempo pra matar a saudade e dar risada com quem você ama.
 
-Para as famílias iPhone 14 e iPhone 15. Fale com a iSolution pelo WhatsApp para consultar modelos e cores.
-https://acesse.one/4VET2kB
+A equipe iSolution deseja um Feliz Natal a você e à sua família! 🎄
 
-- 11:00 · Produto · Apresentação · Dark Cherry de perto. Traseira translúcida, bordas Dark Cherry e aro integrado. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · Apoio giratório. O aro gira 360° para ajustar o apoio do aparelho, conforme a embalagem. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Até 50 h de uso. Com volume a 60%. Conexão sem fio v5.4 e bateria de 400 mAh. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Sem fio ou com cabo. Drivers de 40 mm e modo jogo de baixa latência. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 19:00 · Promoção de Natal · Post do dia · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
-- 19:15 · Promoção de Natal · Post do dia · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
+- 11:00 · Produto · Apresentação · Dark Cherry. As bordas e o aro têm o mesmo tom cereja. A traseira é translúcida.
+- 11:15 · Produto · WhatsApp · Um giro e pronto. O aro gira 360°. Abra e ajuste o ângulo para assistir aos seus vídeos. Quer ver como funciona? Chame a gente no WhatsApp.
+- 15:00 · Produto · Apresentação · Até 50 h de música. A bateria de 400 mAh chega a essa duração com o volume ajustado a 60%.
+- 15:15 · Produto · WhatsApp · Hora de jogar? O modo jogo reduz o atraso entre a imagem e o som. Dá para usar com ou sem cabo. Fale com a gente pelo WhatsApp.
+- 19:00 · Promoção de Natal · R$ 70 de desconto na capa TechMoove Em compras de R$ 300 em produtos ou serviços. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
+- 19:15 · Promoção de Natal · 50% de desconto na capa TechMoove Na compra de uma película Zeus. Capas TechMoove para as famílias iPhone 14 e iPhone 15.
 
 ### 26/12 · Capinha transparente com aro rosa para iPhone 17 Pro Max
 
 19:00 · Feed · Planejado
 
-Capinha transparente com aro rosa para iPhone 17 Pro Max.
+O rosa aparece no aro, nos botões e na moldura das câmeras. A traseira transparente deixa a cor do seu iPhone à vista. 🩷
 
-Versão identificada nas fotos para iPhone 17 Pro Max. Traseira transparente e aro articulado rosa.
+Vai fazer uma chamada de vídeo? Abra o aro e apoie o celular na mesa. Quando terminar, é só fechar.
 
-Clique no link e fale com a gente pelo WhatsApp.
+Modelo da foto para iPhone 17 Pro Max. Consulte o encaixe e as opções pelo WhatsApp.
 https://acesse.one/4VET2kB
 
-- 11:00 · Produto · Apresentação · Tudo no mesmo lugar. Base 3 em 1 para celular, relógio e fones compatíveis. (Arte a produzir.)
-- 11:15 · Produto · WhatsApp · De perto, a base. Liga de alumínio. Saídas indicadas na caixa de 15 W, 3 W e 2,5 W. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 15:00 · Produto · Apresentação · Textura de perto. Acabamento tramado em Cherry Red, com perfil fino. (Arte a produzir.)
-- 15:15 · Produto · WhatsApp · Pronta para sair. Veja o acabamento na mão e confirme a versão com a @isolution. Toque no link e fale com a gente no WhatsApp. (Arte a produzir.)
-- 17:30 · Atendimento · Precisa de ajuda para escolher? Conte qual é o seu aparelho. A gente ajuda você a encontrar um acessório compatível. (Arte a produzir.)
-- 19:00 · Produto · Apresentação · Post do dia · Aro rosa em destaque. Traseira transparente e recortes separados para câmera e sensores.
-- 19:15 · Produto · WhatsApp · Post do dia · Abra o aro. O aro articulado funciona como apoio. Veja o encaixe na @isolution. Toque no link e fale com a gente no WhatsApp.
+- 11:00 · Produto · Apresentação · Três em um. Um lugar para carregar o celular, o relógio e os fones de ouvido compatíveis.
+- 11:15 · Produto · WhatsApp · A tela fica à vista. O celular fica inclinado enquanto carrega. A base oferece saídas de 15 W, 3 W e 2,5 W. Confira a compatibilidade pelo WhatsApp.
+- 15:00 · Produto · Apresentação · De perto, a trama. A luz destaca a textura dos fios no acabamento vermelho cereja.
+- 15:15 · Produto · WhatsApp · Pronta pra sair. O perfil fino acompanha o formato do celular sem ocupar muito espaço. Mande o modelo do seu iPhone pelo WhatsApp.
+- 17:30 · Atendimento · Qual é o seu iPhone? O recorte da câmera e a posição dos botões mudam de um modelo para outro. Mande o modelo pelo WhatsApp. A gente ajuda a escolher a capa.
+- 19:00 · Produto · Apresentação · Post do dia · O rosa na medida. A traseira transparente revela a cor do iPhone. O rosa aparece no aro, nos botões e na moldura das câmeras.
+- 19:15 · Produto · WhatsApp · Post do dia · Apoio na mesa. Abra o aro para apoiar o iPhone durante uma chamada de vídeo. Consulte a versão para seu iPhone pelo WhatsApp.
 
-### 27/12 · Reel · tema a definir
+### 27/12 · Fancy FP09 · Com cabo ou sem fio?
 
-19:00 · Reel · Aguardando referência
+19:00 · Reel · Planejado
 
-- 11:00 · Produto · Apresentação · Carga para levar. Power bank magnético com capacidade nominal de 10.000 mAh.
-- 11:15 · Produto · WhatsApp · USB-C ou indução. Até 20 W por USB-C e até 15 W sem fio em aparelhos compatíveis. Toque no link e fale com a gente no WhatsApp.
-- 18:30 · Reserva de chamada do Reel · aguardando referência.
-- 19:15 · Reserva de chamada do Reel · aguardando referência.
+Você prefere carregar o celular por cabo ou por indução? ⚡
+
+O Fancy Suprema Neo Slim FP09 tem capacidade de 10.000 mAh e oferece até 20 W via USB-C ou até 15 W por indução em aparelhos compatíveis.
+
+Quer saber se funciona com o seu celular? Envie o modelo pelo WhatsApp.
+https://acesse.one/4VET2kB
+
+- 11:00 · Produto · Apresentação · Já pôs na bolsa? O power bank magnético da Fancy tem perfil fino e capacidade de 10.000 mAh.
+- 11:15 · Produto · WhatsApp · Com ou sem fio. São até 15 W por indução em aparelhos compatíveis e até 20 W via USB-C. Confirme a compatibilidade pelo WhatsApp.
+- 18:30 · Antes das 19h · Cabo ou indução? Hoje, às 19h, veja como usar o Fancy FP09 dos dois jeitos.
+- 19:15 · Depois das 19h · Na palma da mão. Cabo ou indução? Veja as duas formas de usar o FP09 no Reel de hoje. Toque no Reel para assistir.
 
 ### 28/12 · Headphone Havit Life 02H (H612BT) grafite
 

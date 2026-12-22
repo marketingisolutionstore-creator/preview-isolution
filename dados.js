@@ -769,17 +769,15 @@ window.agendaNatal = {
   },
   "2026-12-25": {
     "feed": {
-      "title": "Promoção de Natal · Descontos nas capinhas TechMoove",
-      "time": "19:00",
-      "source": "Três capas TechMoove em leque e resumo das três ofertas de Natal.",
+      "title": "Feliz Natal! · iSolution",
+      "source": "Árvore de Natal formada por um cabo USB-C vermelho, com enfeites dourados.",
       "specs": [
-        "R$ 70 de desconto na capa TechMoove. Em compras de R$ 300 em produtos ou serviços.",
-        "R$ 100 de desconto na capa TechMoove. Em compras de R$ 600 em produtos ou serviços.",
-        "50% de desconto na capa TechMoove. Na compra de uma película Zeus.",
-        "Capas TechMoove para as famílias iPhone 14 e iPhone 15."
+        "O melhor presente é estar perto de quem a gente ama."
       ],
-      "art": "artes/natal-vinho/variacoes/O10-feed.png",
-      "caption": "Feliz Natal! 🎄 Qual destas ofertas combina com a sua compra?\n\n• R$ 70 de desconto na capa TechMoove em compras de R$ 300 em produtos ou serviços.\n• R$ 100 de desconto na capa TechMoove em compras de R$ 600 em produtos ou serviços.\n• 50% de desconto na capa TechMoove na compra de uma película Zeus.\n\nPara as famílias iPhone 14 e iPhone 15. Fale com a iSolution pelo WhatsApp para consultar modelos e cores.\nhttps://acesse.one/4VET2kB"
+      "category": "institucional",
+      "art": "artes/2026-12-25-feliz-natal.png",
+      "time": "19:00",
+      "caption": "Tem abraço que a gente dá na porta de casa. Tem abraço que chega pela tela, com a família toda tentando caber na chamada de vídeo. ❤️\n\nDe perto ou de longe, que hoje sobre tempo pra matar a saudade e dar risada com quem você ama.\n\nA equipe iSolution deseja um Feliz Natal a você e à sua família! 🎄"
     },
     "stories": [
       {
@@ -801,8 +799,240 @@ window.agendaNatal = {
         "interaction": "Adicionar o sticker com o link de WhatsApp."
       }
     ],
+    "productStories": [
+      {
+        "time": "11:00",
+        "title": "Dark Cherry.",
+        "note": "As bordas e o aro têm o mesmo tom cereja.\nA traseira é translúcida.",
+        "source": "WIWU AeroGuard Ultra",
+        "art": "artes/2026-12-25-aeroguard-01.png",
+        "photo": "midia/produtos/2026-12-25-aeroguard-01.png",
+        "original": "midia/referencias-originais/aeroguard-ultra-dark-cherry-aro-aberto.jpg",
+        "interaction": "Apresentar o produto."
+      },
+      {
+        "time": "11:15",
+        "title": "Um giro e pronto.",
+        "note": "O aro gira 360°. Abra e ajuste o ângulo\npara assistir aos seus vídeos.\nQuer ver como funciona?\nChame a gente no WhatsApp.",
+        "source": "WIWU AeroGuard Ultra",
+        "art": "artes/2026-12-25-aeroguard-02.png",
+        "photo": "midia/produtos/2026-12-25-aeroguard-02.png",
+        "original": "midia/referencias-originais/aeroguard-ultra-dark-cherry-aro-aberto.jpg",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+WIWU+AeroGuard+Ultra+Dark+Cherry."
+      },
+      {
+        "time": "15:00",
+        "title": "Até 50 h de música.",
+        "note": "A bateria de 400 mAh chega a essa duração\ncom o volume ajustado a 60%.",
+        "source": "Havit Life 02H · H612BT",
+        "art": "artes/2026-12-25-havit-01.png",
+        "photo": "midia/produtos/2026-12-25-havit-01.png",
+        "original": "midia/produtos/referencia-27 (3).jpeg",
+        "interaction": "Apresentar o produto."
+      },
+      {
+        "time": "15:15",
+        "title": "Hora de jogar?",
+        "note": "O modo jogo reduz o atraso entre a imagem\ne o som. Dá para usar com ou sem cabo.\nFale com a gente pelo WhatsApp.",
+        "source": "Havit Life 02H · H612BT",
+        "art": "artes/2026-12-25-havit-02.png",
+        "photo": "midia/produtos/2026-12-25-havit-02.png",
+        "original": "midia/produtos/referencia-27 (3).jpeg",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Headphone+Havit+Life+02H+%28H612BT%29+grafite."
+      }
+    ],
+    "offer": false,
+    "notes": "Seis Stories. Quatro apresentam produtos e dois trazem a promoção TechMoove. O feed traz a mensagem de Feliz Natal."
+  },
+  "2026-12-26": {
+    "feed": {
+      "title": "Capinha transparente com aro rosa para iPhone 17 Pro Max",
+      "source": "Capinha com aro articulado rosa e traseira transparente.",
+      "specs": [
+        "O aro articulado permite apoiar o iPhone na mesa.",
+        "Modelo da foto para iPhone 17 Pro Max."
+      ],
+      "category": "acessórios",
+      "art": "artes/2026-12-26-aro-rosa-feed.png",
+      "time": "19:00",
+      "caption": "O rosa aparece no aro, nos botões e na moldura das câmeras. A traseira transparente deixa a cor do seu iPhone à vista. 🩷\n\nVai fazer uma chamada de vídeo? Abra o aro e apoie o celular na mesa. Quando terminar, é só fechar.\n\nModelo da foto para iPhone 17 Pro Max. Consulte o encaixe e as opções pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+    },
+    "stories": [
+      {
+        "time": "11:00",
+        "title": "Três em um.",
+        "note": "Um lugar para carregar o celular, o relógio\ne os fones de ouvido compatíveis.",
+        "source": "WIWU WI-W038 · Carregador 3 em 1",
+        "art": "artes/2026-12-26-wiwu-01.png",
+        "photo": "midia/produtos/2026-12-26-wiwu-01.png",
+        "original": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+        "interaction": "Apresentar o produto."
+      },
+      {
+        "time": "11:15",
+        "title": "A tela fica à vista.",
+        "note": "O celular fica inclinado enquanto carrega.\nA base oferece saídas de 15 W, 3 W e 2,5 W.\nConfira a compatibilidade\npelo WhatsApp.",
+        "source": "WIWU WI-W038 · Carregador 3 em 1",
+        "art": "artes/2026-12-26-wiwu-02.png",
+        "photo": "midia/produtos/2026-12-26-wiwu-02.png",
+        "original": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Carregador+sem+fio+WIWU+WI-W038+3+em+1."
+      },
+      {
+        "time": "15:00",
+        "title": "De perto, a trama.",
+        "note": "A luz destaca a textura dos fios\nno acabamento vermelho cereja.",
+        "source": "AKTIV Woven Tech II · Cherry Red",
+        "art": "artes/2026-12-26-aktiv-01.png",
+        "photo": "midia/produtos/2026-12-26-aktiv-01.png",
+        "original": "midia/P33-aktiv-woven-18-pro-max.png",
+        "interaction": "Apresentar o produto."
+      },
+      {
+        "time": "15:15",
+        "title": "Pronta pra sair.",
+        "note": "O perfil fino acompanha o formato\ndo celular sem ocupar muito espaço.\nMande o modelo do seu iPhone\npelo WhatsApp.",
+        "source": "AKTIV Woven Tech II · Cherry Red",
+        "art": "artes/2026-12-26-aktiv-02.png",
+        "photo": "midia/produtos/2026-12-26-aktiv-02.png",
+        "original": "midia/P33-aktiv-woven-18-pro-max.png",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+AKTIV+Woven+Tech+II."
+      },
+      {
+        "time": "17:30",
+        "title": "Qual é o seu iPhone?",
+        "note": "O recorte da câmera e a posição dos botões\nmudam de um modelo para outro.\nMande o modelo pelo WhatsApp.\nA gente ajuda a escolher a capa.",
+        "source": "Atendimento iSolution",
+        "art": "artes/2026-12-26-atendimento.png",
+        "photo": "midia/produtos/2026-12-26-atendimento.png",
+        "original": "midia/produtos/rose.png",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+e+gostaria+de+conhecer+os+acess%C3%B3rios+da+iSolution."
+      },
+      {
+        "time": "19:00",
+        "title": "O rosa na medida.",
+        "note": "A traseira transparente revela a cor do iPhone.\nO rosa aparece no aro, nos botões e na\nmoldura das câmeras.",
+        "source": "Capinha com aro rosa · iPhone 17 Pro Max",
+        "art": "artes/2026-12-26-aro-rosa-01.png",
+        "photo": "midia/produtos/2026-12-26-aro-rosa-01.png",
+        "original": "midia/produtos/rose.png",
+        "interaction": "Apresentar o produto do post do dia."
+      },
+      {
+        "time": "19:15",
+        "title": "Apoio na mesa.",
+        "note": "Abra o aro para apoiar o iPhone\ndurante uma chamada de vídeo.\nConsulte a versão para seu iPhone\npelo WhatsApp.",
+        "source": "Capinha com aro rosa · iPhone 17 Pro Max",
+        "art": "artes/2026-12-26-aro-rosa-02.png",
+        "photo": "midia/produtos/2026-12-26-aro-rosa-02.png",
+        "original": "midia/produtos/rose.png",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Capinha+transparente+com+aro+rosa+para+iPhone+17+Pro+Max."
+      }
+    ],
     "productStories": [],
-    "offer": true,
-    "notes": "2 Stories de Natal. O primeiro sai junto com o feed."
+    "offer": false,
+    "notes": "Sete Stories com três pares de produtos e uma chamada para atendimento às 17h30."
+  },
+  "2026-12-27": {
+    "feed": {
+      "title": "Fancy FP09 · Com cabo ou sem fio?",
+      "source": "Reel de 15 segundos com o power bank Fancy Suprema Neo Slim FP09.",
+      "specs": [
+        "Capacidade de 10.000 mAh.",
+        "Até 20 W por USB-C ou até 15 W por indução em aparelhos compatíveis."
+      ],
+      "category": "acessórios",
+      "art": "artes/2026-12-27-fancy-fp09-capa.png",
+      "reel": {
+        "video": "midia/reels/2026-12-27-fancy-fp09.mp4",
+        "poster": "artes/2026-12-27-fancy-fp09-capa.png",
+        "duration": 15,
+        "width": 1080,
+        "height": 1920
+      },
+      "roteiro": [
+        {
+          "etapa": "0–3 s",
+          "cena": "Com cabo ou sem fio?",
+          "orientacao": "Apresentar o Fancy FP09."
+        },
+        {
+          "etapa": "3–6 s",
+          "cena": "Até 20 W via USB-C.",
+          "orientacao": "Mostrar o cabo conectado."
+        },
+        {
+          "etapa": "6–9 s",
+          "cena": "Até 15 W sem fio.",
+          "orientacao": "Mostrar o power bank na traseira de um aparelho compatível."
+        },
+        {
+          "etapa": "9–12 s",
+          "cena": "10.000 mAh na bolsa.",
+          "orientacao": "Destacar o perfil fino."
+        },
+        {
+          "etapa": "12–15 s",
+          "cena": "Funciona no seu celular?",
+          "orientacao": "Pedir o modelo pelo WhatsApp da iSolution."
+        }
+      ],
+      "time": "19:00",
+      "caption": "Você prefere carregar o celular por cabo ou por indução? ⚡\n\nO Fancy Suprema Neo Slim FP09 tem capacidade de 10.000 mAh e oferece até 20 W via USB-C ou até 15 W por indução em aparelhos compatíveis.\n\nQuer saber se funciona com o seu celular? Envie o modelo pelo WhatsApp.\nhttps://acesse.one/4VET2kB"
+    },
+    "stories": [
+      {
+        "time": "11:00",
+        "title": "Já pôs na bolsa?",
+        "note": "O power bank magnético da Fancy tem\nperfil fino e capacidade de 10.000 mAh.",
+        "source": "Fancy Suprema Neo Slim · FP09",
+        "art": "artes/2026-12-27-fancy-01.png",
+        "photo": "midia/produtos/2026-12-27-fancy-01.png",
+        "original": "midia/produtos/referencia-23.jpeg",
+        "interaction": "Apresentar o produto."
+      },
+      {
+        "time": "11:15",
+        "title": "Com ou sem fio.",
+        "note": "São até 15 W por indução em aparelhos\ncompatíveis e até 20 W via USB-C.\nConfirme a compatibilidade\npelo WhatsApp.",
+        "source": "Fancy Suprema Neo Slim · FP09",
+        "art": "artes/2026-12-27-fancy-02.png",
+        "photo": "midia/produtos/2026-12-27-fancy-02.png",
+        "original": "midia/produtos/referencia-23.jpeg",
+        "interaction": "Adicione o adesivo de link do WhatsApp.",
+        "sticker": "https://wa.me/5511995864317?text=Ol%C3%A1%21+Vim+pelos+Stories+da+iSolution+e+quero+saber+mais+sobre+Power+bank+magn%C3%A9tico+Fancy+FP09."
+      },
+      {
+        "time": "18:30",
+        "title": "Cabo ou indução?",
+        "note": "Hoje, às 19h, veja como usar o Fancy FP09\ndos dois jeitos.",
+        "source": "Hoje às 19h · Reel",
+        "art": "artes/2026-12-27-fancy-enquete.png",
+        "photo": "midia/produtos/2026-12-27-fancy-enquete.png",
+        "original": "midia/produtos/referencia-23.jpeg",
+        "interaction": "Adicione uma enquete com as opções “Cabo” e “Indução”.",
+        "frame": 4
+      },
+      {
+        "time": "19:15",
+        "title": "Na palma da mão.",
+        "note": "Cabo ou indução? Veja as duas formas\nde usar o FP09 no Reel de hoje.\nToque no Reel para assistir.",
+        "source": "Fancy Suprema Neo Slim · FP09",
+        "art": "artes/2026-12-27-fancy-chamada.png",
+        "photo": "midia/produtos/2026-12-27-fancy-chamada.png",
+        "original": "midia/produtos/referencia-23.jpeg",
+        "interaction": "Compartilhe o Reel publicado no Story e deixe a prévia clicável abaixo do texto.",
+        "frame": 13
+      }
+    ],
+    "productStories": [],
+    "offer": false,
+    "notes": "Quatro Stories do Fancy FP09. Enquete às 18h30, Reel às 19h e compartilhamento às 19h15."
   }
 };

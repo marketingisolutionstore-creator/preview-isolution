@@ -1,0 +1,22 @@
+[
+  {
+    "product": "P21",
+    "label": "Fancy Suprema Neo Slim · FP09",
+    "original": "midia/produtos/referencia-23.jpeg",
+    "stories": [
+      {
+        "title": "Já pôs na bolsa?",
+        "note": "O power bank magnético da Fancy tem\nperfil fino e capacidade de 10.000 mAh.",
+        "photo": "midia/produtos/2026-12-27-fancy-01.png",
+        "art": "artes/2026-12-27-fancy-01.png"
+      },
+      {
+        "title": "Com ou sem fio.",
+        "note": "São até 15 W por indução em aparelhos\ncompatíveis e até 20 W via USB-C.",
+        "cta": "Confirme a compatibilidade\npelo WhatsApp.",
+        "photo": "midia/produtos/2026-12-27-fancy-02.png",
+        "art": "artes/2026-12-27-fancy-02.png"
+      }
+    ]
+  }
+]

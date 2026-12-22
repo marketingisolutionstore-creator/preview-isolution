@@ -19,7 +19,7 @@
   const shortDate = value => value.slice(8,10) + '/' + value.slice(5,7);
   const publicationDays = ['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
   const publicationExceptionNote = (plan.excecoes_publicacao || []).map(rule=>'De '+date(rule.inicio)+' a '+date(rule.fim)+': estáticos em '+rule.feed_dias.map(day=>publicationDays[day]).join(', ')+'; vídeos em '+rule.reel_dias.map(day=>publicationDays[day]).join(', ')+', sempre às 19h.').join(' ');
-  const storyPublicationGuide = "Na campanha de Natal, o feed alterna promoção TechMoove e produto. De 9 a 25/12, cada dia de promoção no feed tem 6 Stories: 2 da promoção e 4 de produtos. Cada dia de produto no feed tem 7 Stories: 1 da promoção e 6 de produtos, com 2 deles sobre o produto do feed. O segundo Story de cada par tem chamada para o WhatsApp.";
+  const storyPublicationGuide = "De 9 a 24/12, os dias de promoção no feed têm 6 Stories e os de produto têm 7. Em 25/12, o feed traz a mensagem de Feliz Natal e as ofertas TechMoove continuam nos Stories. Dia 26, o destaque é a capinha com aro rosa. Dia 27, o Reel mostra o power bank Fancy FP09.";
   const isPendingReel = p => p?.tipo === 'reel' && p.status === 'a_produzir' && p.tema_a_definir === true;
   const isPendingReelStory = s => s?.status_producao === 'aguardando_referencia' && isPendingReel(pubMap[s.publicacao]);
   const reelPendingNote = 'Aguardando referência escolhida pelo usuário. Tema, roteiro, legenda e chamadas serão definidos após a escolha.';

@@ -1,0 +1,42 @@
+[
+  {
+    "product": "P37",
+    "label": "WIWU AeroGuard Ultra",
+    "original": "midia/referencias-originais/aeroguard-ultra-dark-cherry-aro-aberto.jpg",
+    "stories": [
+      {
+        "title": "Dark Cherry.",
+        "note": "As bordas e o aro têm o mesmo tom cereja.\nA traseira é translúcida.",
+        "photo": "midia/produtos/2026-12-25-aeroguard-01.png",
+        "art": "artes/2026-12-25-aeroguard-01.png"
+      },
+      {
+        "title": "Um giro e pronto.",
+        "note": "O aro gira 360°. Abra e ajuste o ângulo\npara assistir aos seus vídeos.",
+        "cta": "Quer ver como funciona?\nChame a gente no WhatsApp.",
+        "photo": "midia/produtos/2026-12-25-aeroguard-02.png",
+        "art": "artes/2026-12-25-aeroguard-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P35",
+    "label": "Havit Life 02H · H612BT",
+    "original": "midia/produtos/referencia-27 (3).jpeg",
+    "stories": [
+      {
+        "title": "Até 50 h de música.",
+        "note": "A bateria de 400 mAh chega a essa duração\ncom o volume ajustado a 60%.",
+        "photo": "midia/produtos/2026-12-25-havit-01.png",
+        "art": "artes/2026-12-25-havit-01.png"
+      },
+      {
+        "title": "Hora de jogar?",
+        "note": "O modo jogo reduz o atraso entre a imagem\ne o som. Dá para usar com ou sem cabo.",
+        "cta": "Fale com a gente pelo WhatsApp.",
+        "photo": "midia/produtos/2026-12-25-havit-02.png",
+        "art": "artes/2026-12-25-havit-02.png"
+      }
+    ]
+  }
+]

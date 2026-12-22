@@ -150,6 +150,7 @@ function feedProductFrames(date, day, product) {
 }
 
 for (const [date, day] of Object.entries(agenda)) {
+  if (Object.hasOwn(endOfMonth, date)) continue;
   const id = planFile[date].id;
   const product = products.get(id);
   const original = archivePosts.get(id);
@@ -194,13 +195,13 @@ for (const [date, day] of Object.entries(agenda)) {
       if (!item) throw Error(`Produto complementar ${productId} ausente em ${date}.`);
       stories.push(...buildProductStoryPair(date, item, complementaryFrames(date, item, index), index + 1, whatsapp));
     }
-    if (!day.offer) {
+    if (!day.offer && day.feed.category !== 'institucional') {
       const item = product || { id, title: post.produto, specs: post.ficha_tecnica.informacoes_confirmadas, caption: post.legenda };
       stories.push(...buildProductStoryPair(date, item, feedProductFrames(date, day, item), 3, whatsapp, { mainPost: true }));
     }
     stories.sort((a, b) => a.horario.localeCompare(b.horario));
     stories.forEach((story, index) => { story.ordem_no_dia = index + 1; });
-    newDay.pares_de_produtos = day.offer ? 2 : 3;
+    newDay.pares_de_produtos = day.offer || day.feed.category === 'institucional' ? 2 : 3;
     newDay.observacao = day.offer
       ? '6 Stories. Dois acompanham a promoção do feed e quatro apresentam dois produtos.'
       : '7 Stories. Um apresenta a promoção de Natal e seis apresentam três produtos, incluindo o par do produto do feed.';
@@ -308,10 +309,11 @@ for (const publication of plan.publicacoes) {
 }
 for (const product of data.produtos_em_fila) product.caption = feedCaption(product.caption);
 applyPromotionReels(data, agenda);
+require('./fim-de-semana-natal.cjs')(data, agenda);
 const archiveDays = newDays.map(day => day.data).filter(date => fileExists('pacotes/stories-' + date + '.zip'));
 data.recursos_stories = { ...data.recursos_stories, dias_com_pacote_local: archiveDays };
 const safeJson = JSON.stringify(data).replace(/</g, '\\u003c');
-const rule = 'Na campanha de Natal, o feed alterna promoção TechMoove e produto. De 9 a 25/12, cada dia de promoção no feed tem 6 Stories: 2 da promoção e 4 de produtos. Cada dia de produto no feed tem 7 Stories: 1 da promoção e 6 de produtos, com 2 deles sobre o produto do feed. O segundo Story de cada par tem chamada para o WhatsApp.';
+const rule = 'De 9 a 24/12, os dias de promoção no feed têm 6 Stories e os de produto têm 7. Em 25/12, o feed traz a mensagem de Feliz Natal e as ofertas TechMoove continuam nos Stories. Dia 26, o destaque é a capinha com aro rosa. Dia 27, o Reel mostra o power bank Fancy FP09.';
 const feedStatusMarkup = `const publicationIds=new Set(DATA.planejamento.publicacoes.map(p=>p.id));
 const feedStatus=(p, attributes='')=>publicationIds.has(p.id)?'<span data-publication-status="'+esc(p.id)+'"'+attributes+'></span>':'';
 `;

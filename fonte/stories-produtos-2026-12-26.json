@@ -1,0 +1,62 @@
+[
+  {
+    "product": "P30",
+    "label": "WIWU WI-W038 · Carregador 3 em 1",
+    "original": "midia/produtos/wiwu-carregador-iphone-escala-catalogo.png",
+    "stories": [
+      {
+        "title": "Três em um.",
+        "note": "Um lugar para carregar o celular, o relógio\ne os fones de ouvido compatíveis.",
+        "photo": "midia/produtos/2026-12-26-wiwu-01.png",
+        "art": "artes/2026-12-26-wiwu-01.png"
+      },
+      {
+        "title": "A tela fica à vista.",
+        "note": "O celular fica inclinado enquanto carrega.\nA base oferece saídas de 15 W, 3 W e 2,5 W.",
+        "cta": "Confira a compatibilidade\npelo WhatsApp.",
+        "photo": "midia/produtos/2026-12-26-wiwu-02.png",
+        "art": "artes/2026-12-26-wiwu-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P33",
+    "label": "AKTIV Woven Tech II · Cherry Red",
+    "original": "midia/P33-aktiv-woven-18-pro-max.png",
+    "stories": [
+      {
+        "title": "De perto, a trama.",
+        "note": "A luz destaca a textura dos fios\nno acabamento vermelho cereja.",
+        "photo": "midia/produtos/2026-12-26-aktiv-01.png",
+        "art": "artes/2026-12-26-aktiv-01.png"
+      },
+      {
+        "title": "Pronta pra sair.",
+        "note": "O perfil fino acompanha o formato\ndo celular sem ocupar muito espaço.",
+        "cta": "Mande o modelo do seu iPhone\npelo WhatsApp.",
+        "photo": "midia/produtos/2026-12-26-aktiv-02.png",
+        "art": "artes/2026-12-26-aktiv-02.png"
+      }
+    ]
+  },
+  {
+    "product": "P36",
+    "label": "Capinha com aro rosa · iPhone 17 Pro Max",
+    "original": "midia/produtos/rose.png",
+    "stories": [
+      {
+        "title": "O rosa na medida.",
+        "note": "A traseira transparente revela a cor do iPhone.\nO rosa aparece no aro, nos botões e na\nmoldura das câmeras.",
+        "photo": "midia/produtos/2026-12-26-aro-rosa-01.png",
+        "art": "artes/2026-12-26-aro-rosa-01.png"
+      },
+      {
+        "title": "Apoio na mesa.",
+        "note": "Abra o aro para apoiar o iPhone\ndurante uma chamada de vídeo.",
+        "cta": "Consulte a versão para seu iPhone\npelo WhatsApp.",
+        "photo": "midia/produtos/2026-12-26-aro-rosa-02.png",
+        "art": "artes/2026-12-26-aro-rosa-02.png"
+      }
+    ]
+  }
+]

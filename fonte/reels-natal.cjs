@@ -4,7 +4,7 @@ function applyPromotionReels(data, agenda) {
   const publications = data.planejamento.publicacoes;
   for (const [date, day] of Object.entries(agenda)) {
     const clip = day.feed?.reel;
-    if (!clip) continue;
+    if (!clip || !day.offer) continue;
     const publication = publications.find(item => item.data === date && item.categoria === 'promoção');
     const post = data.posts.find(item => item.id === publication?.id);
     if (!post) throw new Error('Publicação da promoção ausente em ' + date);
@@ -45,7 +45,7 @@ const escapeHtml = value => String(value).replace(/[&<>"']/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function renderPromotionReels(html, data) {
-  const videos = data.videos.filter(video => video.promocao_natal);
+  const videos = data.videos.filter(video => video.promocao_natal || video.id === 'PL1224-REEL');
   if (!videos.length) return html;
   const cards = videos.map(video => {
     const title = escapeHtml(video.titulo);

@@ -263,13 +263,8 @@
     },
     "2026-12-25": {
       "id": "O10",
-      "tipo": "oferta",
-      "titulo": "Promoção de Natal · Descontos nas capinhas TechMoove",
-      "ofertas": [
-        "O01",
-        "O02",
-        "O03"
-      ],
+      "tipo": "institucional",
+      "titulo": "Feliz Natal! · iSolution",
       "stories": [
         "O01",
         "O03"
